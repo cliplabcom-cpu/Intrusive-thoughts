@@ -1,18 +1,19 @@
 # INTRUSIVE THOUGHTS: V2 Plot Summary, Creative Changes and Decisions
-**Version:** V2 DRAFT · **Date:** 2026-12-02 · **Status:** NOT APPROVED, for review only. You remain the final creative decision-maker.
+**Version:** V2 REVISION 1 (draft) · **Date:** 2026-12-04 · **Status:** NOT APPROVED, for review only. You remain the final creative decision-maker. This is a revision of the earlier V2 draft, which was itself never approved.
 
 ## 0. What is in V2
 
-| File | Contents | Brief section |
-|---|---|---|
-| `V2_CREATIVE_CHANGES.md` (this file) | Plot summary, creative changes report, risks, decisions | 1, 2 |
-| `SCRIPT_V2.md` | Spoken script with timecodes, scene descriptions, comedic timing, SFX and music cues | 3 |
-| `STORYBOARD_V2.md` | Runtime map and the complete shot-by-shot storyboard (56 shots) | 4 |
-| `V2_PRODUCTION_GUIDE.md` | Character continuity, environmental storytelling, asset checklist, voice and sound plan, seven-day schedule, QC checklist | 5, 6, 7, 8, 9, 10 |
+| File | Contents |
+|---|---|
+| `V2_CREATIVE_CHANGES.md` (this file) | Plot summary, creative changes report, risks, decisions |
+| `V2_REVISION_REPORT.md` | **New.** What this revision changed and why, what was kept, the shot-by-shot bully breakdown, the house-sequence duration answer, the paper timing assessment, remaining risks, and the animatic-readiness verdict |
+| `SCRIPT_V2.md` | Spoken script with timecodes, scene descriptions, comedic timing, SFX and music cues |
+| `STORYBOARD_V2.md` | Runtime map and the complete shot-by-shot storyboard (59 shots) |
+| `V2_PRODUCTION_GUIDE.md` | Character continuity, environmental storytelling, asset checklist, voice and sound plan, seven-day schedule, QC checklist |
 
 Version 1 (`INTRUSIVE_THOUGHTS_Script_and_Storyboard_v1_DRAFT.md`) is untouched and stays in this folder as the historical reference.
 
-**Numbers:** runtime **1:45.0** (105.0 s), **56 shots**, **11 scenes**. Timestamps are computed from shot durations, so they add up; they are planned, not measured on a rendered video. Nothing has been generated, animated or recorded.
+**Numbers:** runtime **1:53.0** (113.0 s), **59 shots**, **11 scenes** (previous V2 draft: 1:45.0, 56 shots, 11 scenes). Timestamps are computed from shot durations, so they add up; they are planned, not measured on a rendered video. Nothing has been generated, animated or recorded.
 
 ---
 
@@ -21,148 +22,166 @@ Version 1 (`INTRUSIVE_THOUGHTS_Script_and_Storyboard_v1_DRAFT.md`) is untouched 
 **The idea:** What if you let your intrusive thoughts win? One unnamed man, one continuous life. Every time a thought arrives, he does the thing. The film never says whether that is wise. It only shows what happens, in an order that does not follow a pattern.
 
 **The story, in one pass**
-1. **Childhood (8).** At a classroom birthday, a thought of his face in the cake arrives; the voice whispers "Do it." He fakes a wish, then goes in face-first and comes up grinning, with a gap where a front tooth should be. The next day, in a silent exam, the thought is a scream, with no voice at all. He screams. The teacher sends him to the corner, and he smirks.
-2. **Teen (16).** Same corner, taller boy. A failed test, a furious scold, a darker whisper, and a cartoon slap we never see land. He is suspended. Then a bully: flick, locker, spaghetti. The audience expects a comeback and the brass swells, but no voice comes. Asked what he's going to do, he says, "Finish my lunch." and eats the spaghetti off his own head. The bully tries to out-do him, gags and flees.
-3. **Adulthood (25-27).** A cubicle, a tiny plant, an office crush. He overwaters in shock, hesitates, then asks her to dinner holding the dripping plant. "Seven. Bring the plant." One comic page shows the romance growing from awkward to comfortable, including a ride on his old red motorcycle. Eighteen months in, the boss blames him for the boss's own mistake. He says everything he has held back (the coffee, the jokes, the tie) and is fired.
-4. **Together.** She doesn't rescue him. She jokes with him, falls asleep over her own work, and the two of them feed one jar. At dawn he has a thought about a café, and she is the first person to say it out loud: "Do it."
-5. **Decades, by wall.** One locked camera on one wall of their home, changed by four photo-flashes: a ribbon-cutting outside a tiny café (28), a wedding photo and a first trophy (30), a baby mid-scream (31), a family portrait in front of a big glass building with a crowded trophy shelf (45). No business montage, no wedding scene.
-6. **Grandfather (72).** The wall pulls back to reveal a full house, a huge plant, and him in an armchair. A sepia photo of the young couple on the red bike. Through the window, the same model gleams in the driveway: "Our son bought a motorcycle?" From the kitchen: "Don't." "...I wouldn't." The grin arrives before the words.
-7. **The ride.** He squeezes into his son's too-small helmet and rides. The voice whispers its warmest "Do it." The wheelie goes past vertical, and the wife's "Don't." echoes in his head. The bike flips out of frame, and a full second later comes KA-DUNK. A slow zoom into his motionless face, a long pause, and a loose front tooth pops out with a tiny "plip": the same gap-toothed lopsided grin as the child's. The old grin dissolves into the child's, and a circular iris-out closes to black.
+1. **Childhood (8).** At a classroom birthday, a thought of his face in the cake arrives; the voice whispers "Do it." He fakes a wish, then goes in face-first and comes up grinning, with a gap where a front tooth should be. The next day, in a silent exam, the thought is a scream, with no voice at all. He screams. The teacher says "Corner." and he marches there and smirks.
+2. **Teen (16).** Same corner, taller boy. A failed test, a furious scold, a darker whisper, and a cartoon slap we never see land. He is suspended. Then a bully shoves him into the lockers, takes his backpack, and mimes crying while the crowd laughs. He takes it, and takes it, and then has had enough: a hero fantasy pops up, the brass swells, and what he actually does is a small two-handed shove. The bully's cap flies off. "...You pushed me?" A short cartoon fight follows, and he loses it completely: a haymaker that hits a locker, a headlock and noogie with his legs running in the air, a hammer-throw into the lockers, a one-finger flick. Smash cut to silence: he sits on the family sofa with two black eyes, band-aids and an ice pack. The narrator: "You fought the bully. You got beaten up. Pretty badly. ...But hey. At least you stood up for yourself." He grins; it hurts; the ice pack plops off his head.
+3. **Adulthood (25-27).** A cubicle, a tiny plant, an office crush. He overwaters in shock, hesitates, then asks her to dinner holding the dripping plant. "Seven. Bring the plant." One comic page shows the romance growing from awkward to comfortable, including a ride on his old red motorcycle. Eighteen months in, the boss blames him for the boss's own mistake, which carries the boss's own bold signature. He says everything he has held back (the coffee, the jokes, the tie) and is fired.
+4. **Together.** She doesn't rescue him. She jokes with him, and then a mirrored split screen shows both of them working, both dropping notes into one jar, both falling asleep on each other under one blanket. At dawn he has already set out two mugs; a thought about a café arrives, and she is the first person to say it out loud: "Do it." Both their hands go on the jar.
+5. **The house (72).** A match-cut from the small plant to a huge one at a front door. AGE 72. A premium house, and in the driveway a gleaming red motorcycle. Their two grown children stand beside it; the son takes his helmet off the seat and they walk in. Inside: a cabinet of gold trophies and awards (one reads BEST COFFEE), a magazine cover, the old savings jar under a small lamp, a photo of the couple at their tiny café, their wedding photo, and a family photo with two small children, the baby mid-scream. The camera arrives at the grandfather in an armchair. No business montage, no wedding scene, no children growing up on screen.
+6. **Grandfather (72).** A sepia photo of the young couple on the red bike. Through the window, the same model gleams in the driveway: "Our boy's new bike." From the kitchen: "Don't." "...I wouldn't." The grin arrives before the words.
+7. **The ride.** He squeezes into his son's too-small open-face helmet and rides. The voice whispers its warmest "Do it." The wheelie goes past vertical, and the wife's "Don't." echoes in his head. The bike flips out of frame, and a full second later comes KA-DUNK. A slow zoom into his motionless face, a long pause, and a loose front tooth pops out with a tiny "plip": the same gap-toothed lopsided grin as the child's. The old grin dissolves into the child's, and a circular iris-out closes to black.
 
-**The main comedic idea:** the voice always says "Do it." and the film keeps changing what that costs and what it pays. Sometimes it is a rush (cake), sometimes a punishment (slap), sometimes the wrong thought entirely (eating lunch off your head), and once it is the best decision of his life (the café). The ending is the same trait at its most absurd.
+**The main comedic idea:** the voice always says "Do it." and the film keeps changing what that costs and what it pays. Sometimes it is a rush (cake), sometimes a punishment (slap), sometimes a loss with a small win inside it (the fight he cannot win and does not regret), and once it is the best decision of his life (the café). The ending is the same trait at its most absurd.
 
 **How the thoughts connect the life stages**
 - **Same visual device:** the jagged white thought-burst with a cyan halftone drawing appears at every stage; reality is full colour, thoughts are cyan.
-- **Same sound device:** the whispered "Do it." (7 times). It is absent when the thought is a scream (S06) and when he decides alone against the bully (S20), and in S37 the partner says it herself.
-- **Plants and echoes across decades:** "AGAIN" (teacher S11, boss S30), the plant (tiny to huge across five sizes), the scream (child S08, baby S40), the red motorcycle (date S29, photo S43, the son's bike S44), the cowlick, and the gap-toothed grin (S04, S55, S56).
+- **Same sound device:** the whispered "Do it." (7 times). It is absent when the thought is a scream (S06), when he decides alone against the bully (S18), and in S40 the partner says it herself.
+- **Plants and echoes across decades:** "AGAIN" (teacher S11, boss S33), the plant (tiny, small, huge), the scream (child S08, baby in the photo S44), the red motorcycle (date S32, photo S46, the son's bike S41 onward), the savings jar (S39, S40, S44), the cowlick, and the gap-toothed grin (S04, S58, S59).
 
 ### Runtime snapshot
 
 | Scene | Window | Shots |
 |---|---|---|
-| 1 The Cake (age 8) | 0:00–0:08 | S01–S04 |
-| 2 The Scream (age 8) | 0:08–0:16 | S05–S09 |
-| 3 Failed. AGAIN. (16) | 0:16–0:27 | S10–S15 |
-| 4 The Lunch (16) | 0:27–0:38 | S16–S24 |
-| 5 The Ask (25) | 0:38–0:48 | S25–S28 |
-| 6 The Relationship (25-26) | 0:48–0:54 | S29 |
-| 7 The Boss (27) | 0:54–1:04 | S30–S34 |
-| 8 Together (27-28) | 1:04–1:10 | S35–S37 |
-| 9 The Wall (28-45) | 1:10–1:16 | S38–S41 |
-| 10 The Grandfather (72) | 1:16–1:25 | S42–S46 |
-| 11 One More Ride (72) | 1:25–1:45 | S47–S56 |
+| 1 The Cake (age 8) | 0:00.0–0:08.0 | S01–S04 |
+| 2 The Scream (age 8) | 0:08.0–0:16.0 | S05–S09 |
+| 3 Failed. AGAIN. (age 16) | 0:16.0–0:27.0 | S10–S15 |
+| 4 The Stand (age 16) | 0:27.0–0:43.3 | S16–S27 |
+| 5 The Ask (age 25) | 0:43.3–0:53.3 | S28–S31 |
+| 6 The Relationship (age 25-26) | 0:53.3–0:59.3 | S32 |
+| 7 The Boss (age 27) | 0:59.3–1:09.1 | S33–S37 |
+| 8 Together (age 27-28) | 1:09.1–1:16.3 | S38–S40 |
+| 9 The House (age 72) | 1:16.3–1:27.1 | S41–S45 |
+| 10 The Grandfather (age 72) | 1:27.1–1:33.8 | S46–S49 |
+| 11 One More Ride (age 72) | 1:33.8–1:53.0 | S50–S59 |
 
 ---
 
 ## 2. Creative changes report
 
-### 2.1 Your four issues
+### 2.0 This revision in one table
+The full account, with reasons and a shot-by-shot map, is in `V2_REVISION_REPORT.md`.
 
-| Issue | V1 | V2 fix | Where |
+| Area | Change |
+|---|---|
+| Bully scene | Spaghetti gag removed entirely. New four-beat structure: mock and shove, he pushes back, a short readable cartoon fight he loses, a home reveal with black eyes and the narrator's punchline. 12 shots, 16.3 s. |
+| The Wall | Four photo-flash states replaced by a house reveal told through composition and camera movement: exterior, bike, children, trophies, photos, grandfather. 5 shots, 10.8 s. The old 6.0 s was not enough (see the report). |
+| Support | The relationship scenes were reviewed. The money scene is now mirrored and mutual. |
+| Full review | All shots reviewed; 14 genuine fixes made, the rest left alone and said so. |
+| Numbers | 56 to 59 shots; 1:45.0 to 1:53.0; age captions 9 to 5; the protagonist's first spoken line moves from age 16 to age 25. |
+
+### 2.1 Your four earlier issues (status after this revision)
+
+| Issue | V1 | Current V2 | Where |
 |---|---|---|---|
-| 1. Bully scene was a conventional fistfight | Punch, bully flies into a locker | A deadpan comeback and an absurd action: "Finish my lunch." and he eats the spaghetti off his head. The bully tries to copy him, gags and flees. No contact, no lesson. | S16–S24 |
-| 2. Crush came too fast after the firing | Fired, then immediately asked her out | The crush comes first, before the boss. A four-panel page covers the first date, 3 days, 3 weeks and 6 months. | S25–S29 |
-| 3. Family montage compressed and confusing | Four shots with a baby, a portrait and a calendar flip | One locked wall, four photo-flash states with age captions (28, 30, 31, 45), the plant growing in five sizes, and a pull-back reveal at 72. | S38–S42 |
-| 4. Dentures gag had no personal connection | Dentures slide out | A single loose front tooth pops out, leaving the same gap-toothed grin as the child in S04. A double-exposure dissolves into the child's grin before the iris-out. | S55–S56 |
+| 1. Bully scene was a conventional fistfight | Punch, bully flies into a locker | Now a fight on purpose, but a different kind: he shoves first, loses clearly, and the comedy is the aftermath at home plus a dry narrator. Short, cartoon, no injury shown beyond bruises. | S16–S27 |
+| 2. Crush came too fast after the firing | Fired, then immediately asked her out | The crush comes first, before the boss. A four-panel page covers the first date, 3 days, 3 weeks and 6 months. | S28–S32 |
+| 3. Family montage compressed and confusing | Four shots with a baby, a portrait and a calendar flip | A house reveal in five shots: caption AGE 72, exterior, children, hall, one slow track along the photo wall, the grandfather. Fewer, clearer images. | S41–S45 |
+| 4. Dentures gag had no personal connection | Dentures slide out | A single loose front tooth pops out, leaving the same gap-toothed grin as the child. A double-exposure dissolves into the child's grin before the iris-out. | S58–S59 |
 
 ### 2.2 Structure: no more positive/negative alternation
 
-| | V1 | V2 |
+| | V1 | Current V2 |
 |---|---|---|
-| Order of outcomes | scream (−), cake (+), slap (−), bully (+), boss (−), crush (+), ride (−) | cake (+), scream (−), slap (−), bully (+), crush (+), boss (−), café (+), ride (−) |
-| Pattern | strictly alternating | + − − + + − + −: two negatives in a row, two positives in a row |
-| Consequences | independent | escalating ladder: corner, suspension, fired, and a crash |
-| Rewards | independent | escalating ladder: cake, social win, the girl, the business, a full life |
+| Order of outcomes | scream (−), cake (+), slap (−), bully (+), boss (−), crush (+), ride (−) | cake (+), scream (−), slap (−), bully (loses, small win), crush (+), boss (−), café (+), ride (−) |
+| Pattern | strictly alternating | + − − ± + − + −: two negatives in a row, two positives in a row, one mixed |
+| Consequences | independent | escalating ladder: corner, suspension, bruises, fired, and a crash |
+| Rewards | independent | escalating ladder: cake, self-respect, the girl, the business, a full life |
 | Beat design | each scene had the same "thought, whisper, act, consequence" shape | silent decisions (scream, bully), a hesitation (crush), an absorbed thought (café), a memory (ride), and a partner's voice (café) |
 
 ### 2.3 Childhood: evaluated, kept, reordered and compressed
 - **Kept** both gags. They work: one is a fake-out, the other is silence, then noise.
-- **Reordered (cake first).** The film now opens on the premise in action (a child, a cake and the whisper in the first four seconds), and it breaks the − + alternation. It also sets up the escalation: the child's first win, then his first consequence.
-- **Compressed from 19 s to 16 s** (8 s + 8 s), by merging the lean and the splat into one shot and the strain and the open mouth into one shot.
-- **Moved the cake into the classroom** (it was a separate party room in V1). One fewer background, and the next-day continuity gag (frosting still on his cheek) becomes possible.
+- **Reordered (cake first).** The film opens on the premise in action and breaks the − + alternation. It also sets up the escalation: the child's first win, then his first consequence.
+- **Compressed from 19 s to 16 s** (8 s + 8 s).
+- **Moved the cake into the classroom** (one fewer background, and the frosting-on-his-cheek continuity gag becomes possible).
 - **Added** the gap tooth to the child's design: it is the seed for the ending.
-- **Dropped** the V1 childhood Pairs B and C. You asked me to evaluate the existing scenes, so I treated Pair A as chosen. Say so if you want B or C back.
+- **Revision 1:** the cake lean and the grin were retimed to 1.8 s each (a 0.6 s hold on the wrecked cake; a little less before the grin). In the corner shot the teacher's "Corner." now lands at 0.5 s and the child's smirk is the last image on screen.
+- **Dropped** the V1 childhood Pairs B and C. Say so if you want B or C back.
 
 ### 2.4 Teen years
-- **Teacher slap: kept** as an impulsive thought with consequences. Tightened from 14 s to 11 s. Contact is still never shown (shadow, glasses, "SMACK!"). The "AGAIN" echo with the boss is kept.
-- **Bully: rebuilt.** Reasons the new version works: (a) intrusive thoughts are usually weird, not heroic, so a weird response is on-premise; (b) it reuses a prop already on screen (spaghetti); (c) the payoff is comedic, not moral: the bully loses by trying to copy him; (d) it costs almost no new art.
-- **Alternatives I considered and did not use:**
-  - *The Live Thought:* the bully can see the thought-burst for the first time, and it shows him in a tutu. Funny, but the humour is meaner, and it needs a new art asset and a rule change for the device.
-  - *The Honest Roast:* a calm, hyper-specific verbal takedown. Clever, but dialogue-heavy, and the project brief says visual comedy comes first.
-- **A new pattern break:** in S20 the thought-burst appears empty and fizzles; the voice does not come. He decides alone.
+- **Teacher slap: kept** as an impulsive thought with consequences. Contact is still never shown (arm shadow on the corner wall, glasses, "SMACK!"). Revision 1 stages the whole scene in the corner, so the match-cut from the child's corner is carried through: the teacher walks over and slams the F on the wall by his head. The "AGAIN" echo with the boss is kept.
+- **Bully: rebuilt twice.** V1 was a conventional fistfight. The first V2 used a spaghetti comeback. Your revision request replaced that with a narrative progression, which is now in the film:
+  1. **Mock and push** (S16, S17): shoves into the lockers, the backpack held overhead, the cry-baby mime. He takes it.
+  2. **Fed up and pushes back** (S18, S19, S20): a hero fantasy, then a small real shove; the bully is surprised.
+  3. **A short fight** (S21–S24): attack and dodge, headlock and noogie, hammer-throw, flick. One verb per shot, fixed staging (teen left, bully right).
+  4. **The reveal** (S25–S27): black eyes and bruises on the sofa, then the narrator.
+- **A pattern break stays:** no whisper in the bully scene. The voice does not come; he decides alone.
 
 ### 2.5 Adulthood
-- **Crush before boss.** The plant is the carrier: it is the prop he grabs in panic, and "Seven. Bring the plant." (a V1 line, kept) is now the ask itself.
+- **Crush before boss.** The plant is the carrier: it is the prop he grabs in panic, and "Seven. Bring the plant." (a V1 line, kept) is the ask itself.
 - **Relationship progression** is one comic page (four panels, 6.0 s), not four scenes. The old red motorcycle in panel 2 gives the ending its reason.
-- **Boss scene: kept** the report with the boss's own signature, the "AGAIN" echo, and the coffee/jokes/tie rant. "Coffee" is now the seed of the business.
-- **Mutual support (S35–S37):** she answers with a joke, not a rescue; she works while he covers her and brings in what he can; and both feed one jar. She says "Do it." in her own voice, the first person ever to do so.
-- **Business and success:** told entirely by environment (sign, trophy, building, shelf, magazine) with no business montage. The insult in S32 is paid off by the BEST COFFEE trophy in S39.
-- **Marriage and family:** wedding photo (S39), baby photo (S40), family portrait (S41). No wedding sequence.
+- **Boss scene: kept** the report with the boss's own signature (now a huge bold scribble so it reads at phone size), the "AGAIN" echo, and the coffee/jokes/tie rant, now shot locked with a slow push-in instead of a dolly with handheld shake.
+- **Mutual support (S38–S40), revised:** she answers with a joke, not a rescue; in a mirrored split screen both of them work, both drop a note into one jar, and both fall asleep leaning on each other under one blanket; at dawn he has already put out two mugs. She says "Do it." in her own voice, the first person ever to do so, and both of their hands go on the jar. The old version had him draping a blanket over a sleeping her, which made her the earner and him the carer; that is gone.
+- **Business and success** are told by environment only (see 2.6).
 
-### 2.6 Grandfather and ending
-- **Motorcycle setup:** your direction, followed exactly. He is in his house; the wall tells the story; he sees the motorcycle outside; it was bought by his son (said aloud, and the son's photo is on the sill).
-- **Why he wants to ride:** the sepia photo of the young couple on the same model of bike (art reused from S29).
-- **New:** the wife's flat "Don't." (S44) is the film's only "no." It echoes at the top of the wheelie (S51).
+### 2.6 The house, grandfather and ending
+- **The house reveal (S41–S45), new:** the success is discovered, not announced. The match-cut from the small plant to a huge one and the AGE 72 caption carry the decades. The premium exterior and the gleaming bike come first; the two grown children walk in; the hall shows trophies and awards (with the BEST COFFEE trophy that pays off the boss rant) and a magazine cover; one slow track passes the jar, the café photo, the wedding photo and the family photo; it ends on the grandfather. There is no business-building montage, no wedding scene, no growing-up scenes, no narration, and no frame with more than two new things in it.
+- **Motorcycle setup:** he is in his house; the house tells the story; the bike outside was bought by his son (he takes the helmet off it; the son's photo is on the sill; the line is "Our boy's new bike.").
+- **Why he wants to ride:** the sepia photo of the young couple on the same model of bike (art reused from S32).
+- **The wife's flat "Don't."** (S47) is the film's only "no." It echoes at the top of the wheelie (S54).
+- **Revision 1 on the ride:** the bike now starts with a thumb press (no kick-start or sputter on an expensive new bike), and the helmet is open-face with goggles, so his eyes stay readable behind the goggles and his cheeks can still squish.
 - **Removed from V1:** the cane tied to the bike, the porch scene with wife and grandchild present, and "his own old bike".
-- **Dentures gag evaluation:** funny (the tiny "plip" is the right comedic pause) but disconnected from him. I kept the "plip" and the pause, and changed *what* pops out to a single front tooth, because a lost front tooth is how the child's grin was introduced in S04. This changes a throwaway gag into a full-circle callback to the film's first image.
+- **Dentures gag:** kept the "plip" and the pause, and changed *what* pops out to a single front tooth, because a lost front tooth is how the child's grin was introduced in S04.
 
 ### 2.7 V1 elements: kept, changed, removed
 
-| V1 element | V2 status | Note |
+| V1 element | Current V2 status | Note |
 |---|---|---|
-| Jagged thought-burst | Kept | Rule added: cyan halftone inside = imagined, full colour = reality. A "fizzle" and a "full-frame" version added. |
-| Whispered "Do it." | Kept, expanded | 4 uses became 7, with deliberate absences (S06, S20, S45) and the partner's version (S37). |
-| Age captions | Kept, expanded | 4 became 9: 8, 16, 25, 27, 28, 30, 31, 45, 72. |
-| Potted plant | Kept | Now the ask prop, with five sizes across the decades. |
-| Baby scream callback | Kept | Delivered by a photograph (S40), with the same pose as S08. |
-| Iris-out | Kept | S56, now over the double exposure. |
-| Calendar flip, match frame | Kept | One calendar flip (S24 to S25), one match frame (S09 to S10). Photo-flash and page-turn added. |
-| Teacher slap | Kept | Tightened. |
+| Jagged thought-burst | Kept | Rule added: cyan halftone inside = imagined, full colour = reality. A "full-frame" version and a heroic fantasy (S18) added. |
+| Whispered "Do it." | Kept, expanded | 4 uses became 7, with deliberate absences and the partner's version (S40). |
+| Age captions | Kept, reduced | V1 had 4; the first V2 had 9; now 5: 8, 16, 25, 27, 72. |
+| Potted plant | Kept | Now the ask prop, in three sizes across the decades (tiny, small, huge). |
+| Baby scream callback | Kept | Delivered by a photograph (S44), same pose as S08. |
+| Iris-out | Kept | S59, over the double exposure. |
+| Calendar flip, match frame | Kept | One calendar flip (S27 to S28), one match frame (S09 to S10), and the plant match-cut (S40 to S41). |
+| Teacher slap | Kept | Tightened and staged in the corner. |
 | Scream and cake | Kept, reordered | See 2.3. |
 | "Bring the plant." | Kept | Moved to the ask. |
-| Boss rant | Kept | Coffee now seeds the business. |
+| Boss rant | Kept | Coffee seeds the business and the BEST COFFEE trophy pays it off. |
 | Dentures "plip" | Reframed | Now a front tooth, with a callback. |
-| Fistfight with the bully | Removed | Replaced by the spaghetti comeback. |
+| Fistfight with the bully | Returned as a comic fight | Short, readable, and lost; the comedy is the aftermath. |
+| Spaghetti comeback (first V2) | Removed | Replaced on your request. |
 | Crush after firing, elevator, DING | Removed | Replaced by the crush-first structure. |
-| Wedding altar scene, living-room baby scene, porch scene | Removed | Replaced by the Wall. |
+| Wedding altar scene, living-room baby scene, porch scene | Removed | The wedding and children appear only as photos. |
+| Four-state photo wall (first V2) | Removed | Replaced by the house reveal. |
 | Cane on the bike; "his own old bike" | Removed | The bike is now the son's. |
-| Protagonist silent until 29 | Changed | He now speaks at 16 ("Finish my lunch."). |
+| Protagonist silent until 29 | Changed | He now speaks first at 25 (the ask). |
 | 10 backgrounds | Reduced | 5 backgrounds plus flat halftone fields. |
 
 ### 2.8 Production impact (estimates, to be re-counted at character design)
-- **Backgrounds:** 10 down to 5 (BG1–BG5) plus flat fields. BG4 is one layout with several dressings.
-- **Shots:** 53 up to 56, because the story now contains more (crush, relationship, support, wall). 32 are still-plus-camera, 20 are cutout, and 4 are effects-driven.
-- **Reuse:** the S04 grin is reused in S56, the S08 pose in S40, the S29 panel art in S43, and the thought-burst, the plant, the caption box and the WHAP/CLANG/CLICK lettering recur.
-- **Cost trade-off:** the Wall and the comic page replace four full scenes with two composite sequences, but each photo is a new small illustration.
+- **Backgrounds:** still 5 (BG1–BG5) plus flat fields. New dressings: BG4 family home (teen), BG4 wealthy hall / photo wall / living room, BG5 exterior.
+- **Shots:** 59. 33 are still-plus-camera, 22 are cutout, and 4 are effects-driven.
+- **Reuse:** the S04 grin is reused in S59, the S08 pose in the baby photo, the S32 panel-2 art in the photos, and the thought-burst, plant, caption box and lettering recur. The fight shots reuse one locked BG2 frame with the same two character rigs.
+- **Cost trade-off:** the fight adds about 2 character rigs' worth of poses (see the guide); the house sequence adds one long wall illustration, one exterior, and a hall.
 
 ---
 
 ## 3. Honest critique and risks
-- **Density:** 56 shots with an average of 1.9 s, and S16–S18 at 0.8 s each. This is fast. It must be tested in a rough animatic before polishing.
-- **The bully gag** depends on a mild gross-out and on the bully's "Watch this." If it reads as sad rather than funny in the animatic, use the fallback in the decisions.
-- **The Wall** only works if the photos are bold and readable at phone size. Age captions and the plant's size help, but they are not a substitute for clear drawings.
-- **The same-model bike** in S43 and S44 has to be spotted by the audience. The sepia photo hold (1.2 s) is there for that.
-- **The wife is voice-only at 72.** She appears in the wall photos, so the audience will know her, but you may want to show a hand or a silhouette.
-- **Violence guidelines:** the slap in S13 and the crash in S52 are both cartoon and never show contact or injury. Check the target platform's rules; consider a "cartoon stunt, don't try this" line in the video description, not on screen.
-- **Ending ambiguity:** the crash is clearly a cartoon crash; whether he is dead or merely out cold is left open by the tooth gag. You asked for a crash, so I did not add a ghost or any text.
-- **Unmeasured:** speech times (≈26 s of lines, ≈80 words) and shot lengths are planned values.
+- **Density:** 59 shots with an average of 1.92 s; the fight shots are 0.9–1.0 s each. It must be tested in a rough animatic before polishing.
+- **The fight** depends on readable key poses at phone size and on the locked side-on staging. If any one of S21–S24 reads as confusing in the animatic, merge it into its neighbour rather than adding frames.
+- **The punchline** depends on a bruise-covered face and a dry read. If the narrator's last line plays as a motivational speech, flatten the delivery and cut "At least".
+- **The photo wall** only works if each photo is bold and readable at phone size and the track eases to a stop on each one.
+- **The same-model bike** in S41, S46 and S47 has to be spotted by the audience. The sepia photo hold (1.2 s) is there for that.
+- **The wife is voice-only at 72.** She appears in the wall photos, so the audience will know her; you may want a hand or a silhouette in the kitchen.
+- **Violence guidelines:** the slap in S13, the fight, and the crash in S55 are cartoon and never show injury beyond bruises and plasters. Check the target platform's rules.
+- **Ending ambiguity:** the crash is a cartoon crash; whether he is dead or merely out cold is left open by the tooth gag.
+- **Unmeasured:** speech times (≈29.9 s of lines, ≈95 words) and shot lengths are planned values.
 
 ---
 
 ## 4. Decisions that need your approval
 
-1. **Childhood order and location.** Recommended: cake first, then scream, both in the classroom (BG1). Fallback: V1 order (scream, then cake).
-2. **Bully resolution.** Recommended: "Finish my lunch." with the spaghetti. Fallbacks: The Live Thought, or The Honest Roast (see 2.4).
-3. **The protagonist's first spoken line at age 16** (S21), where V1 kept him silent until 29.
-4. **Business type.** Recommended: coffee, which pays off "Your coffee is terrible!". The sign says only COFFEE, and the trophy BEST COFFEE; there is no brand name. Name or change it if you prefer.
-5. **The wife's lines:** "Do it." in her own voice (S37), "Don't." (S44) and the echo (S51).
-6. **The ending.** Recommended: front tooth pops out and the old grin dissolves into the child's grin before the iris-out (S55–S56). Fallback: end on the old face with a plain iris-out.
-7. **Aspect ratio and delivery format** (still open from V1). My suggestion, not a decision: 9:16, since the README calls this short-form, with all framing kept centre-safe. Backgrounds should not be made until this is set.
-8. **Age captions.** Keep all nine (8, 16, 25, 27, 28, 30, 31, 45, 72) or trim the five after 25 to the ones the Wall actually needs.
+1. **Childhood order and location.** Recommended: cake first, then scream, both in the classroom (BG1). Fallback: V1 order.
+2. **Bully scene as revised.** It follows your four beats. Open choice: the narrator's wording. In the script: "You fought the bully. / You got beaten up. Pretty badly. / ...But hey. At least you stood up for yourself." A shorter alternative: "You fought the bully. You lost. ...But hey. You stood up for yourself." Say which you prefer.
+3. **The protagonist's first spoken line is now at age 25** (S30). In V1 he was silent until 29; the first V2 had him speak at 16.
+4. **Business type.** Recommended: coffee, which pays off "Your coffee is terrible!" and the BEST COFFEE trophy. No brand name; name or change it if you prefer.
+5. **The wife's lines:** "Do it." in her own voice (S40), "Don't." (S47) and the echo (S54).
+6. **The ending.** Recommended: front tooth pops out and the old grin dissolves into the child's grin before the iris-out (S58–S59). Fallback: end on the old face with a plain iris-out.
+7. **The two children in the driveway are adults** in the present, and the two in the family photo are small children (a toddler son and a baby daughter). This is my reading of "two children outside near the motorcycle". If you meant them to be young, say so; the son taking his helmet off the bike would need changing.
+8. **Aspect ratio and delivery format** (still open from V1). My suggestion, not a decision: 9:16, since the README calls this short-form, with all framing kept centre-safe. Backgrounds should not be made until this is set.
+9. **Age captions.** Five (8, 16, 25, 27, 72). Add 28/30/31/45 back only if you want the years to show.
 
 ---
 
 ## 5. What was verified, and what was not
 
-- **Verified (by script, on these documents):** every shot's start and end time follow from its duration; the scene windows match the runtime map; the total is 105.0 s (1:45.0); the shot count is 56; no spoken line overlaps another or runs past its scene; every sound cue falls inside its shot.
+- **Verified (by script, on these documents):** every shot's start and end time follow from its duration; the scene windows match between the runtime map and this file; the total is 113.0 s (1:53.0); the shot count is 59; no spoken line overlaps another or runs past its scene; every sound cue falls inside its shot; the mode counts and shot lists in the guide match the storyboard.
 - **Not done:** no animatic, no recording, no art, no timing test on real footage. Nothing here is approved.

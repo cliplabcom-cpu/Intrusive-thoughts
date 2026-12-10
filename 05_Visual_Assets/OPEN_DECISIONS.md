@@ -1,0 +1,77 @@
+# INTRUSIVE THOUGHTS: Open Decisions (Stage 3A)
+
+**Status:** DRAFT FOR CREATIVE REVIEW.
+**Rule followed:** items 2 and 4 are carried exactly as they stand in the V2 documents. **I have not invented a solution for either.** Where I list options, they are the options already written in `V2_PRODUCTION_GUIDE.md` (section 7.6) or plain consequences for the assets, and nothing is chosen.
+
+Item numbers are fixed because other Stage 3A files refer to them (`BG1_Classroom.md` cites item 8; `BG4_Home.md` cites item 2).
+
+| # | Decision | Blocks | Needs from you |
+|---|---|---|---|
+| 1 | REV2 sheets could not be inspected here | Character-facing checks only | Confirm, or send the sheets |
+| 2 | Fight injury: unresolved | Nothing in Stage 3A; BG4 family dressing | Your call, in the story |
+| 3 | Aspect ratio (9:16 or 16:9) | Final plate composition (gate G2) | Decide before mass generation |
+| 4 | Runtime 2:10.3 vs the 2:00 ceiling | Nothing in Stage 3A | Your call |
+| 5 | Cyan field wording vs cyan exclusivity | Colour-field asset names | Approve the proposed wording |
+| 6 | S45 photo-wall tilt-up needs a taller plate | ENV-04W | Approve the taller plate, or a fallback |
+| 7 | The wife is voice-only at 72 | None for backgrounds | Carried from V2 |
+| 8 | Desk size at ages 8 and 16 | ENV-01, PRP-06 | Approve one size, or two |
+| 9 | Repo access: nothing is in GitHub | Delivery only | Place the files or fix auth |
+| 10 | Window view (S46, S48) reuses BG5 | ENV-05H | Approve the reuse |
+| 11 | S50 hook is in the hall bay, door off-frame | ENV-04W | Approve |
+| 12 | Existing 7-day plan Day 2 looks too tight | Schedule | Approve gated phases |
+
+---
+
+## 1. REV2 character sheets could not be inspected
+You approved `03_Character_Design/REV2_VISUAL_SHEETS/`. The PNGs were not reachable from this session (no repository mounted, GitHub token invalid, project copy refused). **I did not compare anything against the real sheets.** The environments were designed from the V2 text only.
+Checks still to do once the sheets are in hand:
+- Cap, glasses and delivery cap match the sheets.
+- Orange is on the protagonist only: nothing in any environment competes with it.
+- BG2 slate blue against the bully's cap and hoodie: enough contrast?
+- Character heights against door heights and desk heights.
+- No conflict with the approved designs. The environments do not change any character.
+
+## 2. Fight injury: unresolved (documented, not solved)
+As I read the V2 documents: S21 to S25 show no blow landing beyond the chin tap, the noogie and the finger flick. S26 to S28 then show two black eyes, a swollen lip, a plaster across the nose, a band-aid X, a bruise and an ice pack. The V2 documents carry this as undecided.
+What Stage 3A did: **nothing.** BG4 family dressing (S26-S28) adds no first-aid kit, no parent and no explanatory object, so the question stays exactly where you left it. The injuries are character art and are not touched here.
+Needs from you: the decision, made in the story.
+
+## 3. Aspect ratio is undecided (V2 decision 8)
+I did **not** choose it. The masters are drawn at 3840 x 2160 (16:9) so either is possible. A 9:16 window cut from that master is about 1215 x 2160.
+My estimate per shot, from the width each staging needs (not measured, not tested on a phone): **20 shots fit, 16 need a pan, 24 need recomposing.** Per-shot flags are in `generated/SHOT_COVERAGE_MATRIX.md`.
+Recommendation: decide before gate G2 (mass generation). After that, recomposing costs redrawn plates, not just new crops.
+
+## 4. Runtime: planned 2:10.3, ceiling 2:00 (documented, not solved)
+Scene boundaries are 0:56.2, 1:44.4 and 2:10.3. The planned total is 10.3 s over the brief's ceiling.
+Existing options in `V2_PRODUCTION_GUIDE.md` 7.6 (listed, none chosen): merge S10 into S11; trim the S33 panels to 1.3 s; make S40 one mirrored panel; merge S23 into S24; drop the daughter's tank tap in S43. The guide also says the bully and house timings should not be shortened without playing an animatic.
+Asset consequences only:
+- No ENV master plate disappears under any of those options.
+- Merging S10 into S11 moves the AGE 16 caption.
+- Making S40 a single panel changes FXO-12 (the split screen).
+- The first measured runtime comes from the animatic (V2 Day 3), not from this plan.
+
+## 5. Cyan wording
+`V2_PRODUCTION_GUIDE.md` 7.1 lists a "cyan-thought field" among the flat colour fields. That conflicts with the rule that cyan appears only inside thought-bursts (9 bursts).
+Proposal, not applied to the V2 files: cyan halftone exists only in `THT-` layers; the colour fields that sit in reality use a neutral halftone (`GFX-HT`). A script (`tools/check_cyan.py`) checks images for stray cyan.
+
+## 6. S45 photo-wall tilt-up needs a taller plate
+The three stops (café photo with the jar, wedding, family) are drawn as one strip of six bays, 1.39x taller than a normal frame, so the tilt-up has art to move over (ENV-04W).
+If you would rather not draw a taller plate, a possible fallback is the jar on a lower shelf in the same frame as the first photo. **That is a suggestion only and changes the staging, so I did not apply it.**
+
+## 7. The wife is voice-only at 72
+Carried over from V2. Background impact: none. No portrait of her at 72 is planned in any environment.
+
+## 8. Desk size at ages 8 and 16
+Default in the plan: one desk size for both ages; the teen is simply taller. If you want two desk sizes, ENV-01X and PRP-06 gain a second version. Not decided.
+
+## 9. Repo access
+This session had no repository: files exist only in the output folder (`Intrusive-thoughts/`, same folder layout as the repo). **Nothing was committed or pushed.** To land them: copy the folders into the repo, or fix the GitHub token and I will push when authorised.
+
+## 10. Window view (S46, S48) reuses BG5
+Seen from inside, the window shows the BG5 driveway layers re-framed, with the motorcycle on the same side of the drive. This avoids a separate asset. Needs your approval.
+
+## 11. S50 hook position
+The hook sits in the hall bay (B1) with the entry door off-frame; the door bang is sound only. Needs your approval.
+
+## 12. Existing 7-day plan, Day 2
+The guide's Day 2 puts all five backgrounds with dressings, all props, the plant, the motorcycle and the frames in one day. Against 100 planned assets that looks unrealistic (my estimate, not measured). `PRODUCTION_SCHEDULE.md` proposes gated phases instead. Nothing in the guide was edited.

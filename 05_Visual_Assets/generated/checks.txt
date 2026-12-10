@@ -1,0 +1,23 @@
+PASS 60 shots, S01-S60 in order
+PASS total runtime 2:10.3 (130.3 s) matches STORYBOARD_V2 (2:10.3)
+PASS production modes {'STILL': 33, 'CUT': 22, 'FX': 5} match Appendix B
+PASS scene boundaries land on 0:56.2, 1:44.4 and 2:10.3 as in the runtime map
+PASS 11 scenes cover every shot exactly once
+PASS BG1: 10 shots match Appendix A
+PASS BG2: 10 shots match Appendix A
+PASS BG3: 8 shots match Appendix A
+PASS BG4: 12 shots match Appendix A
+PASS BG5: 9 shots match Appendix A
+PASS FLAT: 11 shots match Appendix A
+PASS every asset ID used in a shot exists in the catalog 
+PASS every catalog asset is used by at least one shot 
+PASS no duplicate asset names (100 unique IDs)
+PASS every FLAT shot has a halftone field 
+PASS every BG1-BG5 shot has an environment asset 
+PASS no shot is left without assets 
+PASS thought-burst assets appear in exactly the 9 burst shots ['S02', 'S06', 'S12', 'S18', 'S29', 'S35', 'S41', 'S49', 'S53']
+PASS THT-01..09 are each used in exactly one shot (nine drawings, no more)
+PASS THT-00 frame is used in the same 9 shots
+INFO props used in a single shot (kept because the brief names them or they carry states): ['PRP-04', 'PRP-10', 'PRP-12', 'PRP-14', 'PRP-16', 'PRP-19', 'PRP-20', 'PRP-21', 'PRP-26', 'PRP-30']
+INFO 9:16 feasibility (my estimate, not measured): OK 20; PAN 16; RECOMPOSE 24
+RESULT: 0 failure(s)

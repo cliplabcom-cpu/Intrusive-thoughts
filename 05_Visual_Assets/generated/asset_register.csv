@@ -1,0 +1,101 @@
+asset_id,category,name,priority,effort,shot_count,shots,notes
+ENV-01,Environment,"BG1 Classroom master plate (layered, 16:9 master with crops C1-C5)",1,L,10,S01 S03 S04 S05 S07 S09 S10 S11 S13 S14,Base room. Corner = screen-left. Same art serves age 8 and age 16.
+ENV-01P,Environment,"BG1 party dressing overlay (bunting, balloons, banner)",2,S,3,S01 S03 S04,Removable overlay. States: party (S01-S04). Never present again after S04.
+ENV-01X,Environment,BG1 test-day desk arrangement (uses PRP-06 desks),2,S,7,S05 S07 S09 S10 S11 S13 S14,"States: X1 exam sheets on desks (S05-S09), X2 empty desks (S10-S14)."
+ENV-02,Environment,"BG2 School corridor master plate (lockers, bench, crowd layer)",1,L,10,S15 S16 S17 S19 S20 S21 S22 S23 S24 S25,ONE side-on plate for S15-S25. Fight crops C1-C4 come from it. Bench is a removable far-left layer.
+ENV-02D,Environment,BG2 dented-locker overlay,1,S,4,S21 S22 S23 S25,"States: clean (S15-S21 first 0.6 s), dented (S21 from 0.6 s to S25). Fist-stuck variant for S21."
+ENV-03,Environment,"BG3 Office master plate (2.5x frame width: his desk, floor strip, her desk, door)",1,L,8,S29 S30 S31 S34 S35 S36 S37 S38,One long plate. S30 and S38 are pans across it. Crops C1-C5.
+ENV-04,Environment,"BG4 Home skeleton (shared layout bones: door bay, wall bay, living bay, window)",1,M,12,S26 S27 S28 S39 S40 S41 S44 S45 S46 S47 S48 S50,"Line-art bones only. All three dressings sit on it so crops line up. Palette sets: day, dusk, dawn."
+ENV-04F,Environment,"BG4 family-home dressing (modest, teen years)",2,M,3,S26 S27 S28,"Used only in S26-S28. Living bay only. Warm, tidy, worn."
+ENV-04A,Environment,"BG4 small-apartment dressing (door bay, desk/kitchen bay, sofa bay)",1,M,3,S39 S40 S41,Day / dusk (S40 door) / dawn (S41). Four vignette crops for the S40 split.
+ENV-04W,Environment,"BG4 wealthy-house strip (hall -> photo wall -> living room, one continuous track plate)",1,L,6,S44 S45 S46 S47 S48 S50,"One long plate. Hall, wall, living room are bays of the same strip. Window glass layer sits over the BG5 driveway plate."
+ENV-05H,Environment,BG5 wealthy house front and driveway master (layered for parallax and crane),1,L,5,S42 S43 S46 S48 S51,"Day. Crops: C1 plant/door match-cut, C2 pull-back wide, C3 driveway wide, C4 low-medium at the bike."
+ENV-05R,Environment,"BG5 road parallax set (sky, far hills, near verge, road, kerb posts)",1,M,5,S52 S54 S55 S56 S57,"Palette sets: low sun (S52), sunset (S54-S56). One bird layer for S56."
+ENV-05V,Environment,BG5 grass verge (S57-S58),2,S,2,S57 S58,Crop of ENV-05R near verge layer plus a leaf/grass detail layer. Not a new painting.
+PRP-01,Prop,Birthday cake with eight candles,1,M,3,S01 S03 S04,"States: whole, flames bending, wrecked (2 smear frames + final). Sizes: wide (S01), profile (S03), face-level (S04)."
+PRP-02,Prop,Paper plates (stack and held),3,S,2,S01 S04,Held by teacher in S01 and S04. One drawing.
+PRP-03,Prop,Exam sheets and test papers,2,S,3,S05 S09 S11,"States: blank exam sheet (S05), mid-air papers (S09), hero test paper with red F (S11, hero size)."
+PRP-04,Prop,Chalk (whole / snapped),3,S,1,S09,S09 only. Two states.
+PRP-05,Prop,Teacher glasses (detached rig part),2,S,2,S13 S14,"Character-rig part tracked here. States: on-face (rig), flying (S13), on board ledge (S14). Must match the approved REV2 teacher."
+PRP-06,Prop,School student desk and chair,1,M,6,S05 S07 S09 S10 S11 S14,"One size for both ages (same room, match frame). States: clean, with exam sheet. Foreground-edge version for S07."
+PRP-07,Prop,Teacher's desk,2,S,2,S01 S03,"S01, S03, S04. Cake sits on it. One drawing."
+PRP-08,Prop,Teen backpack,1,M,9,S15 S16 S17 S19 S21 S22 S23 S25 S26,"States: hanging / standing, on floor, held overhead, on head. One size. Orange accent stays with the character, bag is a neutral colour."
+PRP-09,Prop,Bully cap (detached rig part),1,S,7,S16 S17 S19 S21 S22 S23 S25,"States: on head, in flight (spin), on floor, in hand. Must match the approved REV2 bully."
+PRP-10,Prop,Books (stack and fluttering),2,S,1,S16,S16 only. Stack plus 3 flutter poses.
+PRP-11,Prop,Blue gel ice pack,1,S,3,S26 S27 S28,"States: held to eye, lowered, in lap. Same drawing as S26-S28."
+PRP-12,Prop,Juice box with crooked straw,2,S,1,S28,"S28 only. States: raised, lowered."
+PRP-13,Prop,"Plant (3 sizes: tiny, small, huge) with cup, pot and stone-pot variants",1,M,13,S29 S30 S31 S32 S33 S34 S35 S36 S37 S38 S39 S41 S42,"Sizes only grow: tiny S29-S33, small S34-S41, huge S42+. Tiny + paper cup (S29), small in pot, huge in stone pot. Same leaf shape at all sizes."
+PRP-14,Prop,Boss report (full page and signature close-up),1,M,1,S34,"States: on desk, snap-zoom close-up with bold signature scribble + SIGNED tag. Signature must read at phone size."
+PRP-15,Prop,"Mug (boss office mug, two home mugs)",2,S,3,S34 S36 S41,"Same shape, three colourways: boss, home-his, home-hers."
+PRP-16,Prop,Stapler,3,S,1,S37,"S37 only. States: on desk, falling."
+PRP-17,Prop,Cardboard box (carried: plant + photo inside),2,S,2,S38 S39,"S38, S39. States: carried, on lap."
+PRP-18,Prop,Savings jar and notes,1,M,3,S40 S41 S45,"Jar levels: empty, partial, full. Sizes: table (S40, S41) and hero keepsake with brass $ plate on a shelf (S45). Notes: two colourways [SUGGESTION: one colour per partner]."
+PRP-19,Prop,Laptop (her desk),3,S,1,S40,"S40 only, closed and open. Flat screen, no glow gradient."
+PRP-20,Prop,Shared blanket,3,S,1,S40,"S40 final frame. One drawing, rises and falls."
+PRP-21,Prop,Delivery cap and bag (costume prop),3,S,1,S40,S40 only. Must match the REV2 adult.
+PRP-22,Prop,"Sofa (three versions: family, apartment, premium)",1,M,5,S26 S27 S39 S40 S46,"Same position on the skeleton at every stage. Sizes: family (3-seat, worn), apartment (compact), premium (large, designer)."
+PRP-23,Prop,"Lamp set (family lamp, shelf lamp, designer lamp)",2,S,4,S26 S27 S45 S46,"Three drawings, same placement logic. Warm light shape is a flat overlay, not a gradient."
+PRP-24,Prop,Armchair (premium),2,M,2,S46 S48,"S46, S48. Matching tone with the premium sofa."
+PRP-25,Prop,Teacup and saucer,2,S,2,S46 S48,"States: held, on side table."
+PRP-26,Prop,Newspaper,3,S,1,S46,"S46 only. States: held open, rustle. No readable headline needed (no names)."
+PRP-27,Prop,"Red motorcycle (one drawing, two finishes)",1,L,11,S33 S42 S43 S46 S48 S51 S52 S54 S55 S56 S57,"Finishes: old scuffed (S33 panel 2) and gleaming son's (S42 on). Poses: side parked, 3/4 parked, mount, riding, wheelie, vertical, upside-down, tiny-in-window. Parts: front wheel group, rear wheel group, body, seat."
+PRP-28,Prop,Open-face helmet with goggles,1,M,9,S43 S44 S50 S51 S52 S53 S54 S55 S57,"States: on seat, under arm, on hook, on head (goggles up / down), rolling. One drawing. Too-small is a character gag, not a second helmet."
+PRP-29,Prop,"Photo frame set (desk, wall x3, side-table, sill, magazine frame)",2,M,8,S34 S35 S38 S39 S44 S45 S47 S48,"One moulding family, 5 sizes. Photos are swapped in as SCN-PH layers."
+PRP-30,Prop,Trophies and awards set,1,M,1,S44,"Three trophy sizes, hero BEST COFFEE trophy, plaques. Cabinet itself is part of ENV-04W."
+SCN-01,Scene illustration,"S33 comic page panels P1-P4 (candlelit table, bike ride, dessert, couch)",2,M,1,S33,Four panels on a vertical-friendly page. P2 is the source art for SCN-PH4.
+SCN-PH1,Scene illustration,"Photo: couple outside their tiny café (giant scissors, COFFEE sign, OPEN sign)",1,M,1,S45,Also the source for SCN-MAG and the linework for THT-07. Sepia wash only in the framed version.
+SCN-PH2,Scene illustration,Photo: wedding portrait (plant on table beside them),2,S,1,S45,"Sepia wash. Bust crop, readable at 70% of frame width."
+SCN-PH3,Scene illustration,"Photo: family (couple, toddler son, baby daughter mid-scream)",1,M,1,S45,Baby pose copied from S08 character art. Cowlicks on both children.
+SCN-PH4,Scene illustration,Photo: young couple on the old red bike (sepia),2,S,1,S47,Cropped and washed from SCN-01 panel 2. No new drawing.
+SCN-PH5,Scene illustration,Photo: her portrait for the desk frame,2,S,4,S34 S35 S38 S39,"Bust. The same photo travels in the box (S38, S39)."
+SCN-PH6,Scene illustration,Photo: grown son's portrait (sill),3,S,1,S48,Bust with cowlick. S48.
+SCN-MAG,Scene illustration,Magazine cover: BEST COFFEE IN TOWN,2,M,1,S44,"Reuses the SCN-PH1 illustration under a masthead and a three-word headline. No names, no real mastheads."
+THT-00,Thought-burst,"Thought-burst bubble frame (jagged, white, normal / full-frame / pop-in)",1,M,9,S02 S06 S12 S18 S29 S35 S41 S49 S53,"The ONLY place cyan halftone may appear. Variants: standard, full-frame (S12), shrink."
+THT-01,Thought-burst,Face in frosting under a crown of candles,2,S,1,S02,"S02. Cyan halftone, inked."
+THT-02,Thought-burst,Wide-open screaming mouth,2,S,1,S06,S06. Reuse mouth shape as the S08 scream.
+THT-03,Thought-burst,Swinging hand silhouette and flying glasses,2,S,1,S12,S12. Full-frame variant of THT-00.
+THT-04,Thought-burst,Hero teen flinging the bully through a wall-shaped hole,2,M,1,S18,S18. Fills at least a third of the frame.
+THT-05,Thought-burst,Two people at a candlelit table,2,S,1,S29,S29.
+THT-06,Thought-burst,Protagonist standing on the desk,2,S,1,S35,S35.
+THT-07,Thought-burst,Tiny cafe storefront with hand-painted COFFEE sign,2,S,1,S41,S41. Linework derived from SCN-PH1 storefront.
+THT-08,Thought-burst,"Young protagonist on the red bike, hair flying",2,S,1,S49,"S49. Derived from SCN-01 panel 2, passenger removed."
+THT-09,Thought-burst,Motorcycle on its rear wheel,2,S,1,S53,"S53. Derived from the PRP-27 wheelie pose, silhouette plus inked detail."
+FXO-01,Comic effect,Speed lines (radial and horizontal),2,S,2,S08 S54,"Neutral ink, never cyan."
+FXO-02,Comic effect,Impact bursts (small / medium / large),1,S,7,S03 S11 S13 S15 S19 S21 S24,"SPLOOSH, WHAP, SMACK, SHOVE, DONK, TINK ring, stamp lines."
+FXO-03,Comic effect,White flash frame,3,S,2,S03 S08,One frame.
+FXO-04,Comic effect,"Halftone shockwave (neutral halftone, NOT cyan)",2,S,1,S08,S08. Reality halftone is warm/neutral.
+FXO-05,Comic effect,"Sweat, vein and tension marks",2,S,3,S06 S14 S18,"Sweat drop, vein, eye twitch ticks."
+FXO-06,Comic effect,Orbiting stars and dizzy spirals,2,S,3,S13 S22 S25,Loopable. Stars on a 4-pose loop.
+FXO-07,Comic effect,Spiral drill lines (noogie),3,S,1,S22,S22 only.
+FXO-08,Comic effect,Confetti and balloon pop,3,S,1,S04,S04.
+FXO-09,Comic effect,"Hearts, sparkles and chrome glints",2,S,4,S29 S32 S42 S59,"Hair-flip sparkle, joy hearts, bike chrome glint, tooth sparkle."
+FXO-10,Comic effect,Water gush and splash,3,S,2,S29 S32,"S29, S32."
+FXO-11,Comic effect,Calendar page flutter,2,S,2,S28 S29,S28 to S29 wipe.
+FXO-12,Comic effect,Split-screen frame with dissolving divider,2,S,1,S40,S40. Divider orientation is an aspect-ratio dependency.
+FXO-13,Comic effect,Iris-out mask,3,S,1,S60,S60.
+FXO-14,Comic effect,Flying papers and red scribbles,3,S,2,S09 S11,"S09 mid-air papers, S11 scribbles."
+FXO-15,Comic effect,Steam wisps,3,S,1,S40,S40.
+FXO-16,Comic effect,"Leaf, loose tooth, and small debris",3,S,2,S58 S59,"S58 leaf, S59 tooth."
+FXO-17,Comic effect,Jagged speech bubbles (bombardment),2,S,1,S36,S36.
+GFX-CAP,Graphic element,Caption box (AGE 8 / 16 / 25 / 27 / 72),1,S,5,S01 S10 S29 S34 S42,"One template, five texts. No names ever."
+GFX-CHIP,Graphic element,"Caption chips: DATE 1, 3 DAYS LATER, 3 WEEKS LATER, 6 MONTHS LATER",2,S,1,S33,S33.
+GFX-PAGE,Graphic element,Comic-page panel frames with pop-in bounce,2,S,1,S33,S33.
+GFX-STAMP,Graphic element,SUSPENDED stamp,2,S,1,S15,S15.
+GFX-LT01,Graphic element,Lettering: SPLOOSH!,2,S,1,S03,S03.
+GFX-LT02,Graphic element,Lettering: AAAAAAHHH!,2,S,1,S08,S08. Bursts past the panel border.
+GFX-LT03,Graphic element,Lettering: WHAP! (shared),2,S,2,S11 S34,S11 and S34. Same file both times (planted echo).
+GFX-LT04,Graphic element,Lettering: SMACK!,2,S,1,S13,S13.
+GFX-LT05,Graphic element,Lettering: BANG! BANG!,2,S,1,S16,S16.
+GFX-LT06,Graphic element,Lettering: SHOVE!,2,S,1,S19,S19.
+GFX-LT07,Graphic element,Lettering: DONK!,2,S,1,S21,S21.
+GFX-LT08,Graphic element,Lettering: TINK!,2,S,1,S24,S24.
+GFX-LT09,Graphic element,Lettering: CRIME!,2,S,1,S36,S36.
+GFX-LT10,Graphic element,Lettering: VROOM!,2,S,1,S51,S51.
+GFX-LT11,Graphic element,Lettering: VRRROOOM!,2,S,1,S54,S54.
+GFX-LT12,Graphic element,"Lettering: KA-DUNK (small, distant)",2,S,1,S56,S56.
+GFX-FLD-W,Graphic element,"Warm halftone colour field (reality, neutral halftone)",2,S,4,S02 S32 S49 S53,[SUGGESTION] reality fields are never cyan.
+GFX-FLD-C,Graphic element,"Cool halftone colour field (reality, neutral halftone)",2,S,3,S06 S12 S18,[SUGGESTION] tension shots.
+GFX-FLD-N,Graphic element,Neutral halftone colour field,2,S,4,S08 S33 S59 S60,"[SUGGESTION] comic page, scream peak, ending."
+GFX-PAL,Graphic element,"Palette and light-variant sets (day, interior, dawn, golden hour, dusk)",1,M,global,ALL,"Global. Flat colour swaps, no gradients. Orange and cyan are reserved colours."
+GFX-HT,Graphic element,"Halftone tiles (cyan thought tile, neutral field tile)",1,S,global,ALL,Global. Cyan tile is only ever loaded inside THT-xx layers.
+GFX-INK,Graphic element,"Ink and cel-shade style card (line weights, one shadow tone)",1,S,global,ALL,"Global specification, not an illustration."

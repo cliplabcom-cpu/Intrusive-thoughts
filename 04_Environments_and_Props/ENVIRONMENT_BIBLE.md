@@ -1,14 +1,14 @@
 # INTRUSIVE THOUGHTS: Environment Design Bible (Stage 3A)
 
 **Status:** DRAFT FOR CREATIVE REVIEW. Nothing here is approved and no final environment art exists.
-**Basis:** STORYBOARD_V2 (V2 Revision 2) and V2_PRODUCTION_GUIDE. The REV2 character sheets are approved but **could not be opened in this session** (see `05_Visual_Assets/OPEN_DECISIONS.md`, item 1), so every character-facing rule below comes from the written V2 documents, not from the sheets.
+**Basis:** STORYBOARD_V2 (V2 Revision 2) and V2_PRODUCTION_GUIDE. The REV2 character sheets are approved. They were first unreachable; later in the session I opened the cast lineup (sheet 12), the protagonist four-age sheet (03) and the REV2 README and checked palette and heights (`05_Visual_Assets/OPEN_DECISIONS.md`, item 1). The other sheets (01, 02, 04-11, 13) were **not opened**. The colour numbers are measured from the sheet's printed hex values, not from the pixels.
 **Companions:** `BG1_Classroom.md`, `BG2_Corridor.md`, `BG3_Office.md`, `BG4_Home.md`, `BG5_Exterior.md`, `PROP_INVENTORY.md`, concept boards in `concepts/`.
 
 ---
 
 ## 1. What the environments have to do
 
-1. **Stay out of the characters' way.** The protagonist is the only orange in the film. Environments never use saturated orange, so he reads in silhouette at every age.
+1. **Stay out of the characters' way.** Orange belongs to the protagonist and his family (REV2: the son wears a large orange vest, the daughter an orange scarf). Environments never use saturated orange, so they read in silhouette. The red motorcycle must stay clearly red beside the son's orange (G1 check, BG5).
 2. **Be reusable.** 60 shots, 5 backgrounds. Every shot is a crop of a master plate plus removable overlays. Nothing is painted twice.
 3. **Tell the story by objects.** The wealthy house (BG4, BG5) carries the whole success story with no narration: trophies, magazine, jar, three photographs, the motorcycle, the helmet on its hook.
 4. **Survive a phone.** Anything the audience must read is large, high contrast and bold (section 6).

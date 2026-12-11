@@ -13,7 +13,7 @@
 | Props consistent across scenes | **CHECKED BY READING** | Plant sizes, motorcycle finishes, helmet chain, jar and bully staging follow V2 5.5. No prop art exists yet to compare |
 | Environmental storytelling preserved | **CHECKED BY READING** | The V2 section 6 table is mapped in the environment files; BG4 has a wealthy-house checklist |
 | Layer separation suitable for animation | **NOT VERIFIED** | Layer stack and parallax speeds are a plan. Nothing has been cut or moved |
-| No conflict with approved character designs | **NOT VERIFIED** | I could not open the REV2 sheets. Nothing in the plan changes a character. See `OPEN_DECISIONS.md` item 1 |
+| No conflict with approved character designs | **PARTLY CHECKED** | 3 of 13 REV2 sheets opened. Two colour clashes found (teacher vs chalkboard, fixed; orange vs wood desks, open). Nothing in the plan changes a character. See `OPEN_DECISIONS.md` item 1 |
 | Fight-injury decision documented, not solved | **DONE** | `OPEN_DECISIONS.md` item 2 |
 | 2:10.3 runtime documented, not solved | **DONE** | `OPEN_DECISIONS.md` item 4; the planned total is re-computed by the script |
 
@@ -26,17 +26,18 @@
 ## What I fixed during QC
 - My own teal annotation colour was tripping the cyan check; changed to blue and purple.
 - Several board sizes broke my own phone-size rules (trophy, magazine headline, house width); redrawn.
+- BG1 chalkboard recoloured after the REV2 check (teacher vanished against green); boards re-rendered, 0 cyan pixels.
 - Wrong counts in `ASSET_PLAN.md` (SCN, GFX, plant shots, priority split); corrected from data.
 - Legend and label overlaps on the boards.
 
 ## What was NOT verified
-1. **REV2 character sheets**: never opened. No colour, scale or silhouette cross-check.
+1. **REV2 character sheets**: only sheets 03 and 12 and the README opened; 10 sheets unread. Contrast comes from printed hex values, not sampled pixels. Door and desk scale on the boards were not measured against REV2 heights.
 2. **Phone readability**: the size rules are rules of thumb. No board or plate was viewed on a phone.
 3. **9:16 flags** (OK 20, PAN 16, RECOMPOSE 24): my estimates from staging width, not measured.
 4. **Effort points** and **parallax speeds**: my guesses.
 5. **Outline weight and gradients**: no script. Only the cyan rule is scripted.
 6. **AI-assisted workflow**: proposed, not run. No plate, prop or effect has been generated, and no animatic exists.
-7. **GitHub**: nothing committed or pushed (no repo, invalid token).
+7. **GitHub**: Stage 3A pushed to `main` (2b1c044); the cross-check edits are in a follow-up commit.
 
 ## Not touched
 Character sheets, the script and the storyboard were not modified. No animation started. No final environment art was generated. Existing project files were left intact; all new work is in `04_Environments_and_Props/` and `05_Visual_Assets/`.

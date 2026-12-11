@@ -7,7 +7,7 @@ Item numbers are fixed because other Stage 3A files refer to them (`BG1_Classroo
 
 | # | Decision | Blocks | Needs from you |
 |---|---|---|---|
-| 1 | REV2 sheets could not be inspected here | Character-facing checks only | Confirm, or send the sheets |
+| 1 | REV2 cross-check: 3 of 13 sheets opened, 2 issues found | Colour checks at G1 | Review the findings table |
 | 2 | Fight injury: unresolved | Nothing in Stage 3A; BG4 family dressing | Your call, in the story |
 | 3 | Aspect ratio (9:16 or 16:9) | Final plate composition (gate G2) | Decide before mass generation |
 | 4 | Runtime 2:10.3 vs the 2:00 ceiling | Nothing in Stage 3A | Your call |
@@ -22,14 +22,22 @@ Item numbers are fixed because other Stage 3A files refer to them (`BG1_Classroo
 
 ---
 
-## 1. REV2 character sheets could not be inspected
-You approved `03_Character_Design/REV2_VISUAL_SHEETS/`. The PNGs were not reachable from this session (no repository mounted, GitHub token invalid, project copy refused). **I did not compare anything against the real sheets.** The environments were designed from the V2 text only.
-Checks still to do once the sheets are in hand:
-- Cap, glasses and delivery cap match the sheets.
-- Orange is on the protagonist only: nothing in any environment competes with it.
-- BG2 slate blue against the bully's cap and hoodie: enough contrast?
-- Character heights against door heights and desk heights.
-- No conflict with the approved designs. The environments do not change any character.
+## 1. REV2 cross-check: partly done, findings below
+You approved `03_Character_Design/REV2_VISUAL_SHEETS/`. They were unreachable at first; once the repo was cloned I opened **sheet 12 (cast lineup and palette), sheet 03 (protagonist four ages) and the REV2 README**. **Sheets 01, 02, 04-11 and 13 were not opened.** Colour figures use the hex values printed on sheet 12 and my board colours (contrast ratios computed, not sampled from pixels). Nothing was changed on any character.
+
+| Check | Result |
+|---|---|
+| Teacher moss cardigan `#2E5E4E` vs BG1 chalkboard | **Failed (1.08:1).** Board was green and the teacher would vanish. Board changed to charcoal-blue `#2B3340` (1.7:1 vs teacher, 4.9:1 vs teen's orange). Still weak for the teacher: stage him against wall or window, test at G1 |
+| Bully cap `#EDE6D3` vs BG2 lockers | OK (3.0:1). But against the pale wall strip above the lockers it is 1.2:1, so keep his head inside the locker band |
+| Bully hoodie `#4C4470` vs BG2 lockers | Marginal (about 2.1 to 2.4:1, both cool hues). Test at G1 |
+| Teen orange `#FF7A1A` vs BG2 lockers | OK (complementary hue) |
+| Orange vs BG1 wooden desks and floor | **Weak.** Hue 25 vs 28 and 1.4:1 against the desk, 1.1:1 against the floor. Outlines help but the seated teen in S10-S14 is at risk. Not changed: proposal is greyer desk laminate, for your call at G1 |
+| Orange family accent | REV2 gives the **son a large orange vest and the daughter an orange scarf**. The bible said orange was protagonist-only; now says protagonist and family. The red motorcycle beside the son in S42-S43 must still read red: G1 check on BG5 |
+| Heights (adult = 100) | Child 72, teen 88.8, grandfather 92.9, wife 93.8, daughter 93.8, boss 90, adult 100, bully 103.6, son 101.5, teacher 105. Rule for all plates: doors at least about 115 units, desks scaled from these. **Door and desk scale on my boards were not measured against these heights** |
+| Desk for ages 8 and 16 | Teen is 23% taller than the child: input to item 8 |
+| REV2 sheet labels | The REV2 sheet headers still read "NOT APPROVED" and sheet 12 labels the adult "40" where V2 captions say 25 and 27. Not touched: character sheets are yours to change |
+
+Still to do: open the remaining sheets, then re-run the checks on real pilot art.
 
 ## 2. Fight injury: unresolved (documented, not solved)
 As I read the V2 documents: S21 to S25 show no blow landing beyond the chin tap, the noogie and the finger flick. S26 to S28 then show two black eyes, a swollen lip, a plaster across the nose, a band-aid X, a bruise and an ice pack. The V2 documents carry this as undecided.
@@ -62,10 +70,10 @@ If you would rather not draw a taller plate, a possible fallback is the jar on a
 Carried over from V2. Background impact: none. No portrait of her at 72 is planned in any environment.
 
 ## 8. Desk size at ages 8 and 16
-Default in the plan: one desk size for both ages; the teen is simply taller. If you want two desk sizes, ENV-01X and PRP-06 gain a second version. Not decided.
+Default in the plan: one desk size for both ages; the teen is simply taller (REV2: 23% taller than the child). If you want two desk sizes, ENV-01X and PRP-06 gain a second version. Not decided.
 
-## 9. Repo access
-This session had no repository: files exist only in the output folder (`Intrusive-thoughts/`, same folder layout as the repo). **Nothing was committed or pushed.** To land them: copy the folders into the repo, or fix the GitHub token and I will push when authorised.
+## 9. Repo access: resolved
+The repo was attached later in the session. Stage 3A was pushed to `main` in commit 2b1c044 (the REV2 cross-check edits follow in a later commit). Standing instruction from you: always upload finished work to the repo, in its matching folders.
 
 ## 10. Window view (S46, S48) reuses BG5
 Seen from inside, the window shows the BG5 driveway layers re-framed, with the motorcycle on the same side of the drive. This avoids a separate asset. Needs your approval.

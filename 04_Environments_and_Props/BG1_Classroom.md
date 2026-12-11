@@ -41,7 +41,8 @@ Front-on, locked. Chalkboard centre, teacher's desk centre-right, student desks 
 1. **S09 to S10 match frame:** identical C1 framing and corner position, only the boy changes.
 2. The frosting smear on the cheek in S05 is character art; BG1 gives it a clean room (no leftover party items, to keep the smear the only clue).
 3. The same teacher design runs S01-S15 (character sheet, not this document).
-4. One desk size for both ages (see `OPEN_DECISIONS.md`, item 8). The teen is simply taller.
+4. One desk size for both ages (see `OPEN_DECISIONS.md`, item 8). REV2 heights: child 72, teen 88.8 (adult = 100), so the teen is 23% taller and one desk will not fit both well.
+4a. The chalkboard is a dark charcoal-blue (`#2B3340`), not green: the teacher's moss cardigan (`#2E5E4E`) measured 1.08:1 against the earlier green board and would vanish. Charcoal gives 1.7:1 against the teacher and 4.9:1 against the teen's orange. Still weak for the teacher, so stage him against the wall or window where possible, and test in G1.
 5. The wall clock is present in S05 (its ticking is the sound cue) and stays on the wall in later shots.
 6. No names on the chalkboard or any paper.
 

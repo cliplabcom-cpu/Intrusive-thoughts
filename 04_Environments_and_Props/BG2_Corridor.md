@@ -50,4 +50,4 @@ Locker (one drawing, three states), locker wall tile (16 across), crowd silhouet
 ## Risks
 - The whole sequence depends on one plate reading well at phone size; **pilot this plate first** (`PRODUCTION_SCHEDULE.md`, gate G1).
 - The fight's width need is about 0.6 of a 16:9 frame; in a vertical delivery these shots would need their own composition (`OPEN_DECISIONS.md`, item 3).
-- BG2's slate blue was chosen so neither the bully's cap nor the teen's orange hoodie loses contrast. Those colours come from the REV2 sheets, which I could not open: **verify against them** before the pilot.
+- BG2's slate blue was chosen so neither the bully's cap nor the teen's orange hoodie loses contrast. **Checked against the REV2 palette (cast lineup sheet 12), numbers in `OPEN_DECISIONS.md` item 1:** cap on lockers 3.0:1 and orange hoodie on lockers is complementary hue, both fine. The bully's violet-grey hoodie on the lockers is marginal (about 2.1 to 2.4:1, both cool hues), and the cap only separates while his head stays inside the locker band (against the pale wall strip above it is 1.2:1). Test both in the G1 corridor pilot.

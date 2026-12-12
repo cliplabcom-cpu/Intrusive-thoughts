@@ -103,3 +103,19 @@ The concept boards were drawn to these sizes and re-checked after rendering (sev
 | ENV-05 | BG5 Exterior | 9 | house plate + road set + verge crop | day / low sun / sunset | Window view reuses the driveway layers |
 
 BG1-BG5 cover 49 shots; 11 shots use flat colour fields (no environment art). Counts match STORYBOARD_V2 Appendix A and are verified by script (`05_Visual_Assets/tools/build.py`).
+
+## Stage 3B amendments (2026-12-13): pending your approval where marked
+
+Approved direction is unchanged. These are technical rules from the pilots (`PARALLAX_PILOT_REPORT.md`, `SCALE_VALIDATION.md`, `VERTICAL_CROP_GUIDE.md`).
+
+1. **Format:** 16:9 master, 9:16 delivered from guides (decision resolved). A 9:16 window of full height is 607 px of the 1920 px master.
+2. **Scale budget (px per metre, 1080p; x2 for 4K):** classroom 240, corridor 330, office 250, home 240, house wide 90, road 180, macro photo wall 1400. Adult protagonist = 1.75 m (my assumption). Environment elements within +-15% of the norm table in `SCALE_VALIDATION.md`.
+3. **Hero-prop rule (pending):** trophy, magazine, plant and similar story props may be exaggerated up to about 3x, declared in the prop table and consistent in every shot.
+4. **Layer width rule:** a layer of speed s is at least frame + s x camera travel + 2 x 40 px wide. Not "every layer the full plate width".
+5. **Contact rule:** anything standing or hanging on a surface uses that surface's speed and zoom gain. A faster nearer surface carries its own contact objects.
+6. **Placement rule:** foreground layers stay out of the character lane and every key staging box.
+7. **Overscan:** plates used with shake, punch-in or whip carry 106% (60 px per side at 1080p).
+8. **Roll rule:** a shot with camera roll gets roll-safe plates covering a disc of radius half the frame diagonal (about 1101 px).
+9. **Walk rule:** walk shots are planned in metres and seconds first; 1.4 m/s is a walk, 3.3 m/s is the limit I use for a cartoon stride.
+10. **Vertical rule:** key content within 607 px at the shot's zoom, or the shot is on the RECOMPOSE list; GFX get 9:16 variants.
+11. **Proposed asset (pending):** ENV-04M macro photo wall, ppm 1400. The asset register still says 100 assets; I have not rebuilt it.

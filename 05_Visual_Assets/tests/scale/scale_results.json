@@ -1,0 +1,403 @@
+{
+ "master": [
+  {
+   "item": "child8",
+   "kind": "figure",
+   "m": 1.26,
+   "px_measured": 252,
+   "px_expected": 252,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "teen16",
+   "kind": "figure",
+   "m": 1.554,
+   "px_measured": 311,
+   "px_expected": 311,
+   "dev_pct": 0.1,
+   "floor_contact": true
+  },
+  {
+   "item": "adult",
+   "kind": "figure",
+   "m": 1.75,
+   "px_measured": 350,
+   "px_expected": 350,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "grandpa72",
+   "kind": "figure",
+   "m": 1.626,
+   "px_measured": 325,
+   "px_expected": 325,
+   "dev_pct": -0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "door",
+   "kind": "object",
+   "m": 2.03,
+   "px_measured": 406,
+   "px_expected": 406,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "desk",
+   "kind": "object",
+   "m": 0.74,
+   "px_measured": 148,
+   "px_expected": 148,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "sofa",
+   "kind": "object",
+   "m": 0.85,
+   "px_measured": 170,
+   "px_expected": 170,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "moto",
+   "kind": "object",
+   "m": 0.8,
+   "px_measured": 160,
+   "px_expected": 160,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  }
+ ],
+ "BG1": [
+  {
+   "item": "child8",
+   "kind": "figure",
+   "m": 1.26,
+   "px_measured": 302,
+   "px_expected": 302,
+   "dev_pct": -0.1,
+   "floor_contact": true
+  },
+  {
+   "item": "teen16",
+   "kind": "figure",
+   "m": 1.554,
+   "px_measured": 373,
+   "px_expected": 373,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "teacher",
+   "kind": "figure",
+   "m": 1.838,
+   "px_measured": 441,
+   "px_expected": 441,
+   "dev_pct": -0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "door",
+   "kind": "object",
+   "m": 2.03,
+   "px_measured": 487,
+   "px_expected": 487,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "desk",
+   "kind": "object",
+   "m": 0.74,
+   "px_measured": 178,
+   "px_expected": 178,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "board",
+   "kind": "object",
+   "m": 1.2,
+   "px_measured": 288,
+   "px_expected": 288,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  }
+ ],
+ "BG2": [
+  {
+   "item": "teen16",
+   "kind": "figure",
+   "m": 1.554,
+   "px_measured": 513,
+   "px_expected": 513,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "bully",
+   "kind": "figure",
+   "m": 1.813,
+   "px_measured": 598,
+   "px_expected": 598,
+   "dev_pct": -0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "teacher",
+   "kind": "figure",
+   "m": 1.838,
+   "px_measured": 606,
+   "px_expected": 606,
+   "dev_pct": -0.1,
+   "floor_contact": true
+  },
+  {
+   "item": "locker",
+   "kind": "object",
+   "m": 1.85,
+   "px_measured": 610,
+   "px_expected": 610,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "locker",
+   "kind": "object",
+   "m": 1.85,
+   "px_measured": 610,
+   "px_expected": 610,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "door",
+   "kind": "object",
+   "m": 2.03,
+   "px_measured": 670,
+   "px_expected": 670,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  }
+ ],
+ "BG3": [
+  {
+   "item": "adult",
+   "kind": "figure",
+   "m": 1.75,
+   "px_measured": 438,
+   "px_expected": 438,
+   "dev_pct": 0.1,
+   "floor_contact": true
+  },
+  {
+   "item": "boss",
+   "kind": "figure",
+   "m": 1.575,
+   "px_measured": 394,
+   "px_expected": 394,
+   "dev_pct": 0.1,
+   "floor_contact": true
+  },
+  {
+   "item": "panel",
+   "kind": "object",
+   "m": 1.5,
+   "px_measured": 375,
+   "px_expected": 375,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "desk",
+   "kind": "object",
+   "m": 0.74,
+   "px_measured": 185,
+   "px_expected": 185,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "door",
+   "kind": "object",
+   "m": 2.03,
+   "px_measured": 507,
+   "px_expected": 507,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  }
+ ],
+ "BG4": [
+  {
+   "item": "teen16",
+   "kind": "figure",
+   "m": 1.554,
+   "px_measured": 373,
+   "px_expected": 373,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "adult",
+   "kind": "figure",
+   "m": 1.75,
+   "px_measured": 420,
+   "px_expected": 420,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "wife",
+   "kind": "figure",
+   "m": 1.641,
+   "px_measured": 394,
+   "px_expected": 394,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "grandpa72",
+   "kind": "figure",
+   "m": 1.626,
+   "px_measured": 390,
+   "px_expected": 390,
+   "dev_pct": -0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "son",
+   "kind": "figure",
+   "m": 1.776,
+   "px_measured": 426,
+   "px_expected": 426,
+   "dev_pct": -0.1,
+   "floor_contact": true
+  },
+  {
+   "item": "daughter",
+   "kind": "figure",
+   "m": 1.641,
+   "px_measured": 394,
+   "px_expected": 394,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "sofa",
+   "kind": "object",
+   "m": 0.85,
+   "px_measured": 204,
+   "px_expected": 204,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "armchair",
+   "kind": "object",
+   "m": 0.85,
+   "px_measured": 204,
+   "px_expected": 204,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "table",
+   "kind": "object",
+   "m": 0.74,
+   "px_measured": 178,
+   "px_expected": 178,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "cabinet",
+   "kind": "object",
+   "m": 2.0,
+   "px_measured": 480,
+   "px_expected": 480,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "door_w",
+   "kind": "object",
+   "m": 2.4,
+   "px_measured": 576,
+   "px_expected": 576,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  }
+ ],
+ "BG5H": [
+  {
+   "item": "grandpa72",
+   "kind": "figure",
+   "m": 1.626,
+   "px_measured": 146,
+   "px_expected": 146,
+   "dev_pct": -0.2,
+   "floor_contact": true
+  },
+  {
+   "item": "son",
+   "kind": "figure",
+   "m": 1.776,
+   "px_measured": 160,
+   "px_expected": 160,
+   "dev_pct": 0.1,
+   "floor_contact": true
+  },
+  {
+   "item": "daughter",
+   "kind": "figure",
+   "m": 1.641,
+   "px_measured": 148,
+   "px_expected": 148,
+   "dev_pct": 0.2,
+   "floor_contact": true
+  },
+  {
+   "item": "moto",
+   "kind": "object",
+   "m": 0.8,
+   "px_measured": 72,
+   "px_expected": 72,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  },
+  {
+   "item": "door_w",
+   "kind": "object",
+   "m": 2.4,
+   "px_measured": 216,
+   "px_expected": 216,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  }
+ ],
+ "BG5R": [
+  {
+   "item": "grandpa72",
+   "kind": "figure",
+   "m": 1.626,
+   "px_measured": 293,
+   "px_expected": 293,
+   "dev_pct": 0.1,
+   "floor_contact": true
+  },
+  {
+   "item": "moto",
+   "kind": "object",
+   "m": 0.8,
+   "px_measured": 144,
+   "px_expected": 144,
+   "dev_pct": 0.0,
+   "floor_contact": true
+  }
+ ]
+}

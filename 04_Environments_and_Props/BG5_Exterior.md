@@ -57,3 +57,10 @@ House front (glass volume, stone base, timber cladding, flat roof), front door, 
 - S42 asks for three reads in 2.6 s (caption, a very expensive house, a red bike). The house must be bold and simple; resist detail.
 - The road needs a tiling parallax set; the verge crop must not look like a different place from the road in S56.
 - Vertical (9:16) delivery would put the house at about a third of the frame width. S42, S43, S54 and S56 would need their own vertical compositions (`OPEN_DECISIONS.md`, item 3).
+
+## Stage 3B amendments
+- Scale: house wide ppm 90 (people about 150 px: C3/C4 crops need 4K detail), road ppm 180. Entrance door 2.4 m, motorcycle 2.1 m (3A about 3.4 m for both).
+- S42: the foreground plant shares the drive's zoom gain (3A gain 1.6 slid 842 px). First frame is a 3.7x crop: detail layers drawn at 4K or more. In 9:16, a vertical crane-up reveal replaces the lateral pull-back (the house is about 18 m wide; a 9:16 window shows 6.7 m).
+- S52: kerb posts ride a near-kerb strip at 1.4 (3A: posts on the 1.0 road slid 1440 px). About 3600 px of road for 1 s at 20 m/s; tiling not tested.
+- S55: roll-safe plates (sky +800 px wide / +1200 px up, ground +1200 px down) measured 0 gaps from 0 to 90 degrees. Open question: rotating camera or tracking only (decision 13d).
+- Layout masters: `masters_v2/BG5_house_*`, `BG5_road_*`; pilots T5, T6, T7.

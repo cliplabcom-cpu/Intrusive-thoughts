@@ -1,0 +1,50 @@
+shot,bg,ppm,zoom_16x9_assumed,key_span_m,key_span_after_rule_m,window_9x16_m_at_same_zoom,verdict,note
+S01,BG1,240,1.0,5.5,2.2,2.53,CONSTRAINT,Teacher stands 'at the edge' of the wide: cropped out of a vertical. Rule: teacher within 1.0 m of the cake desk.
+S03,BG1,240,1.8,1.5,,1.41,REFRAME,Low profile child+cake. 8% punch-in at impact narrows the window further: keep flame/cake gap <= 0.35 m.
+S04,BG1,240,2.6,1.6,,0.97,REFRAME,MCU frosted face is fine; teacher laughing behind plates is secondary. Pull-back ECU->MCU: use the same z-range in 9:16.
+S05,BG1,240,1.0,5.5,,2.53,RECOMPOSE,Child's frosting smear + exam rows + teacher back turned cannot share a 2.5 m window. Smear is ~10 px at wide in BOTH formats (backlog).
+S07,BG1,240,2.6,0.8,,0.97,SIMPLE,"MCU child + desk edge. Handheld jitter is applied to the 9:16 window, not baked into the plate."
+S09,BG1,240,1.0,6.5,,2.53,RECOMPOSE,Frozen class + chalk snap + papers mid-air + child in corner. Match-cut anchor to S10 must be the corner (see guide).
+S10,BG1,240,1.0,1.2,,2.53,SIMPLE,Corner frame is narrow: SIMPLE. Anchor shared with S09 end frame.
+S11,BG1,240,1.6,1.9,,1.58,REFRAME,"Teen at left, teacher enters from right, paper slam beside head. Fits when 9:16 framing is wider than the 16:9 (z<=1.0)."
+S13,BG1,240,1.2,2.5,1.9,2.11,CONSTRAINT,Whip: arm-swing shadow + teacher head snap + glasses. Keep the arc inside 1.9 m.
+S14,BG1,240,1.0,6.0,,2.53,RECOMPOSE,"Two gags (pencil off desk, glasses on board ledge) are ~5 m apart. Needs two vertical cut-ins."
+S15,BG2,330,1.4,1.0,,1.31,SIMPLE,Stamp is a graphic: GFX-STAMP needs a 9:16 version. Whip-pan to S16 is a plate move: re-check per format.
+S16,BG2,330,1.0,1.9,1.4,1.84,CONSTRAINT,Teen and bully 450 px apart in the 3A layout (1.9 m span). Rule: centres <= 0.9 m apart.
+S17,BG2,330,1.0,1.9,1.5,1.84,CONSTRAINT,Same staging; backpack raised overhead needs 2.3 m of height: fits (3.27 m tall window).
+S19,BG2,330,1.6,1.9,1.2,1.15,CONSTRAINT,Waist-up two-shot at contact. Fits at z<=1.4 once the staging rule holds.
+S20,BG2,330,2.6,1.0,,0.71,REFRAME,MCU bully; teen's raised hands at the left edge. Fit at z<=1.8.
+S21,BG2,330,1.0,2.2,1.6,1.84,CONSTRAINT,Haymaker + duck + locker dent. 3A dent locker (x 480-600) is unreachable: put the dent locker directly behind the teen.
+S22,BG2,330,1.0,1.3,,1.84,SIMPLE,"Headlock/noogie, +-4 px shake applied to figures."
+S23,BG2,330,1.0,1.5,,1.84,SIMPLE,Boxer stance + finger curl.
+S24,BG2,330,4.0,0.7,,0.46,REFRAME,ECU: fits at z<=2.3 (smaller than 16:9). Impact ring is a GFX: author vertical-safe.
+S25,BG2,330,1.0,2.8,,1.84,PAN,"Teen falls flat (1.55 m plank) while bully picks up cap: two beats ~2.8 m apart. One 0.9 s pan from body to bully, or a cut-in."
+S26,BG4,240,1.5,1.2,,1.69,SIMPLE,Dead-centre sofa shot: SIMPLE. Injuries on the face read better in portrait.
+S27,BG4,240,1.5,1.2,,1.69,SIMPLE,Push-in to MCU: SIMPLE.
+S28,BG4,240,2.6,0.8,,0.97,SIMPLE,MCU juice box: SIMPLE. Calendar-flip wipe needs a vertical direction (up) in 9:16.
+S29,BG3,250,1.6,2.0,,1.52,REFRAME,Desk + plant + cup + crush walking past: fits at z<=1.0 framing.
+S30,BG3,250,1.6,3.7,,1.52,TRACK,Track follows the character in a 607 px window: her desk enters in the last ~0.4 s. Dedicated camera path.
+S31,BG3,250,2.0,1.6,,1.21,REFRAME,Two-shot over shoulder at her desk; fits at z<=1.4.
+S34,BG3,250,1.6,2.6,,1.52,PAN,"Photo+plant on desk, boss storms in from the side: window starts on the desk, pans to the boss entrance, then snap-zoom."
+S35,BG3,250,3.0,1.1,,0.81,REFRAME,CU: protagonist + finger at frame edge + soft photo: fits at z<=1.8.
+S36,BG3,250,1.6,1.8,,1.52,REFRAME,Man on desk is ~622 px tall (desk 185 + man 437): 16:9 crop must be about y 80-800 (3A C1 crop y 260-980 cuts the head). Portrait window shows it whole.
+S37,BG3,250,1.0,4.5,,2.43,RECOMPOSE,Frozen office silhouettes + a stapler (0.15 m = ~37 px) drop: stapler needs a cut-in in both formats.
+S38,BG3,250,1.2,2.0,,2.02,TRACK,Exit walk with box: only the last ~2 m of walk is possible in 1.3 s (1.5 m/s).
+S39,BG4,240,1.6,1.8,,1.58,REFRAME,"Sofa two-shot, box on lap: fits at z<=1.5. Seated REV2 poses are NOT drawn yet."
+S40,BG4,240,1.0,5.5,,2.53,RECOMPOSE,Vertical split with a jar on the divider: needs a horizontal split and a re-stack of A1-A3 (see guide).
+S41,BG4,240,1.6,2.2,,1.58,REFRAME,"Table, jar, plant, two mugs, her entrance. Tilt-down to the small plant is the S42 match-cut anchor."
+S42,BG5,90,1.0,18.0,,6.74,RECOMPOSE,House is ~18 m wide: a 6.7 m portrait window cannot show it. Use a vertical crane-up reveal instead of a lateral pull-back.
+S43,BG5,90,2.5,3.0,,2.7,REFRAME,Son+daughter+bike 3 m: fits at z<=2.0 (needs 4K plate detail).
+S44,BG4,240,1.0,5.5,,2.53,TRACK,Cabinet (left third) to hook (right third) are ~860 px apart: window travels ~2x the 16:9 track.
+S45,BG4,1400,1.0,0.96,,0.43,EXTEND,Each photo must read at 70% of the delivered width: the 9:16 window must be ~1914 plate px wide = 3403 px tall. Wall plate needs vertical extension.
+S46,BG4,240,1.0,3.0,2.1,2.53,CONSTRAINT,Armchair + floor-to-ceiling window with the bike visible. Rule: window pane <= 2.1 m wide.
+S47,BG4,240,5.0,0.4,,0.51,SIMPLE,ECU of framed sepia photo: SIMPLE if the S33 panel art is cropped portrait.
+S48,BG4,240,1.6,1.2,,1.58,SIMPLE,"Vertical window + sill photo: SIMPLE, better in portrait."
+S50,BG4,240,1.0,4.8,,2.53,PAN,Hook -> door is ~4.8 m: window follows him left to the door.
+S51,BG5,180,2.0,2.1,,1.69,REFRAME,Low medium on bike mounting: SIMPLE.
+S52,BG5,180,1.0,2.1,,3.37,TRACK,"Bike-locked window; parallax identical, just narrower. Bike is 62% of the window width."
+S54,BG5,180,1.0,2.5,,3.37,SIMPLE,Low-angle wide: SIMPLE.
+S55,BG5,180,1.0,2.1,,3.37,SIMPLE,Wheelie rotating past vertical suits portrait. Needs the roll-safe plate.
+S56,BG5,180,1.0,3.0,,3.37,SIMPLE,Bike flips out of frame; keep the distant bird inside the central window.
+S57,BG5,180,1.0,3.6,2.8,3.37,CONSTRAINT,Upside-down bike + rolling helmet: helmet must stop within 0.7 m of the bike.
+S58,BG5,180,2.0,1.6,,1.69,REFRAME,Medium -> ECU of the grandfather on the grass: SIMPLE.

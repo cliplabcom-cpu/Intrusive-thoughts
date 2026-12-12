@@ -52,3 +52,9 @@ Classroom wall set, chalkboard with tray, wall clock, window, student desk and c
 ## Risks
 - The corner sits at the left third, **outside a centre 9:16 window** (S09-S13 need their own vertical crop if the film is vertical).
 - S10 may be merged into S11 under the runtime cut ladder; if so the AGE 16 caption moves to S11 and the match frame is lost. This is a story decision, not an environment one.
+
+## Stage 3B amendments
+- Scale: ppm 240; door 487 px, chalkboard 3.0 x 1.2 m with the sill at 0.9 m, desks 0.74 m (178 px). Child desk size is an open question (backlog).
+- 9:16: S01 stage the teacher within 1.0 m of the cake desk (CONSTRAINT). S05, S09 and S14 need dedicated vertical compositions (RECOMPOSE). S10 is a SIMPLE crop; the corner anchor is shared with the S09 end frame. See `VERTICAL_CROP_GUIDE.md`.
+- Overscan 106% on plates used for S03 (8% punch), S07 (jitter) and S13 (whip).
+- Layout master: `05_Visual_Assets/masters_v2/BG1_classroom_16x9_v2_with_9x16.png`.

@@ -1,4 +1,4 @@
-# INTRUSIVE THOUGHTS: Stage 3A QC Report
+# INTRUSIVE THOUGHTS: Stage 3A QC Report (updated for Stage 3B at the end)
 
 **Scope:** planning documents and six layout boards. No production art exists, so no art has been QC'd.
 **Legend:** TESTED = a script or a viewed render confirmed it. CHECKED BY READING = I compared documents by eye. NOT VERIFIED = could not be done, or is my estimate.
@@ -41,3 +41,50 @@
 
 ## Not touched
 Character sheets, the script and the storyboard were not modified. No animation started. No final environment art was generated. Existing project files were left intact; all new work is in `04_Environments_and_Props/` and `05_Visual_Assets/`.
+
+---
+
+# STAGE 3B UPDATE: technical validation (2026-12-13)
+
+**Legend:** PASS / FAIL / NOT TESTED. PASS means a script or a viewed render confirmed it **on proxy art** (flat blocks), not on final art. "As drawn" means the 3A plan.
+
+## Requirement checklist
+
+| # | Requirement | Result | Evidence |
+|---|---|---|---|
+| A1 | 16:9 stays the master | PASS | masters_v2/, all plates 1920x1080 (2x for production) |
+| A2 | 9:16 guide for every relevant environment and shot | PASS (analytic) | VERTICAL_CROP_GUIDE.md covers 49 shots; 7 overlay masters. BG4 family room and apartment have no overlay image (table only). |
+| A3 | Identify simple crop vs reposition vs dedicated vertical | PASS | 13 SIMPLE, 14 REFRAME, 8 CONSTRAINT, 3 PAN, 4 TRACK, 1 EXTEND, 6 RECOMPOSE. Estimates, not measured on final art. |
+| A4 | Characters, props and story detail visible in both formats | **FAIL as drawn** | 7 shots need dedicated vertical work (6 RECOMPOSE + 1 EXTEND) and 8 need approved staging rules |
+| A5 | Not a plain centre crop | PASS | windows follow staging, tracks, pans |
+| A6 | Actual safe boundaries for major camera moves | PASS | S30, S38, S44, S45, S52, S55 in the guide and the pilot videos |
+| P1 | Foreground / midground / background / interaction objects / shadows separated | PASS (BG3 has all five; BG4 hall, BG5 house and road have the layers listed in the report, no separate shadow layer) |
+| P2 | At least one real camera movement | PASS | 7 videos |
+| P3 | No gaps between layers | PASS for the proposed (B) plates; **FAIL** S55 as drawn (gaps at every angle above 0) | results.json |
+| P4 | No unwanted sliding or floating | **FAIL as drawn**: S44 hook 172 px, S42 plant 842 px, S52 kerb posts 1440 px. PASS (0 px) for the B variants | results.json |
+| P5 | No perspective inconsistency, no distorted furniture or architecture | **NOT TESTED** for perspective (flat side-on plates only); **FAIL** for furniture proportions on the 3A boards | SCALE_VALIDATION.md |
+| P6 | No exposed empty areas during movement | PASS for B variants and the S55 roll-safe plate | results.json |
+| P7 | Parallax speeds tested, not estimated | PASS for measured px/frame and render-vs-analytic (0.28 px worst); **NOT TESTED** by a human watching the videos | results.json, render_vs_analytic.json |
+| P8 | Walkable shot timing | **FAIL as drawn**: S30 5.8 m/s, S38 12.6 m/s. PASS for B (2.0, 1.5 m/s) | results.json |
+| S1 | Scale sheet: child, teen, adult, grandfather + door, desk, sofa, motorcycle | PASS | SCALE_00 |
+| S2 | Character height, furniture proportions | PASS for the proposed budget; **FAIL** for the 3A boards (sofa about 45% too big, desks, door, bike) | SCALE_VALIDATION.md |
+| S3 | Floor contact | PASS by construction only | not an independent test |
+| S4 | Perspective | **NOT TESTED** | |
+| S5 | Classroom, corridor, office, wealthy house attention | PASS | SCALE_01-05 |
+| S6 | Approved characters not modified | PASS | cut-outs by background removal; heights within 2.9% of published |
+| S7 | Seated / profile / action poses vs furniture | **NOT TESTED** | only standing front views exist |
+| C1 | Every shot affected by the revisions identified | PASS | ENV_STORYBOARD_COMPATIBILITY.md: 12 P1, 13 P2, 11 P3, 13 none; 11 FLAT shots independent |
+| C2 | No silent change to story, dialogue, characters, order | PASS | recommendations only |
+| C3 | Minor issues in a separate backlog | PASS | VISUAL_BACKLOG.md |
+| D1 | Updated environment specs | PASS | Stage 3B amendments appended to ENVIRONMENT_BIBLE.md and BG1-BG5 docs |
+| D2 | Tiling / loop seams | **NOT TESTED** | long strips only |
+| D3 | S15 -> S16 whip-pan, 6% overscan punch | **NOT TESTED** | analytic only |
+| D4 | Final-art readability on a phone | **NOT TESTED** | no final art exists |
+
+## Gate for mass environment generation
+
+**Not yet open.** The layer-structure pilots pass for the B variants, but the 3A layouts for S21, S30, S38, S42, S44, S45, S52 and S55 fail as drawn, the fixes need your approval (OPEN_DECISIONS item 13), and nobody has watched the pilot videos yet. Once you approve, the B variants become the production layouts and the package goes to final environment production.
+
+## Bug found and fixed during Stage 3B (in my own tooling)
+
+`screen_pos()` had the rotation sign inverted relative to `render()`. Found by the marker test; fixed. Sliding tests ran without rotation, so their results did not change.

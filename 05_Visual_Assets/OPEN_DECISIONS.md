@@ -9,7 +9,7 @@ Item numbers are fixed because other Stage 3A files refer to them (`BG1_Classroo
 |---|---|---|---|
 | 1 | REV2 cross-check: 3 of 13 sheets opened, 2 issues found | Colour checks at G1 | Review the findings table |
 | 2 | Fight injury: unresolved | Nothing in Stage 3A; BG4 family dressing | Your call, in the story |
-| 3 | Aspect ratio (9:16 or 16:9) | Final plate composition (gate G2) | Decide before mass generation |
+| 3 | Aspect ratio: **RESOLVED 2026-12-11** (16:9 master + 9:16 guides) | Nothing | Per-shot 9:16 work: see item 13 |
 | 4 | Runtime 2:10.3 vs the 2:00 ceiling | Nothing in Stage 3A | Your call |
 | 5 | Cyan field wording vs cyan exclusivity | Colour-field asset names | Approve the proposed wording |
 | 6 | S45 photo-wall tilt-up needs a taller plate | ENV-04W | Approve the taller plate, or a fallback |
@@ -44,10 +44,8 @@ As I read the V2 documents: S21 to S25 show no blow landing beyond the chin tap,
 What Stage 3A did: **nothing.** BG4 family dressing (S26-S28) adds no first-aid kit, no parent and no explanatory object, so the question stays exactly where you left it. The injuries are character art and are not touched here.
 Needs from you: the decision, made in the story.
 
-## 3. Aspect ratio is undecided (V2 decision 8)
-I did **not** choose it. The masters are drawn at 3840 x 2160 (16:9) so either is possible. A 9:16 window cut from that master is about 1215 x 2160.
-My estimate per shot, from the width each staging needs (not measured, not tested on a phone): **20 shots fit, 16 need a pan, 24 need recomposing.** Per-shot flags are in `generated/SHOT_COVERAGE_MATRIX.md`.
-Recommendation: decide before gate G2 (mass generation). After that, recomposing costs redrawn plates, not just new crops.
+## 3. Aspect ratio: RESOLVED (2026-12-11)
+You decided: **16:9 is the master; 9:16 is delivered from crop guides.** The Stage 3A estimate in this item (20 fit / 16 pan / 24 recompose) was my width guess and is **superseded** by the Stage 3B analysis: 13 SIMPLE, 14 REFRAME, 8 CONSTRAINT, 3 PAN, 4 TRACK, 1 EXTEND, 6 RECOMPOSE out of 49 environment shots (`04_Environments_and_Props/VERTICAL_CROP_GUIDE.md`). Those numbers are still estimates, not measured on final art.
 
 ## 4. Runtime: planned 2:10.3, ceiling 2:00 (documented, not solved)
 Scene boundaries are 0:56.2, 1:44.4 and 2:10.3. The planned total is 10.3 s over the brief's ceiling.
@@ -62,7 +60,7 @@ Asset consequences only:
 `V2_PRODUCTION_GUIDE.md` 7.1 lists a "cyan-thought field" among the flat colour fields. That conflicts with the rule that cyan appears only inside thought-bursts (9 bursts).
 Proposal, not applied to the V2 files: cyan halftone exists only in `THT-` layers; the colour fields that sit in reality use a neutral halftone (`GFX-HT`). A script (`tools/check_cyan.py`) checks images for stray cyan.
 
-## 6. S45 photo-wall tilt-up needs a taller plate
+## 6. S45 photo-wall tilt-up needs a taller plate (Stage 3B: see item 13b)
 The three stops (café photo with the jar, wedding, family) are drawn as one strip of six bays, 1.39x taller than a normal frame, so the tilt-up has art to move over (ENV-04W).
 If you would rather not draw a taller plate, a possible fallback is the jar on a lower shelf in the same frame as the first photo. **That is a suggestion only and changes the staging, so I did not apply it.**
 
@@ -83,3 +81,15 @@ The hook sits in the hall bay (B1) with the entry door off-frame; the door bang 
 
 ## 12. Existing 7-day plan, Day 2
 The guide's Day 2 puts all five backgrounds with dressings, all props, the plant, the motorcycle and the frames in one day. Against 100 planned assets that looks unrealistic (my estimate, not measured). `PRODUCTION_SCHEDULE.md` proposes gated phases instead. Nothing in the guide was edited.
+
+## 13. Stage 3B decisions (from `04_Environments_and_Props/ENV_STORYBOARD_COMPATIBILITY.md`)
+| # | Decision | Recommendation (not applied) |
+|---|---|---|
+| 13a | Office re-layout: her cubicle about 1500 px from his, S38 starts near the door | Needed: the 3A plate implies 5.8 m/s (S30) and 12.6 m/s (S38) |
+| 13b | New asset ENV-04M, the macro photo wall for S45 (asset count 100 -> 101, register **not** rebuilt) | Needed: a 1340 px photo is 5.6 m wide on the room plate |
+| 13c | Corridor: dent locker directly behind the teen, figures 0.9 m apart for S16-S25 | Fixes S21 reach and the 9:16 window |
+| 13d | S55: rotating camera, or a camera that only tracks with the bike? | Wording is ambiguous; roll needs roll-safe plates |
+| 13e | S44 -> S45 positional jump (1.22 bays vs 2.0 bays) | Re-place the S45 start, or accept the cut |
+| 13f | Hero-prop exaggeration rule (trophy, magazine, plant up to about 3x) and norm sofa/desk/door sizes | Needed for the scale budget |
+| 13g | 9:16 dedicated compositions for S05/S09/S14/S37/S40/S42 | Extra art, only if 9:16 delivery is confirmed for these shots |
+| 13h | Match-cut anchors per format (S41 -> S42, S09 -> S10) | Proposed in the guide |

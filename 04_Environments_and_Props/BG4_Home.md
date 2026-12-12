@@ -102,3 +102,12 @@ Skeleton bones (door, window, floor line), sofa x3, lamp x3, rug, armchair, side
 - Six bays are driven by the planned photo size (about 70% of frame width) and the track described in S44-S45; if the photo size changes, the bay count changes.
 - In a 9:16 delivery every shot here except S47 would need either a pan or its own composition.
 - **The fight-injury question stays open** (`OPEN_DECISIONS.md`, item 2). BG4 family dressing (S26-S28) shows only what STORYBOARD_V2 lists: sofa, lamp, TV off, ice pack, juice box. It adds no first-aid kit, no parent and no object that would *explain* the injuries.
+
+## Stage 3B amendments (pending approval)
+- Scale: ppm 240; sofa 2.0 x 0.85 m (3A: 3.3 x 1.2 m), armchair 0.9 x 0.85 m, table 0.74 m, wealthy entrance door 2.4 m (declared exaggeration), cabinet 2.0 m.
+- Wealthy hall (S44): hook wall-mounted on the wall layer; chandelier belongs in bay A, not in the S44 frame (bay B1). Pilot T3: hook slide 172 px as drawn, 0 px mounted.
+- **ENV-04M (proposed new asset):** macro photo wall at ppm 1400 for S45, with one common hang line and the camera staying up after the tilt. Room-scale bays A, B1, C keep S44 and S46. Pilot T4.
+- S45 moves: 397 px/frame at 24 fps between stops: motion smear needed.
+- S46: window pane <= 2.1 m so the grandfather and the bike-through-glass fit a 607 px window.
+- S40 in 9:16: horizontal split, jar on the divider centre (RECOMPOSE).
+- Layout masters: `masters_v2/BG4_wealthy_hall_*` and `BG4_photo_wall_macro_*`.

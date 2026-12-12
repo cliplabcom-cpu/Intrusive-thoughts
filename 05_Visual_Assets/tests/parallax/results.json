@@ -1,0 +1,292 @@
+{
+ "T1_S30_BG3_A": {
+  "frames": 61,
+  "gap_px_worst": 0,
+  "gap_first_frame": null,
+  "gap_bbox": null,
+  "contact_drift_px": {
+   "L4 desk props (tiny plant) on L3 cubicles+desks+door": 0.0,
+   "L5 floor shadows on L1 floor": 0.0
+  },
+  "run_out_layers": [
+   [
+    "char adult (REV2 cutout)",
+    "object",
+    4000
+   ],
+   [
+    "L6 foreground plant",
+    "object",
+    256
+   ]
+  ],
+  "px_per_frame_24fps": {
+   "L0 wall+windows": 27.3,
+   "L1 floor": 91.0,
+   "L2 far row + silhouettes": 54.6,
+   "L3 cubicles+desks+door": 91.0,
+   "L4 desk props (tiny plant)": 91.0,
+   "char adult (REV2 cutout)": 63.3,
+   "L5 floor shadows": 91.0,
+   "L6 foreground plant": 127.3
+  },
+  "camera_travel_px": 2240,
+  "char_distance_m": 10.5,
+  "implied_speed_m_per_s": 5.8,
+  "cartoon_stride_limit_m_per_s": 3.3
+ },
+ "T1_S30_BG3_B": {
+  "frames": 61,
+  "gap_px_worst": 0,
+  "gap_first_frame": null,
+  "gap_bbox": null,
+  "contact_drift_px": {
+   "L4 desk props (tiny plant) on L3 cubicles+desks+door": 0.0,
+   "L5 floor shadows on L1 floor": 0.0
+  },
+  "run_out_layers": [
+   [
+    "char adult (REV2 cutout)",
+    "object",
+    2300
+   ]
+  ],
+  "px_per_frame_24fps": {
+   "L0 wall+windows": 9.6,
+   "L1 floor": 31.9,
+   "L2 far row + silhouettes": 19.2,
+   "L3 cubicles+desks+door": 31.9,
+   "L4 desk props (tiny plant)": 31.9,
+   "char adult (REV2 cutout)": 30.9,
+   "L5 floor shadows": 31.9,
+   "L6 foreground plant": 44.7
+  },
+  "camera_travel_px": 540,
+  "char_distance_m": 3.7,
+  "implied_speed_m_per_s": 2.0,
+  "cartoon_stride_limit_m_per_s": 3.3
+ },
+ "T2_S38_BG3_A": {
+  "reading": "whole walk from his desk (x=420) to the 3A door (x=4500)",
+  "char_distance_m": 16.3,
+  "implied_speed_m_per_s": 12.6,
+  "camera_travel_px": 2580,
+  "note": "analytic only: not a walkable shot"
+ },
+ "T2_S38_BG3_B": {
+  "frames": 32,
+  "gap_px_worst": 0,
+  "gap_first_frame": null,
+  "gap_bbox": null,
+  "contact_drift_px": {
+   "L4 desk props (tiny plant) on L3 cubicles+desks+door": 0.0,
+   "L5 floor shadows on L1 floor": 0.0
+  },
+  "run_out_layers": [
+   [
+    "char adult (REV2 cutout)",
+    "object",
+    3680
+   ]
+  ],
+  "px_per_frame_24fps": {
+   "L0 wall+windows": 2.9,
+   "L1 floor": 9.6,
+   "L2 far row + silhouettes": 5.7,
+   "L3 cubicles+desks+door": 9.6,
+   "L4 desk props (tiny plant)": 9.6,
+   "char adult (REV2 cutout)": 24.0,
+   "L5 floor shadows": 9.6,
+   "L6 foreground plant": 13.4
+  },
+  "char_distance_m": 2.0,
+  "implied_speed_m_per_s": 1.5
+ },
+ "T3_S44_BG4_hall_A": {
+  "frames": 68,
+  "gap_px_worst": 0,
+  "gap_first_frame": null,
+  "gap_bbox": null,
+  "contact_drift_px": {
+   "L1 magazine (wall-mounted) on L0 back wall": 0.0,
+   "L4 hook (3A: foreground layer) on L0 back wall": 172.03
+  },
+  "run_out_layers": [],
+  "px_per_frame_24fps": {
+   "L0 back wall": 8.6,
+   "L1 magazine (wall-mounted)": 8.6,
+   "L4 hook (3A: foreground layer)": 12.5,
+   "L2 floor": 9.6,
+   "L3 trophy cabinet": 9.6,
+   "L5 chandelier (FG)": 12.5
+  }
+ },
+ "T3_S44_BG4_hall_B": {
+  "frames": 68,
+  "gap_px_worst": 0,
+  "gap_first_frame": null,
+  "gap_bbox": null,
+  "contact_drift_px": {
+   "L1 magazine (wall-mounted) on L0 back wall": 0.0,
+   "L1b hook (wall-mounted) on L0 back wall": 0.0
+  },
+  "run_out_layers": [],
+  "px_per_frame_24fps": {
+   "L0 back wall": 8.6,
+   "L1 magazine (wall-mounted)": 8.6,
+   "L1b hook (wall-mounted)": 8.6,
+   "L2 floor": 9.6,
+   "L3 trophy cabinet": 9.6,
+   "L5 chandelier (FG)": 12.5
+  }
+ },
+ "T4_S45_BG4_wall_A": {
+  "frames": 121,
+  "gap_px_worst": 0,
+  "gap_first_frame": null,
+  "gap_bbox": null,
+  "contact_drift_px": {
+   "L1 photo frames (wall-mounted) on L0 wall": 0.0
+  },
+  "run_out_layers": [],
+  "px_per_frame_24fps": {
+   "L0 wall": 357.4,
+   "L1 photo frames (wall-mounted)": 357.4,
+   "L2 console + jar": 397.1
+  },
+  "ppm": 240,
+  "photo_width_m": 5.58,
+  "photo_norm_m": 1.0,
+  "photo_vs_norm_x": 5.58
+ },
+ "T4_S45_BG4_wall_B": {
+  "frames": 121,
+  "gap_px_worst": 0,
+  "gap_first_frame": null,
+  "gap_bbox": null,
+  "contact_drift_px": {
+   "L1 photo frames (wall-mounted) on L0 wall": 0.0
+  },
+  "run_out_layers": [],
+  "px_per_frame_24fps": {
+   "L0 wall": 357.4,
+   "L1 photo frames (wall-mounted)": 357.4,
+   "L2 console + jar": 397.1
+  },
+  "ppm": 1400,
+  "photo_width_m": 0.96,
+  "photo_norm_m": 1.0,
+  "photo_vs_norm_x": 0.96,
+  "whip_px_per_frame_24fps": 397.1,
+  "whip_px_per_step_12fps": 794.2
+ },
+ "T5_S42_BG5_pullback_A": {
+  "frames": 63,
+  "gap_px_worst": 0,
+  "gap_first_frame": null,
+  "gap_bbox": null,
+  "contact_drift_px": {
+   "L5 motorcycle on L4 drive": 0.0,
+   "L6 plant in pot (FG) on L4 drive": 842.4
+  },
+  "run_out_layers": [],
+  "px_per_frame_24fps": {
+   "L0 sky": 26.6,
+   "L1 far trees": 52.6,
+   "L2 house": 63.1,
+   "L3 hedge+lamp": 63.1,
+   "L4 drive": 63.1,
+   "L5 motorcycle": 63.1,
+   "L6 plant in pot (FG)": 94.7
+  },
+  "start_zoom": 3.7,
+  "source_px_per_output_px_at_start_1080p": 0.27,
+  "upscale_needed_at_1080p": 3.7,
+  "upscale_needed_at_4k": 1.85
+ },
+ "T5_S42_BG5_pullback_B": {
+  "frames": 63,
+  "gap_px_worst": 0,
+  "gap_first_frame": null,
+  "gap_bbox": null,
+  "contact_drift_px": {
+   "L5 motorcycle on L4 drive": 0.0,
+   "L6 plant in pot (FG) on L4 drive": 0.0
+  },
+  "run_out_layers": [],
+  "px_per_frame_24fps": {
+   "L0 sky": 26.6,
+   "L1 far trees": 52.6,
+   "L2 house": 63.1,
+   "L3 hedge+lamp": 63.1,
+   "L4 drive": 63.1,
+   "L5 motorcycle": 63.1,
+   "L6 plant in pot (FG)": 63.1
+  },
+  "start_zoom": 3.7,
+  "source_px_per_output_px_at_start_1080p": 0.27,
+  "upscale_needed_at_1080p": 3.7,
+  "upscale_needed_at_4k": 1.85
+ },
+ "T6_S52_BG5_road_A": {
+  "frames": 25,
+  "gap_px_worst": 0,
+  "gap_first_frame": null,
+  "gap_bbox": null,
+  "contact_drift_px": {
+   "L4 kerb posts on L3 road": 1440.0
+  },
+  "run_out_layers": [],
+  "px_per_frame_24fps": {
+   "L0 sky": 0.0,
+   "L1 far hills": 15.0,
+   "L2 verge": 105.0,
+   "L3 road": 150.0,
+   "L4 kerb posts": 210.0
+  },
+  "bike_speed_m_per_s": 20,
+  "road_px_per_s": 3600
+ },
+ "T6_S52_BG5_road_B": {
+  "frames": 25,
+  "gap_px_worst": 0,
+  "gap_first_frame": null,
+  "gap_bbox": null,
+  "contact_drift_px": {
+   "L4b kerb posts on L4a near kerb strip": 0.0
+  },
+  "run_out_layers": [],
+  "px_per_frame_24fps": {
+   "L0 sky": 0.0,
+   "L1 far hills": 15.0,
+   "L2 verge": 105.0,
+   "L3 road": 150.0,
+   "L4a near kerb strip": 210.0,
+   "L4b kerb posts": 210.0
+  },
+  "bike_speed_m_per_s": 20,
+  "road_px_per_s": 3600
+ },
+ "T7_S55_roll_as_drawn": {
+  "gap_px_by_angle_deg": {
+   "0": 0,
+   "15": 229704,
+   "30": 407518,
+   "45": 549742,
+   "60": 726756,
+   "75": 866054,
+   "90": 907200
+  }
+ },
+ "T7_S55_roll_roll_safe": {
+  "gap_px_by_angle_deg": {
+   "0": 0,
+   "15": 0,
+   "30": 0,
+   "45": 0,
+   "60": 0,
+   "75": 0,
+   "90": 0
+  }
+ }
+}

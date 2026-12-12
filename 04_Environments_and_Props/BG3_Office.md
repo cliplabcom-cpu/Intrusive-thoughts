@@ -50,3 +50,10 @@ Cubicle panel, desk, monitor, window band, ceiling light, door, silhouette set (
 ## Risks
 - The plate is the widest after the wealthy strip; S30 and S38 need a **moving 9:16 window** if the film is vertical.
 - S36 (rant, desk leap) is the hardest cutout in the scene; the desk surface must be flat and uncluttered so he can stand on it.
+
+## Stage 3B amendments (pending approval of the re-layout)
+- Scale: ppm 250; panel 375 px, desk top 185 px, monitor 92 px, door 507 px (the 3A desks were about 70 px and the monitor 130 px).
+- Layout: plate 3840 px wide; his cubicle x 120, her cubicle x 1500, door x 3300 (3A: 4800 px, her desk 3200, door 4500). Measured: S30 2.0 m/s (3A 5.8 m/s); S38 uses the last ~2 m only (1.5 m/s).
+- Layers: wall 0.3, far row 0.6, mid 1.0 (cubicles, desks, door, floor), desk props and shadows on the mid layer, foreground plants 1.4 **outside the character lane** (a foreground plant covered the protagonist in the pilot).
+- S36 crop about y 80-800 (a man on the desk is about 622 px tall).
+- Layout master: `masters_v2/BG3_office_16x9_v2_with_9x16.png`; pilots T1, T2.

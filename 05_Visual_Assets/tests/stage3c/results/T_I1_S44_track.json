@@ -1,0 +1,32 @@
+{
+ "test": "T-I1 S44 lateral track",
+ "frames": 68,
+ "travel_px": 430.0,
+ "avg_speed_pct_frame_per_s": 8.0,
+ "peak_speed_pct_frame_per_s": 12.0,
+ "storyboard": "about 8% of frame width per second, eased at both ends",
+ "trophy_in_frame_during_0p3_to_1p4": true,
+ "trophy_screen_x_range": [
+  313,
+  894
+ ],
+ "magazine_in_frame_during_1p4_to_2p2": true,
+ "magazine_screen_x_at_1p4": [
+  979,
+  1243
+ ],
+ "magazine_screen_x_at_2p2": [
+  836,
+  1100
+ ],
+ "hook_in_right_third_during_2p0_to_2p8": true,
+ "hook_screen_x_end": 1564,
+ "cabinet_in_left_third_at_end": true,
+ "cabinet_right_edge_end": 622,
+ "wall_vs_furniture_parallax_drift_px": -34.4,
+ "coverage_gap_px": 0,
+ "shelf_left_end_screen_x_at_end": 1834,
+ "jar_screen_x_at_end": 1984,
+ "verdict": "PASS (camera geometry only)",
+ "not_modelled": "son/daughter foreground action, door close, per-beat timing of the BEST COFFEE read; no character art in the frames"
+}

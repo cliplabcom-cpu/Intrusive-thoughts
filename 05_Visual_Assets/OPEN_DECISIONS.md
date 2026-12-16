@@ -93,3 +93,17 @@ The guide's Day 2 puts all five backgrounds with dressings, all props, the plant
 | 13f | Hero-prop exaggeration rule (trophy, magazine, plant up to about 3x) and norm sofa/desk/door sizes | Needed for the scale budget |
 | 13g | 9:16 dedicated compositions for S05/S09/S14/S37/S40/S42 | Extra art, only if 9:16 delivery is confirmed for these shots |
 | 13h | Match-cut anchors per format (S41 -> S42, S09 -> S10) | Proposed in the guide |
+
+## 14. Stage 3C status of section 13 and new decisions (from `04_Environments_and_Props/STAGE3C_QC_REPORT.md`; nothing here is approved)
+| # | Item | Stage 3C result | Recommendation (not applied) |
+|---|---|---|---|
+| 13b | ENV-04M macro photo wall | Artwork delivered and tested (stops land on anchors; 16:9 and 9:16 covered). Toddler and baby in the family photo are labelled placeholders | Approve or reject ENV-04M; supply or approve child art and the S08 baby pose |
+| 13c | Corridor staging | Built and tested: dent locker 740-860 behind the teen, 0.90 m apart | Approve the staging; S17 backpack grab still needs a bully step or a teen turn |
+| 13d | S55 camera | Both options rendered; rolling passes (0 gaps 0-180 degrees, tyre pinned); tracking leaves the 9:16 window | **Rolling with the bike** (literal storyboard wording) |
+| 13e | S44 -> S45 | Hard cut, push-in inside the 0.5 s jar hold, cross-dissolve strip. Push-in geometry exact (0.06 px) but line weight pops (4.7x ink) | Your choice of cut, push-in or dissolve |
+| 13h | S41 -> S42 match cut | Measured: option A (S41 ends at z 5.78) matches size and position; option B (storyboard camera) matches position only (plant 22% of S42 size) | A if a push-in at the end of S41 is acceptable |
+| 14a | S45 stop 1 timing | Storyboard leaves no time for the tilt (jar 0.5 s + photo 1.0 s = 1.5 s) | Tilt 0.2 s, photo settled 0.8 s, or lengthen stop 1 |
+| 14b | S42 in 9:16 and rendering path | 9:16 wide end does not fit (720 > 607 units); raster path is soft below z 3.2 | Vertical crane-up framing; render S42 from the vector camera |
+| 14c | S52 road dash aliasing | Dashes crawl -10 px/frame at the assumed 20 m/s | Motion blur, or change the dash period |
+| 14d | Luminance contrast of the orange against grey floors, blue lockers | Fails the 1.5 luminance rule (hue and ink still separate) | Accept after looking at `T_A_phone_size_preview.png`, or darken BG2 floor and house paving |
+| 14e | Fight-injury explanation, 2:10.3 runtime | Untouched by Stage 3C | Separate creative decisions |

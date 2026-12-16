@@ -64,3 +64,7 @@ House front (glass volume, stone base, timber cladding, flat roof), front door, 
 - S52: kerb posts ride a near-kerb strip at 1.4 (3A: posts on the 1.0 road slid 1440 px). About 3600 px of road for 1 s at 20 m/s; tiling not tested.
 - S55: roll-safe plates (sky +800 px wide / +1200 px up, ground +1200 px down) measured 0 gaps from 0 to 90 degrees. Open question: rotating camera or tracking only (decision 13d).
 - Layout masters: `masters_v2/BG5_house_*`, `BG5_road_*`; pilots T5, T6, T7.
+
+
+## Stage 3C amendment
+Actual artwork, tests and corrections for this environment are in `STAGE3C_QC_REPORT.md`, `STAGE3C_LAYOUT_AND_CROP_AMENDMENTS.md` and `STAGE3C_LAYER_MANIFEST.md` (status: delivered for review, not approved). Nothing above was removed or changed.

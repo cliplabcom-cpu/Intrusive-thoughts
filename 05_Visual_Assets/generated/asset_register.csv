@@ -99,3 +99,4 @@ GFX-FLD-N,Graphic element,Neutral halftone colour field,2,S,4,S08 S33 S59 S60,"[
 GFX-PAL,Graphic element,"Palette and light-variant sets (day, interior, dawn, golden hour, dusk)",1,M,global,ALL,"Global. Flat colour swaps, no gradients. Orange and cyan are reserved colours."
 GFX-HT,Graphic element,"Halftone tiles (cyan thought tile, neutral field tile)",1,S,global,ALL,Global. Cyan tile is only ever loaded inside THT-xx layers.
 GFX-INK,Graphic element,"Ink and cel-shade style card (line weights, one shadow tone)",1,S,global,ALL,"Global specification, not an illustration."
+ENV-04M,Environment,"BG4 macro photo wall for S45 (jar shelf + cafe / wedding / family photos, 1400 px/m) - PROPOSED, Stage 3C artwork delivered",1,M,1,S45,"Asset count 100 -> 101. Not approved. Toddler and baby in the family photo are placeholders."

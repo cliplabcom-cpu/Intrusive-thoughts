@@ -99,3 +99,7 @@ Priority: **P1** breaks the 16:9 master (animation or continuity problem); **P2*
 6. Accept the declared hero-prop exaggeration rule (trophy, magazine, plant) and the norm sofa/desk/door sizes.
 7. S40, S42 and S05/S09/S14 in 9:16: confirm the dedicated vertical compositions (extra art).
 8. Confirm the proposed match-cut anchors.
+
+
+## Stage 3C amendment
+Actual artwork, tests and corrections for this environment are in `STAGE3C_QC_REPORT.md`, `STAGE3C_LAYOUT_AND_CROP_AMENDMENTS.md` and `STAGE3C_LAYER_MANIFEST.md` (status: delivered for review, not approved). Nothing above was removed or changed.

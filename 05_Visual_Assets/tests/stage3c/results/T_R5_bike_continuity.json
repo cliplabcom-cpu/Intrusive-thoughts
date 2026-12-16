@@ -1,0 +1,10 @@
+{
+ "test": "T-R5 bike scale and direction",
+ "house_bike_px_wide": 187.0,
+ "road_bike_px_wide": 374,
+ "ratio_road_over_house": 2.0,
+ "expected_ratio": 2.0,
+ "verdict_scale": "PASS (road bike is 2.0x the driveway bike, matching 180 vs 90 px/m)",
+ "direction": "right (front wheel at +x): S42 bike faces right; S52 tracking moves the camera +x so the world scrolls left (consistent)",
+ "old_bike_same_model": "NOT checked here (S33 uses bike(old=True) of the same drawing)"
+}

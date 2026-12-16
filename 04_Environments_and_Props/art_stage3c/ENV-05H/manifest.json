@@ -1,0 +1,208 @@
+[
+ {
+  "name": "ENV-05H_L0_sky",
+  "w": 3000,
+  "h": 1480,
+  "ox": 0,
+  "oy": -400,
+  "z": 0,
+  "speed": [
+   0.3,
+   0.3
+  ],
+  "role": "BG",
+  "plate_coords": true,
+  "cover": true,
+  "zoom": 2,
+  "png": "ENV-05H_L0_sky.png",
+  "px": [
+   6000,
+   2960
+  ]
+ },
+ {
+  "name": "ENV-05H_L1_far_trees",
+  "w": 3000,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 1,
+  "speed": [
+   0.6,
+   0.8
+  ],
+  "role": "BG",
+  "zoom": 2,
+  "png": "ENV-05H_L1_far_trees.png",
+  "px": [
+   6000,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05H_L2_house",
+  "w": 3000,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 2,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "glass wing + timber entry block + door (2.4 m declared exaggeration); house width 1400 units = 15.6 m",
+  "zoom": 2,
+  "png": "ENV-05H_L2_house.png",
+  "px": [
+   6000,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05H_L3_hedges_lamp",
+  "w": 3000,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "rests_on": "ENV-05H_L2_house",
+  "note": "rests on the house base line: shares house speed",
+  "zoom": 2,
+  "png": "ENV-05H_L3_hedges_lamp.png",
+  "px": [
+   6000,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05H_L4_drive",
+  "w": 3000,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 4,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "zoom": 2,
+  "png": "ENV-05H_L4_drive.png",
+  "px": [
+   6000,
+   2160
+  ]
+ },
+ {
+  "name": "PRP-27_motorcycle_gleaming",
+  "w": 3000,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 5,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "rests_on": "ENV-05H_L4_drive",
+  "note": "separate layer; rear contact (995,960); 189 px long = 2.1 m @90 px/m",
+  "zoom": 2,
+  "png": "PRP-27_motorcycle_gleaming.png",
+  "px": [
+   6000,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05H_L2_house_HIRES",
+  "plate_coords": true,
+  "w": 600,
+  "h": 340,
+  "ox": 1200,
+  "oy": 600,
+  "z": 2,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "zoom": 8,
+  "note": "8 px/unit crop of the S42 punch-in region; stack directly above its base layer (same art, same speed)",
+  "png": "ENV-05H_L2_house_HIRES.png",
+  "px": [
+   4800,
+   2720
+  ]
+ },
+ {
+  "name": "ENV-05H_L3_hedges_lamp_HIRES",
+  "plate_coords": true,
+  "w": 600,
+  "h": 340,
+  "ox": 1200,
+  "oy": 600,
+  "z": 3,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "zoom": 8,
+  "note": "8 px/unit crop of the S42 punch-in region; stack directly above its base layer (same art, same speed)",
+  "png": "ENV-05H_L3_hedges_lamp_HIRES.png",
+  "px": [
+   4800,
+   2720
+  ]
+ },
+ {
+  "name": "ENV-05H_L4_drive_HIRES",
+  "plate_coords": true,
+  "w": 600,
+  "h": 340,
+  "ox": 1200,
+  "oy": 600,
+  "z": 4,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "zoom": 8,
+  "note": "8 px/unit crop of the S42 punch-in region; stack directly above its base layer (same art, same speed)",
+  "png": "ENV-05H_L4_drive_HIRES.png",
+  "px": [
+   4800,
+   2720
+  ]
+ },
+ {
+  "name": "PRP-13b_plant_huge",
+  "plate_coords": true,
+  "w": 300,
+  "h": 280,
+  "ox": 1435,
+  "oy": 620,
+  "z": 6,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "FG",
+  "zoom": 8,
+  "rests_on": "ENV-05H_L4_drive",
+  "note": "S41->S42 match-cut anchor; exported at 8 px/unit for the 3.7x punch-in (7.4 px/unit needed); shares drive speed AND zoom gain (3B finding)",
+  "png": "PRP-13b_plant_huge.png",
+  "px": [
+   2400,
+   2240
+  ]
+ }
+]

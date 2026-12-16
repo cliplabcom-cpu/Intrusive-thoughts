@@ -111,3 +111,7 @@ Skeleton bones (door, window, floor line), sofa x3, lamp x3, rug, armchair, side
 - S46: window pane <= 2.1 m so the grandfather and the bike-through-glass fit a 607 px window.
 - S40 in 9:16: horizontal split, jar on the divider centre (RECOMPOSE).
 - Layout masters: `masters_v2/BG4_wealthy_hall_*` and `BG4_photo_wall_macro_*`.
+
+
+## Stage 3C amendment
+Actual artwork, tests and corrections for this environment are in `STAGE3C_QC_REPORT.md`, `STAGE3C_LAYOUT_AND_CROP_AMENDMENTS.md` and `STAGE3C_LAYER_MANIFEST.md` (status: delivered for review, not approved). Nothing above was removed or changed.

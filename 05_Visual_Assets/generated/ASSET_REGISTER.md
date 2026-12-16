@@ -131,3 +131,12 @@ Generated from `catalog.py` and `shots.py`. Priority 1 = pilot plates and critic
 | GFX-PAL | Palette and light-variant sets (day, interior, dawn, golden hour, dusk) | 1 | M | ALL (global) | Global. Flat colour swaps, no gradients. Orange and cyan are reserved colours. |
 | GFX-HT | Halftone tiles (cyan thought tile, neutral field tile) | 1 | S | ALL (global) | Global. Cyan tile is only ever loaded inside THT-xx layers. |
 | GFX-INK | Ink and cel-shade style card (line weights, one shadow tone) | 1 | S | ALL (global) | Global specification, not an illustration. |
+
+
+## Stage 3C additions (appended; the register above was not regenerated)
+
+| ID | Asset | Pri | Effort | Shots | Notes |
+|---|---|---|---|---|---|
+| ENV-04M | BG4 macro photo wall for S45 (jar shelf + cafe / wedding / family photos, 1400 px/m) | 1 | M | S45 | **Proposed, not approved.** Count 100 -> 101. Artwork delivered in `04_Environments_and_Props/art_stage3c/ENV-04M`. Toddler and baby in the family photo are placeholders. |
+
+Stage 3C layers for ENV-02, ENV-04 (F, A, W) and ENV-05 (H, R) are listed with depth order and parallax in `04_Environments_and_Props/STAGE3C_LAYER_MANIFEST.md`; they are layers of existing assets, not new IDs.

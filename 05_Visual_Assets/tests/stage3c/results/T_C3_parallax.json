@@ -1,0 +1,29 @@
+{
+ "test": "T-C3 BG2 parallax",
+ "depth_order_ok": true,
+ "contact_rule": [
+  [
+   "ENV-02D_open",
+   true
+  ],
+  [
+   "ENV-02D_fist",
+   true
+  ],
+  [
+   "ENV-02D_dented",
+   true
+  ],
+  [
+   "bench vs floor",
+   true
+  ],
+  [
+   "crowd vs floor",
+   true
+  ]
+ ],
+ "max_overlay_drift_px": 0.0,
+ "verdict": "PASS",
+ "note": "numeric check + a 1 s video; whether the drift 'feels natural' needs a human look at T_C3_corridor_parallax.mp4"
+}

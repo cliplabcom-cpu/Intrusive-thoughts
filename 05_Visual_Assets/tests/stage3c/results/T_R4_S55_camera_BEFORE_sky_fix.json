@@ -1,0 +1,19 @@
+{
+ "test": "T-R4 S55 camera, rolling vs tracking",
+ "angle_schedule": "TEST SWEEP 0->100 deg in 1.2 s (smoothstep), then held; not the approved choreography (storyboard gives none)",
+ "storyboard_text": "Camera: 'Side-on, rolling with the bike.' Visual: 'the camera rolls with the bike. The front wheel keeps rising past vertical.'",
+ "proposal": "Option 1 (rotate with the bike): it is the literal storyboard wording, it needs no rotated bike art (the cutout stays unrotated on screen), and it keeps S56's locked-wide flip from repeating the same read. Option 2 rendered only for comparison. NOT confirmed by the user; the decision is theirs (OPEN_DECISIONS 13d)",
+ "option1": {
+  "coverage_gap_px_over_animation": 454809,
+  "coverage_gap_px_0_to_180deg_and_travel": 454680,
+  "peak_roll_rate_deg_per_frame": 5.21,
+  "verdict": "FAIL"
+ },
+ "option2": {
+  "pitched_bike_inside_16x9": true,
+  "pitched_bike_inside_9x16_window": false,
+  "note": "bike art must be rotated about the rear contact; bike.rot parameter exists; the rotated drawing was not inspected for joint breaks beyond the sheet"
+ },
+ "sign_checks": "bike rot sign: negative lifts the nose; world rot: asserted",
+ "not_tested": "rider, 'oh no' pupil swap, the 'bwoing' hang at vertical, any lens/zoom change"
+}

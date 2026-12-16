@@ -1,0 +1,10 @@
+{
+ "test": "T-H3 S42 frame 0 at 3.7x, 4K",
+ "sharpness_default_raster_over_vector": 0.076,
+ "sharpness_hires_over_vector": 1.231,
+ "hires_alpha_coverage_of_frame": 1.0,
+ "mean_abs_diff_hires_vs_vector_0_255": 0.35,
+ "verdict_default_raster": "FAIL (soft: 2 px/unit plates stretched 3.7x)",
+ "verdict_hires": "PASS",
+ "note": "Laplacian-variance ratio vs the vector render of the same frame (1.0 = as sharp). Crops T_H3_S42_crop_*.png are for a human look; HIRES stack = house+hedges+drive+plant composited at native 8 px/unit. The bike is outside this frame."
+}

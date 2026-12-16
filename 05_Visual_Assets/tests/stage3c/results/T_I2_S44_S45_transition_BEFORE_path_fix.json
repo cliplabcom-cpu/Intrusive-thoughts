@@ -1,0 +1,41 @@
+{
+ "test": "T-I2 S44->S45 continuity",
+ "s44_end": {
+  "cam_x": 1390.0,
+  "shelf_left_screen_x": 1834,
+  "jar_screen_x": 1984,
+  "frame_width": 1920
+ },
+ "option_1_hard_cut": {
+  "landmark": "jar at the right edge in the last S44 frame (x=1984), centred (x=960) in S45 frame 0; direction +x matches; apparent scale jumps 5.83x",
+  "verdict": "not a match: position and scale both jump at the cut; the storyboard's 'track continues' is only implied"
+ },
+ "option_2_pushin_within_0p5s": {
+  "frames": 13,
+  "jar_screen_x_start": 1984,
+  "jar_screen_x_end": 960,
+  "jar_screen_y_end": 540,
+  "monotonic_toward_centre": false,
+  "max_jar_step_px_per_frame": 320.4,
+  "zoom_end": 5.833,
+  "timing": "uses the storyboard's 0.5 s jar hold, so S45 stays 5.0 s; the jar is read while the camera is still arriving"
+ },
+ "end_frame_vs_macro_stop1": {
+  "phase_shift_px_1080p": [
+   -0.07,
+   -0.03
+  ],
+  "lowpass_mean_abs_diff_0_255": 20.99,
+  "ink_pixel_fraction_room_instance": 0.2421,
+  "ink_pixel_fraction_macro": 0.0515,
+  "ink_ratio": 4.7
+ },
+ "verdict_geometry": "PASS: push-in lands on the macro framing within 0.08 px (1080p)",
+ "verdict_line_weight": "FAIL: the room instance scaled up 5.83x carries 4.7x the ink of the macro plate, so swapping room->macro at the end of a push-in pops the line weight (macro lines are 5/3/2 at 1:1)",
+ "proposals_not_tested": [
+  "swap through a 4-frame cross-dissolve (strip rendered for a human look, not judged)",
+  "hard cut with landmark framing",
+  "push-in built entirely from the macro plate (needs a room-scale macro instance with thin strokes)"
+ ],
+ "decision_needed": "user chooses cut vs push-in; no option is applied to the storyboard"
+}

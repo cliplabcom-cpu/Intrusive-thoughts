@@ -1,0 +1,540 @@
+{
+ "A12 cyan exclusivity": {
+  "test": "A12 cyan exclusivity",
+  "rule": "hue 170-200, sat>0.45, val>0.35 (same as tools/check_cyan.py), counted over exact colours of every exported PNG",
+  "png_checked": 60,
+  "cyan_pixels": 0,
+  "offenders": {},
+  "verdict": "PASS"
+ },
+ "A10 line quality / flatness": {
+  "test": "A10 line quality / flatness",
+  "svg_files": 60,
+  "stroke_widths_used": {
+   "2.0": 1236,
+   "3.0": 582,
+   "5.0": 264,
+   "6.0": 2,
+   "7.0": 1,
+   "11.67": 29,
+   "17.5": 14,
+   "29.17": 27
+  },
+  "non_standard_stroke_widths": {},
+  "expected_rescaled_strokes_in_room_photo_wall": {
+   "29.17": 27,
+   "17.5": 14,
+   "11.67": 29
+  },
+  "forbidden_features": {
+   "gradient": 0,
+   "filter": 0,
+   "blur": 0,
+   "opacity": 0,
+   "mask": 0,
+   "clipPath": 866
+  },
+  "rule": "ink 5/3/2 (contour/interior/detail); the cel-shadow offsets use 4/6/7 variants of the same ladder; gradients, filters, blur, masks forbidden; opacity only for flat contact shadows (#00000022 colour alpha is in the colour, not an opacity attribute)",
+  "note": "clipPath is the hard-shadow trick and is expected",
+  "verdict": "PASS (static scan)",
+  "not_tested": "outline consistency between a layer and a REV2 cutout beside it (the cutouts carry their own ink weight)"
+ },
+ "A11 colour contrast (character vs backdrop)": {
+  "test": "A11 colour contrast (character vs backdrop)",
+  "threshold": "WCAG luminance ratio >= 1.5 against every backdrop colour covering >=4% of the layer (my threshold, set before measuring)",
+  "rows": [
+   {
+    "layer": "BG2 lockers",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.23,
+    "backdrop_colour": "#7D91AE",
+    "share": 0.226,
+    "delta_E76": 97.7,
+    "ok": false
+   },
+   {
+    "layer": "BG2 lockers",
+    "vs": "bully hoodie",
+    "worst_ratio": 1.94,
+    "backdrop_colour": "#1B1B1F",
+    "share": 0.117,
+    "delta_E76": 32.4,
+    "ok": true
+   },
+   {
+    "layer": "BG2 floor",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.01,
+    "backdrop_colour": "#A8A092",
+    "share": 0.801,
+    "delta_E76": 76.4,
+    "ok": false
+   },
+   {
+    "layer": "BG2 floor",
+    "vs": "bully hoodie",
+    "worst_ratio": 1.94,
+    "backdrop_colour": "#1B1B1F",
+    "share": 0.051,
+    "delta_E76": 32.4,
+    "ok": true
+   },
+   {
+    "layer": "BG4F floor",
+    "vs": "protagonist orange",
+    "worst_ratio": 2.39,
+    "backdrop_colour": "#7A5A40",
+    "share": 0.868,
+    "delta_E76": 65.8,
+    "ok": true
+   },
+   {
+    "layer": "BG4F furniture",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.63,
+    "backdrop_colour": "#877961",
+    "share": 0.225,
+    "delta_E76": 71.8,
+    "ok": true
+   },
+   {
+    "layer": "BG4A floor",
+    "vs": "protagonist orange",
+    "worst_ratio": 2.39,
+    "backdrop_colour": "#7A5A40",
+    "share": 0.868,
+    "delta_E76": 65.8,
+    "ok": true
+   },
+   {
+    "layer": "BG4A furniture (desk, table, sofa)",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.39,
+    "backdrop_colour": "#7A879E",
+    "share": 0.108,
+    "delta_E76": 94.9,
+    "ok": false
+   },
+   {
+    "layer": "BG4W floor",
+    "vs": "protagonist orange",
+    "worst_ratio": 2.84,
+    "backdrop_colour": "#585552",
+    "share": 0.137,
+    "delta_E76": 85.9,
+    "ok": true
+   },
+   {
+    "layer": "BG4W wall",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.66,
+    "backdrop_colour": "#D9CDB6",
+    "share": 0.456,
+    "delta_E76": 74.4,
+    "ok": true
+   },
+   {
+    "layer": "BG5H house",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.01,
+    "backdrop_colour": "#A8A090",
+    "share": 0.119,
+    "delta_E76": 75.6,
+    "ok": false
+   },
+   {
+    "layer": "BG5H drive",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.15,
+    "backdrop_colour": "#9C9486",
+    "share": 0.099,
+    "delta_E76": 75.9,
+    "ok": false
+   },
+   {
+    "layer": "BG5R road (SUNSET)",
+    "vs": "protagonist orange",
+    "worst_ratio": 2.09,
+    "backdrop_colour": "#6B6872",
+    "share": 0.808,
+    "delta_E76": 88.2,
+    "ok": true
+   }
+  ],
+  "below_threshold": [
+   {
+    "layer": "BG2 lockers",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.23,
+    "backdrop_colour": "#7D91AE",
+    "share": 0.226,
+    "delta_E76": 97.7,
+    "ok": false
+   },
+   {
+    "layer": "BG2 floor",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.01,
+    "backdrop_colour": "#A8A092",
+    "share": 0.801,
+    "delta_E76": 76.4,
+    "ok": false
+   },
+   {
+    "layer": "BG4A furniture (desk, table, sofa)",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.39,
+    "backdrop_colour": "#7A879E",
+    "share": 0.108,
+    "delta_E76": 94.9,
+    "ok": false
+   },
+   {
+    "layer": "BG5H house",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.01,
+    "backdrop_colour": "#A8A090",
+    "share": 0.119,
+    "delta_E76": 75.6,
+    "ok": false
+   },
+   {
+    "layer": "BG5H drive",
+    "vs": "protagonist orange",
+    "worst_ratio": 1.15,
+    "backdrop_colour": "#9C9486",
+    "share": 0.099,
+    "delta_E76": 75.9,
+    "ok": false
+   }
+  ],
+  "verdict": "FAIL: 5 pairs",
+  "note": "verdict is the pre-set LUMINANCE rule; delta_E76 (Lab colour distance) is shown for context only and does not change the verdict: orange is chromatic and the failing backdrops are grey/blue, so the pair is separated by hue and by the ink outline, not by brightness; the real test is the phone preview. The orange rule was not applied to BG4 brown floors/desks (they pass). Orange/hoodie hex values taken from the REV2 palette notes as I recorded them; not re-verified against the sheets in this pass"
+ },
+ "A8 phone readability of story-critical text": {
+  "test": "A8 phone readability of story-critical text",
+  "threshold": "cap height >= 7 px at 640 px (16:9 on a phone held sideways) and at 360 px (9:16 crop)",
+  "rows": [
+   {
+    "env": "ENV-04M",
+    "layer": "ENV-04M_macro_photo_wall",
+    "text": "$",
+    "cap_units": 38.0,
+    "cap_px_1080": 38.0,
+    "p16x9_640w": 12.7,
+    "p9x16_360w": 9.7,
+    "shot": "S45 macro z=1 (16:9) / 0.429 (9:16)"
+   },
+   {
+    "env": "ENV-04M",
+    "layer": "ENV-04M_macro_photo_wall",
+    "text": "COFFEE",
+    "cap_units": 45.3,
+    "cap_px_1080": 45.3,
+    "p16x9_640w": 15.1,
+    "p9x16_360w": 11.5,
+    "shot": "S45 macro z=1 (16:9) / 0.429 (9:16)"
+   },
+   {
+    "env": "ENV-04M",
+    "layer": "ENV-04M_macro_photo_wall",
+    "text": "OPEN",
+    "cap_units": 36.5,
+    "cap_px_1080": 36.5,
+    "p16x9_640w": 12.2,
+    "p9x16_360w": 9.3,
+    "shot": "S45 macro z=1 (16:9) / 0.429 (9:16)"
+   },
+   {
+    "env": "ENV-04W",
+    "layer": "ENV-04W_L0_wall",
+    "text": "TOWN LIFE",
+    "cap_units": 22.6,
+    "cap_px_1080": 22.6,
+    "p16x9_640w": 7.5,
+    "p9x16_360w": 13.4,
+    "shot": "S44 room z=1"
+   },
+   {
+    "env": "ENV-04W",
+    "layer": "ENV-04W_L0_wall",
+    "text": "BEST COFFEE",
+    "cap_units": 24.8,
+    "cap_px_1080": 24.8,
+    "p16x9_640w": 8.3,
+    "p9x16_360w": 14.7,
+    "shot": "S44 room z=1"
+   },
+   {
+    "env": "ENV-04W",
+    "layer": "ENV-04W_L2_hall_furniture",
+    "text": "BEST COFFEE",
+    "cap_units": 22.6,
+    "cap_px_1080": 22.6,
+    "p16x9_640w": 7.5,
+    "p9x16_360w": 13.4,
+    "shot": "S44 room z=1"
+   }
+  ],
+  "below_threshold": [],
+  "verdict": "PASS",
+  "note": "cap height = 0.73 x font-size; texts inside the scaled room instance are scaled by K=0.171. Only the whitelisted story-critical strings are scored. Not scored: the caption boxes (AGE 12 etc.), which are a title-card layer outside this stage"
+ },
+ "A5 character scale vs REV2 heights, props vs norms": {
+  "test": "A5 character scale vs REV2 heights, props vs norms",
+  "figure_rows": [
+   {
+    "env": "BG2 corridor",
+    "figure": "teen16",
+    "cutout_px": 423,
+    "px_at_plate": 513,
+    "metres": 1.55
+   },
+   {
+    "env": "BG2 corridor",
+    "figure": "bully",
+    "cutout_px": 492,
+    "px_at_plate": 598,
+    "metres": 1.81
+   },
+   {
+    "env": "BG4 home",
+    "figure": "adult",
+    "cutout_px": 477,
+    "px_at_plate": 420,
+    "metres": 1.75
+   },
+   {
+    "env": "BG4 home",
+    "figure": "wife",
+    "cutout_px": 445,
+    "px_at_plate": 394,
+    "metres": 1.64
+   },
+   {
+    "env": "BG4 home",
+    "figure": "son",
+    "cutout_px": 480,
+    "px_at_plate": 426,
+    "metres": 1.78
+   },
+   {
+    "env": "BG4 home",
+    "figure": "daughter",
+    "cutout_px": 452,
+    "px_at_plate": 394,
+    "metres": 1.64
+   },
+   {
+    "env": "BG4 home",
+    "figure": "grandpa72",
+    "cutout_px": 434,
+    "px_at_plate": 390,
+    "metres": 1.63
+   },
+   {
+    "env": "BG5 house wide",
+    "figure": "adult",
+    "cutout_px": 477,
+    "px_at_plate": 158,
+    "metres": 1.75
+   },
+   {
+    "env": "BG5 house wide",
+    "figure": "son",
+    "cutout_px": 480,
+    "px_at_plate": 160,
+    "metres": 1.78
+   },
+   {
+    "env": "BG5 house wide",
+    "figure": "daughter",
+    "cutout_px": 452,
+    "px_at_plate": 148,
+    "metres": 1.64
+   },
+   {
+    "env": "BG5 road",
+    "figure": "grandpa72",
+    "cutout_px": 434,
+    "px_at_plate": 293,
+    "metres": 1.63
+   }
+  ],
+  "cutout_height_relative_to_adult_pct": {
+   "adult": 100.0,
+   "teen16": 88.7,
+   "bully": 103.1,
+   "wife": 93.3,
+   "grandpa72": 91.0,
+   "son": 100.6,
+   "daughter": 94.8,
+   "child8": 71.5
+  },
+  "deviation_from_REV2_units": {
+   "adult": 0.0,
+   "teen16": -0.1,
+   "bully": -0.5,
+   "wife": -0.5,
+   "grandpa72": -1.9,
+   "son": -0.9,
+   "daughter": 1.0,
+   "child8": -0.5
+  },
+  "worst_deviation_units": 1.9,
+  "props": [
+   {
+    "item": "locker",
+    "got_m": 1.85,
+    "norm_m": 1.85,
+    "ok": true
+   },
+   {
+    "item": "sofa length (BG4)",
+    "got_m": 2.0,
+    "norm_m": 2.0,
+    "ok": true
+   },
+   {
+    "item": "sofa seat height",
+    "got_m": 0.45,
+    "norm_m": 0.45,
+    "ok": true
+   },
+   {
+    "item": "front door (BG5H)",
+    "got_m": 2.42,
+    "norm_m": "2.03 (exaggeration to 2.4 declared)",
+    "ok": true
+   },
+   {
+    "item": "motorcycle length (BG5H)",
+    "got_m": 2.08,
+    "norm_m": 2.1,
+    "ok": true
+   },
+   {
+    "item": "motorcycle length (road)",
+    "got_m": 2.08,
+    "norm_m": 2.1,
+    "ok": true
+   },
+   {
+    "item": "hero trophy",
+    "got_m": "389 px = 20.3% of frame (3x declared)",
+    "norm_m": "0.54 m cup",
+    "ok": true
+   }
+  ],
+  "verdict": "PASS (within 3 units)",
+  "note": "the cutouts are used unaltered (uniform scale only); heights are measured from the alpha bounding box. Door 2.4 m and hero trophy are declared exaggerations (hero-prop rule), not errors"
+ },
+ "A6 seated poses (desk / sofa / chair)": {
+  "test": "A6 seated poses (desk / sofa / chair)",
+  "verdict": "NOT TESTED (geometry only)",
+  "reason": "REV2 provides standing front views only; no seated art exists, so no contact was rendered",
+  "geometry": {
+   "sofa_seat_m": 0.45,
+   "bench_seat_m": 0.45,
+   "adult_knee_m": 0.5,
+   "desk_top_m": 0.74,
+   "desk_nook_BG4A": "desk top at FEET-178 px = 0.74 m @240",
+   "note": "seat 0.45 m vs knee 0.50 m: a seated adult's thigh is roughly level; plausible, not verified"
+  }
+ },
+ "A9/A3 layer separation + manifest + parallax order": {
+  "test": "A9/A3 layer separation + manifest + parallax order",
+  "environments": [
+   {
+    "env": "ENV-02",
+    "layers": 11
+   },
+   {
+    "env": "ENV-04F",
+    "layers": 3
+   },
+   {
+    "env": "ENV-04A",
+    "layers": 8
+   },
+   {
+    "env": "ENV-04W",
+    "layers": 6
+   },
+   {
+    "env": "ENV-04M",
+    "layers": 1
+   },
+   {
+    "env": "ENV-05H",
+    "layers": 10
+   },
+   {
+    "env": "ENV-05R",
+    "layers": 21
+   }
+  ],
+  "layers_total": 60,
+  "problems": [],
+  "road_speed_order": {
+   "sky": 0.05,
+   "sun": 0.05,
+   "hills": 0.1,
+   "verge": 0.7,
+   "road": 1.0,
+   "kerb_posts": 1.4,
+   "ground_ext": 1.4
+  },
+  "road_depth_order_monotonic": true,
+  "verdict": "PASS",
+  "not_tested": "whether the motion LOOKS natural: only the ordering, contact rule and numbers are checked; a human has to watch the T_C3, T_H2, T_R2 videos"
+ },
+ "A9 9:16 validation (computed per key shot)": {
+  "test": "A9 9:16 validation (computed per key shot)",
+  "rows": [
+   {
+    "shot": "S15-S25 bully fight",
+    "check": "both figures inside the 607 window",
+    "result": "PASS (stage.py check)"
+   },
+   {
+    "shot": "S41->S42 plant",
+    "check": "pot at window x=0.500 / 0.500 / 0.500 (A/B/S42)",
+    "result": "PASS"
+   },
+   {
+    "shot": "S42 wide end",
+    "check": "bike + plant need 720 units, window holds 607",
+    "result": "FAIL"
+   },
+   {
+    "shot": "S44 track",
+    "check": "trophy 389 and magazine 264 units fit; cabinet and hook are 1580 units apart so the window must follow the action",
+    "result": "REVIEW (needs a 9:16-specific pan)"
+   },
+   {
+    "shot": "S45 photo wall",
+    "check": "photo = 95.0% of the window at z=0.429, coverage gaps 0",
+    "result": "PASS"
+   },
+   {
+    "shot": "S52 side track",
+    "check": "bike x 699-1073 inside 656-1263",
+    "result": "PASS"
+   },
+   {
+    "shot": "S55 option 1 (roll)",
+    "check": "bike fixed on screen x 870-1244 inside 656-1263 (margin 19 px)",
+    "result": "PASS"
+   },
+   {
+    "shot": "S55 option 2 (tracking)",
+    "check": "swept extent [609, 1183] vs window [656, 1263]",
+    "result": "FAIL"
+   }
+  ],
+  "bully_staging_checks": 6,
+  "verdict": "MIXED: see rows"
+ },
+ "phone_preview": "T_A_phone_size_preview.png (16:9 at 360 px wide, and the 9:16 crop at 360 px wide; a human look is the real test)"
+}

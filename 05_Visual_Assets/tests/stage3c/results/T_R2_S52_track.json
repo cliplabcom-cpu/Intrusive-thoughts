@@ -1,0 +1,49 @@
+{
+ "test": "T-R2 S52 side tracking",
+ "assumed_speed": "20 m/s (3B's assumption; the storyboard gives none) = 3600 px over 1.0 s at 180 px/m",
+ "frames": 24,
+ "coverage_gap_px": 0,
+ "road_px_per_frame": 150.0,
+ "per_layer_motion": {
+  "road(dashes)": {
+   "px_per_frame": 150.0,
+   "period_px": 160,
+   "fraction_of_period_per_frame": 0.938,
+   "apparent_motion_px_per_frame": -10.0,
+   "aliasing": true
+  },
+  "kerb_posts": {
+   "px_per_frame": 210.0,
+   "period_px": 480,
+   "fraction_of_period_per_frame": 0.438,
+   "apparent_motion_px_per_frame": 210.0,
+   "aliasing": false
+  },
+  "verge": {
+   "px_per_frame": 105.0,
+   "period_px": 1920,
+   "fraction_of_period_per_frame": 0.055,
+   "apparent_motion_px_per_frame": 105.0,
+   "aliasing": false
+  },
+  "hills": {
+   "px_per_frame": 15.0,
+   "period_px": 1920,
+   "fraction_of_period_per_frame": 0.008,
+   "apparent_motion_px_per_frame": 15.0,
+   "aliasing": false
+  }
+ },
+ "kerb_posts_vs_strip_drift_px": 0.0,
+ "bike_bbox_screen": [
+  699,
+  705,
+  1073,
+  933
+ ],
+ "rider": "NOT drawn (REV2 has no seated pose); bike only",
+ "verdict_coverage": "PASS",
+ "verdict_contact": "PASS",
+ "verdict_aliasing": "FAIL: road dashes move 150 px/frame on a 160 px period, so they crawl -10 px/frame (wagon-wheel); posts move 210 px/frame on 480 (0.44 of a period)",
+ "mitigation_not_tested_for_look": "motion-blurred version rendered (T_R2_S52_track_blur.mp4); alternatives: change the dash period so it is not close to the per-frame travel, or streak the road. Needs a human look; not judged here"
+}

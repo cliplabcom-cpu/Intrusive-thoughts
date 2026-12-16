@@ -1,0 +1,55 @@
+{
+ "ppm": 330,
+ "teen_x": 800,
+ "bully_x": 1097,
+ "dent": [
+  825,
+  395
+ ],
+ "locker": [
+  740,
+  860
+ ],
+ "checks": [
+  [
+   "separation 0.9 m",
+   true,
+   "297px = 0.90 m"
+  ],
+  [
+   "dent locker directly behind teen",
+   true,
+   "locker x 740..860, teen x 800, dent x 825"
+  ],
+  [
+   "S21 fist reaches dent locker over whole reach window",
+   true,
+   "fist x 810..858 vs locker 740..860"
+  ],
+  [
+   "S21 lean/step needed <= 0.15 m",
+   true,
+   "-15..33px = 0.10 m"
+  ],
+  [
+   "S19 teen palms reach bully chest without moving feet",
+   true,
+   "palms x 1026 vs chest x 959"
+  ],
+  [
+   "S24 flick reaches forehead (lean allowance <= 0.10 m)",
+   true,
+   "fingertip x 810..858 vs forehead front x 844: lean needed 14px = 0.04 m at the shortest reach"
+  ],
+  [
+   "S22 headlock needs a visible bully step",
+   true,
+   "gap beyond reach 34px = 0.10 m (<=0.35 m: one step)"
+  ],
+  [
+   "9:16 window holds both figures",
+   true,
+   "window 656..1263; teen 720.. bully ..1259"
+  ]
+ ]
+}

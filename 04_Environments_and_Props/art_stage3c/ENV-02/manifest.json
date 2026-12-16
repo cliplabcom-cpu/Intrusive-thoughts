@@ -1,0 +1,211 @@
+[
+ {
+  "name": "ENV-02_L0_wall_lockers",
+  "w": 3500,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 0,
+  "speed": [
+   0.94,
+   1.0
+  ],
+  "role": "BG",
+  "note": "soffit + 26 lockers (alt two blues) + door + bulletin board bay; dent locker k=16 is baked CLEAN",
+  "png": "ENV-02_L0_wall_lockers.png",
+  "px": [
+   7000,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-02_L1_crowd_laugh",
+  "w": 3500,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 1,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "OFF in S15; one state visible at a time; dark silhouettes kept outside the 9:16 window (plate x 1856..2463)",
+  "png": "ENV-02_L1_crowd_laugh.png",
+  "px": [
+   7000,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-02_L1_crowd_freeze",
+  "w": 3500,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 1,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "OFF in S15; one state visible at a time; dark silhouettes kept outside the 9:16 window (plate x 1856..2463)",
+  "png": "ENV-02_L1_crowd_freeze.png",
+  "px": [
+   7000,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-02_L1_crowd_swivel",
+  "w": 3500,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 1,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "OFF in S15; one state visible at a time; dark silhouettes kept outside the 9:16 window (plate x 1856..2463)",
+  "png": "ENV-02_L1_crowd_swivel.png",
+  "px": [
+   7000,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-02_L1_crowd_ohhh",
+  "w": 3500,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 1,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "OFF in S15; one state visible at a time; dark silhouettes kept outside the 9:16 window (plate x 1856..2463)",
+  "png": "ENV-02_L1_crowd_ohhh.png",
+  "px": [
+   7000,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-02_L2_floor",
+  "w": 3500,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 2,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "stage floor; characters + bench + crowd feet rest on it, so they share speed 1.0",
+  "png": "ENV-02_L2_floor.png",
+  "px": [
+   7000,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-02_L3_bench",
+  "w": 3500,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "removable; S15 only; seat 0.45 m",
+  "png": "ENV-02_L3_bench.png",
+  "px": [
+   7000,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-02D_open",
+  "w": 200,
+  "h": 640,
+  "ox": 1900,
+  "oy": 82,
+  "z": 4,
+  "speed": [
+   0.94,
+   1.0
+  ],
+  "role": "OV",
+  "note": "replaces locker k=16 (plate x 1940..2060); wall speed (contact rule)",
+  "png": "ENV-02D_open.png",
+  "px": [
+   400,
+   1280
+  ]
+ },
+ {
+  "name": "ENV-02D_fist",
+  "w": 200,
+  "h": 640,
+  "ox": 1900,
+  "oy": 82,
+  "z": 4,
+  "speed": [
+   0.94,
+   1.0
+  ],
+  "role": "OV",
+  "note": "replaces locker k=16 (plate x 1940..2060); wall speed (contact rule)",
+  "png": "ENV-02D_fist.png",
+  "px": [
+   400,
+   1280
+  ]
+ },
+ {
+  "name": "ENV-02D_dented",
+  "w": 200,
+  "h": 640,
+  "ox": 1900,
+  "oy": 82,
+  "z": 4,
+  "speed": [
+   0.94,
+   1.0
+  ],
+  "role": "OV",
+  "note": "replaces locker k=16 (plate x 1940..2060); wall speed (contact rule)",
+  "png": "ENV-02D_dented.png",
+  "px": [
+   400,
+   1280
+  ]
+ },
+ {
+  "name": "ENV-02_FG_floor_edge",
+  "w": 3500,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 5,
+  "speed": [
+   1.2,
+   1.0
+  ],
+  "role": "FG",
+  "note": "near floor edge, parallax 1.2",
+  "png": "ENV-02_FG_floor_edge.png",
+  "px": [
+   7000,
+   2160
+  ]
+ }
+]

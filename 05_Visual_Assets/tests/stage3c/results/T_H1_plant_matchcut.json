@@ -1,0 +1,71 @@
+{
+ "test": "T-H1 plant match cut S41->S42",
+ "S42_frame0": {
+  "cam": [
+   1481,
+   767,
+   3.7
+  ],
+  "pot_centre": [
+   1344.5,
+   824.5
+  ],
+  "plant_height": 778.0,
+  "deviation_from_nominal_anchor": [
+   0.5,
+   -17.9
+  ]
+ },
+ "nominal_anchor": [
+  1344.0,
+  842.4
+ ],
+ "window_left_9x16": 1041,
+ "S42_9x16_pot_x_frac": 0.5,
+ "options": {
+  "A": {
+   "z": 5.78,
+   "cam": [
+    1433.5,
+    741.8
+   ],
+   "pot_centre": [
+    1344.5,
+    824.5
+   ],
+   "dx": 0.0,
+   "dy": 0.0,
+   "plant_height": 779.5,
+   "height_ratio": 1.002,
+   "plant_width": 753.0,
+   "position_match": "True",
+   "scale_match": "True",
+   "9x16_pot_x_frac": 0.5
+  },
+  "B": {
+   "z": 1.25,
+   "cam": [
+    1192.2,
+    563.2
+   ],
+   "pot_centre": [
+    1344.5,
+    824.2
+   ],
+   "dx": 0.0,
+   "dy": -0.25,
+   "plant_height": 168.0,
+   "height_ratio": 0.216,
+   "plant_width": 162.0,
+   "position_match": "True",
+   "scale_match": "False",
+   "9x16_pot_x_frac": 0.5
+  }
+ },
+ "tolerance_px": 3.0,
+ "verdict_position": "PASS (both options, measured)",
+ "verdict_scale": "PASS option A only (option B plant is 22% of S42 height)",
+ "decision_needed": "Option A needs S41 to end on a z=5.8 push-in (camera-language change) -> user approval; option B keeps the storyboard camera but the plant jumps in size at the cut",
+ "before_3B": "3B: plant slid 842 px between shots with extra zoom gain, no shared anchor (per 3B report; not re-measurable here)",
+ "method": "pot centre = bbox of pot-colour pixels in an isolated render of the plant layer (vector camera, 2x supersampled); S41 camera solved so its pot lands on the measured S42 pot"
+}

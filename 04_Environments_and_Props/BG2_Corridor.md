@@ -57,3 +57,7 @@ Locker (one drawing, three states), locker wall tile (16 across), crowd silhouet
 - Staging (pending): teen x 800, bully x 1097 (0.9 m apart) so a 607 px window holds both; the dent locker stands directly behind the teen. In the 3A staging (700 / 1150) the lunging fist cannot reach the 3A dent locker.
 - S25 (teen falls flat) is a PAN in 9:16. The bench is only about 60 px from the plate edge: no margin for the S15 -> S16 whip-pan (not tested).
 - Layout master: `masters_v2/BG2_corridor_16x9_v2_with_9x16.png`.
+
+
+## Stage 3C amendment
+Actual artwork, tests and corrections for this environment are in `STAGE3C_QC_REPORT.md`, `STAGE3C_LAYOUT_AND_CROP_AMENDMENTS.md` and `STAGE3C_LAYER_MANIFEST.md` (status: delivered for review, not approved). Nothing above was removed or changed.

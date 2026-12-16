@@ -1,0 +1,99 @@
+{
+ "test": "T-R1 road tiling seams",
+ "layers_checked": 18,
+ "failing": 0,
+ "per_layer": {
+  "DAY_sky": {
+   "seam": 0.0,
+   "interior_p99_5": 0.035,
+   "ok": true
+  },
+  "DAY_hills": {
+   "seam": 0.01,
+   "interior_p99_5": 0.039,
+   "ok": true
+  },
+  "DAY_verge": {
+   "seam": 0.0,
+   "interior_p99_5": 0.071,
+   "ok": true
+  },
+  "DAY_road": {
+   "seam": 0.057,
+   "interior_p99_5": 1.155,
+   "ok": true
+  },
+  "DAY_kerb_posts": {
+   "seam": 0.0,
+   "interior_p99_5": 1.913,
+   "ok": true
+  },
+  "DAY_ground_ext": {
+   "seam": 0.0,
+   "interior_p99_5": 0.0,
+   "ok": true
+  },
+  "LOWSUN_sky": {
+   "seam": 0.0,
+   "interior_p99_5": 0.032,
+   "ok": true
+  },
+  "LOWSUN_hills": {
+   "seam": 0.009,
+   "interior_p99_5": 0.035,
+   "ok": true
+  },
+  "LOWSUN_verge": {
+   "seam": 0.0,
+   "interior_p99_5": 0.068,
+   "ok": true
+  },
+  "LOWSUN_road": {
+   "seam": 0.053,
+   "interior_p99_5": 1.154,
+   "ok": true
+  },
+  "LOWSUN_kerb_posts": {
+   "seam": 0.0,
+   "interior_p99_5": 1.913,
+   "ok": true
+  },
+  "LOWSUN_ground_ext": {
+   "seam": 0.0,
+   "interior_p99_5": 0.0,
+   "ok": true
+  },
+  "SUNSET_sky": {
+   "seam": 0.0,
+   "interior_p99_5": 0.03,
+   "ok": true
+  },
+  "SUNSET_hills": {
+   "seam": 0.009,
+   "interior_p99_5": 0.034,
+   "ok": true
+  },
+  "SUNSET_verge": {
+   "seam": 0.0,
+   "interior_p99_5": 0.067,
+   "ok": true
+  },
+  "SUNSET_road": {
+   "seam": 0.054,
+   "interior_p99_5": 1.154,
+   "ok": true
+  },
+  "SUNSET_kerb_posts": {
+   "seam": 0.0,
+   "interior_p99_5": 1.913,
+   "ok": true
+  },
+  "SUNSET_ground_ext": {
+   "seam": 0.0,
+   "interior_p99_5": 0.0,
+   "ok": true
+  }
+ },
+ "verdict": "PASS",
+ "note": "numeric: seam column difference vs the 99.5th percentile of adjacent-column differences inside the same image; T_R1_seam_crop.png is a render centred on a tile boundary for a human look. Sky clouds repeat every 1920 px (visible repetition on long travel; judged only by the numbers, not by eye)"
+}

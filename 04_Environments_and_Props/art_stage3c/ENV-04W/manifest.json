@@ -1,0 +1,116 @@
+[
+ {
+  "name": "ENV-04W_L0_wall",
+  "w": 5900,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 0,
+  "speed": [
+   0.92,
+   1.0
+  ],
+  "role": "BG",
+  "note": "hall + living wall incl. entry door, magazine frame (SCN-MAG), wall hook (wall-mounted: shares wall speed), photo wall (scaled instance of ENV-04M art), painting; window opening is TRANSPARENT so BG5 shows through",
+  "png": "ENV-04W_L0_wall.png",
+  "px": [
+   11800,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-04W_L1_floor",
+  "w": 5900,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 1,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "polished dark stone + rug; furniture rests on it (speed 1.0)",
+  "png": "ENV-04W_L1_floor.png",
+  "px": [
+   11800,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-04W_L2_hall_furniture",
+  "w": 5900,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 2,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "trophy cabinet with BEST COFFEE hero trophy (389 px = 20.3% of frame width) + console table",
+  "png": "ENV-04W_L2_hall_furniture.png",
+  "px": [
+   11800,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-04W_L2b_living_furniture",
+  "w": 5900,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 2,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "premium sofa, armchair, tea table, arc lamp",
+  "png": "ENV-04W_L2b_living_furniture.png",
+  "px": [
+   11800,
+   2160
+  ]
+ },
+ {
+  "name": "PRP-33_chandelier",
+  "w": 5900,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   0.92,
+   1.0
+  ],
+  "role": "MG",
+  "note": "hangs from the ceiling: shares wall speed (contact rule)",
+  "png": "PRP-33_chandelier.png",
+  "px": [
+   11800,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-04W_L5_window_frame",
+  "w": 5900,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 4,
+  "speed": [
+   0.92,
+   1.0
+  ],
+  "role": "OV",
+  "note": "mullions + flat glare over the window opening; BG5 view sits BEHIND ENV-04W_L0_wall",
+  "png": "ENV-04W_L5_window_frame.png",
+  "px": [
+   11800,
+   2160
+  ]
+ }
+]

@@ -1,0 +1,160 @@
+[
+ {
+  "name": "ENV-04A_L0_wall",
+  "w": 2880,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 0,
+  "speed": [
+   0.92,
+   1.0
+  ],
+  "role": "BG",
+  "png": "ENV-04A_L0_wall.png",
+  "px": [
+   5760,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-04A_L1_floor",
+  "w": 2880,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 1,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "png": "ENV-04A_L1_floor.png",
+  "px": [
+   5760,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-04A_L2_furniture",
+  "w": 2880,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 2,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "kitchenette, table + 2 chairs, compact sofa, desk/laptop (home-office nook)",
+  "png": "ENV-04A_L2_furniture.png",
+  "px": [
+   5760,
+   2160
+  ]
+ },
+ {
+  "name": "PRP-18_jar",
+  "w": 2880,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "rests_on": "ENV-04A_L2_furniture",
+  "note": "table top y=806",
+  "png": "PRP-18_jar.png",
+  "px": [
+   5760,
+   2160
+  ]
+ },
+ {
+  "name": "PRP-13_plant_small",
+  "w": 2880,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "rests_on": "ENV-04A_L2_furniture",
+  "note": "S41 match-cut anchor: pot base (1500,806); pot centre y=791",
+  "png": "PRP-13_plant_small.png",
+  "px": [
+   5760,
+   2160
+  ]
+ },
+ {
+  "name": "PRP-13_plant_small_HIRES",
+  "plate_coords": true,
+  "w": 160,
+  "h": 160,
+  "ox": 1420,
+  "oy": 656,
+  "z": 3,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "zoom": 12,
+  "rests_on": "ENV-04A_L2_furniture",
+  "note": "12 px/unit detail copy for the S41 end frame (Option A needs ~12 px/unit at 4K); replaces PRP-13_plant_small in that shot",
+  "png": "PRP-13_plant_small_HIRES.png",
+  "px": [
+   1920,
+   1920
+  ]
+ },
+ {
+  "name": "PRP-18_jar_HIRES",
+  "plate_coords": true,
+  "w": 100,
+  "h": 120,
+  "ox": 1360,
+  "oy": 696,
+  "z": 3,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "zoom": 12,
+  "rests_on": "ENV-04A_L2_furniture",
+  "note": "12 px/unit detail copy of the jar",
+  "png": "PRP-18_jar_HIRES.png",
+  "px": [
+   1200,
+   1440
+  ]
+ },
+ {
+  "name": "PRP-mugs",
+  "w": 2880,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "rests_on": "ENV-04A_L2_furniture",
+  "png": "PRP-mugs.png",
+  "px": [
+   5760,
+   2160
+  ]
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "test": "T-C1 whip-pan S15->S16",
+ "gaps_px": 0,
+ "min_plate_edge_margin_units": 200.0,
+ "required_margin": 100,
+ "peak_px_per_frame": 240.7,
+ "whip_frames": 6,
+ "verdict": "PASS",
+ "note": "coverage = alpha<250 on the wall+floor layers for all 56 frames incl. 6% punch-in; margin >= 40 (3B rule) + 60 overscan; peak speed is blurred with a 4-sample 180-degree shutter in the video; no character art is in the frames"
+}

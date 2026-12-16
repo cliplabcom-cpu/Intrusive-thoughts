@@ -1,0 +1,452 @@
+[
+ {
+  "name": "ENV-05R_DAY_sky",
+  "w": 1920,
+  "h": 2800,
+  "ox": 0,
+  "oy": -900,
+  "z": 0,
+  "speed": [
+   0.05,
+   0.05
+  ],
+  "role": "BG",
+  "tile": 1920,
+  "cover": true,
+  "plate_coords": true,
+  "note": "roll-safe: sky spans plate y -900..1900 (900 above the frame top, overlapping the ground strip); tile 1920",
+  "zoom": 2,
+  "png": "ENV-05R_DAY_sky.png",
+  "px": [
+   3840,
+   5600
+  ]
+ },
+ {
+  "name": "ENV-05R_DAY_sun",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 1,
+  "speed": [
+   0.05,
+   0.05
+  ],
+  "role": "BG",
+  "tile": 1920,
+  "note": "sun disc; low for LOWSUN/SUNSET",
+  "zoom": 2,
+  "png": "ENV-05R_DAY_sun.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_DAY_hills",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 2,
+  "speed": [
+   0.1,
+   0.1
+  ],
+  "role": "BG",
+  "tile": 1920,
+  "note": "periodic profile: tiles seamlessly",
+  "zoom": 2,
+  "png": "ENV-05R_DAY_hills.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_DAY_verge",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   0.7,
+   1.0
+  ],
+  "role": "MG",
+  "tile": 1920,
+  "zoom": 2,
+  "png": "ENV-05R_DAY_verge.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_DAY_road",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 4,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "tile": 1920,
+  "note": "road strip y 770..940 only (not a cover layer; the sky + ground strip provide coverage)",
+  "zoom": 2,
+  "png": "ENV-05R_DAY_road.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_DAY_kerb_posts",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 5,
+  "speed": [
+   1.4,
+   1.0
+  ],
+  "role": "FG",
+  "tile": 1920,
+  "note": "near-kerb strip + posts at 1.4x; posts every 480 units",
+  "zoom": 2,
+  "png": "ENV-05R_DAY_kerb_posts.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_DAY_ground_ext",
+  "w": 1920,
+  "h": 900,
+  "ox": 0,
+  "oy": 1000,
+  "z": 5,
+  "speed": [
+   1.4,
+   1.0
+  ],
+  "role": "FG",
+  "tile": 1920,
+  "cover": true,
+  "plate_coords": true,
+  "note": "roll-safe: ground extends 900 units below the strip (disc radius 1101 around frame centre needs y up to 1641)",
+  "zoom": 2,
+  "png": "ENV-05R_DAY_ground_ext.png",
+  "px": [
+   3840,
+   1800
+  ]
+ },
+ {
+  "name": "ENV-05R_LOWSUN_sky",
+  "w": 1920,
+  "h": 2800,
+  "ox": 0,
+  "oy": -900,
+  "z": 0,
+  "speed": [
+   0.05,
+   0.05
+  ],
+  "role": "BG",
+  "tile": 1920,
+  "cover": true,
+  "plate_coords": true,
+  "note": "roll-safe: sky spans plate y -900..1900 (900 above the frame top, overlapping the ground strip); tile 1920",
+  "zoom": 2,
+  "png": "ENV-05R_LOWSUN_sky.png",
+  "px": [
+   3840,
+   5600
+  ]
+ },
+ {
+  "name": "ENV-05R_LOWSUN_sun",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 1,
+  "speed": [
+   0.05,
+   0.05
+  ],
+  "role": "BG",
+  "tile": 1920,
+  "note": "sun disc; low for LOWSUN/SUNSET",
+  "zoom": 2,
+  "png": "ENV-05R_LOWSUN_sun.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_LOWSUN_hills",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 2,
+  "speed": [
+   0.1,
+   0.1
+  ],
+  "role": "BG",
+  "tile": 1920,
+  "note": "periodic profile: tiles seamlessly",
+  "zoom": 2,
+  "png": "ENV-05R_LOWSUN_hills.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_LOWSUN_verge",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   0.7,
+   1.0
+  ],
+  "role": "MG",
+  "tile": 1920,
+  "zoom": 2,
+  "png": "ENV-05R_LOWSUN_verge.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_LOWSUN_road",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 4,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "tile": 1920,
+  "note": "road strip y 770..940 only (not a cover layer; the sky + ground strip provide coverage)",
+  "zoom": 2,
+  "png": "ENV-05R_LOWSUN_road.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_LOWSUN_kerb_posts",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 5,
+  "speed": [
+   1.4,
+   1.0
+  ],
+  "role": "FG",
+  "tile": 1920,
+  "note": "near-kerb strip + posts at 1.4x; posts every 480 units",
+  "zoom": 2,
+  "png": "ENV-05R_LOWSUN_kerb_posts.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_LOWSUN_ground_ext",
+  "w": 1920,
+  "h": 900,
+  "ox": 0,
+  "oy": 1000,
+  "z": 5,
+  "speed": [
+   1.4,
+   1.0
+  ],
+  "role": "FG",
+  "tile": 1920,
+  "cover": true,
+  "plate_coords": true,
+  "note": "roll-safe: ground extends 900 units below the strip (disc radius 1101 around frame centre needs y up to 1641)",
+  "zoom": 2,
+  "png": "ENV-05R_LOWSUN_ground_ext.png",
+  "px": [
+   3840,
+   1800
+  ]
+ },
+ {
+  "name": "ENV-05R_SUNSET_sky",
+  "w": 1920,
+  "h": 2800,
+  "ox": 0,
+  "oy": -900,
+  "z": 0,
+  "speed": [
+   0.05,
+   0.05
+  ],
+  "role": "BG",
+  "tile": 1920,
+  "cover": true,
+  "plate_coords": true,
+  "note": "roll-safe: sky spans plate y -900..1900 (900 above the frame top, overlapping the ground strip); tile 1920",
+  "zoom": 2,
+  "png": "ENV-05R_SUNSET_sky.png",
+  "px": [
+   3840,
+   5600
+  ]
+ },
+ {
+  "name": "ENV-05R_SUNSET_sun",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 1,
+  "speed": [
+   0.05,
+   0.05
+  ],
+  "role": "BG",
+  "tile": 1920,
+  "note": "sun disc; low for LOWSUN/SUNSET",
+  "zoom": 2,
+  "png": "ENV-05R_SUNSET_sun.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_SUNSET_hills",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 2,
+  "speed": [
+   0.1,
+   0.1
+  ],
+  "role": "BG",
+  "tile": 1920,
+  "note": "periodic profile: tiles seamlessly",
+  "zoom": 2,
+  "png": "ENV-05R_SUNSET_hills.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_SUNSET_verge",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   0.7,
+   1.0
+  ],
+  "role": "MG",
+  "tile": 1920,
+  "zoom": 2,
+  "png": "ENV-05R_SUNSET_verge.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_SUNSET_road",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 4,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "tile": 1920,
+  "note": "road strip y 770..940 only (not a cover layer; the sky + ground strip provide coverage)",
+  "zoom": 2,
+  "png": "ENV-05R_SUNSET_road.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_SUNSET_kerb_posts",
+  "w": 1920,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 5,
+  "speed": [
+   1.4,
+   1.0
+  ],
+  "role": "FG",
+  "tile": 1920,
+  "note": "near-kerb strip + posts at 1.4x; posts every 480 units",
+  "zoom": 2,
+  "png": "ENV-05R_SUNSET_kerb_posts.png",
+  "px": [
+   3840,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-05R_SUNSET_ground_ext",
+  "w": 1920,
+  "h": 900,
+  "ox": 0,
+  "oy": 1000,
+  "z": 5,
+  "speed": [
+   1.4,
+   1.0
+  ],
+  "role": "FG",
+  "tile": 1920,
+  "cover": true,
+  "plate_coords": true,
+  "note": "roll-safe: ground extends 900 units below the strip (disc radius 1101 around frame centre needs y up to 1641)",
+  "zoom": 2,
+  "png": "ENV-05R_SUNSET_ground_ext.png",
+  "px": [
+   3840,
+   1800
+  ]
+ }
+]

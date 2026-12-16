@@ -109,3 +109,7 @@ Same table as CSV: `05_Visual_Assets/tests/VERTICAL_CROP_TABLE.csv`.
 2. Overscan 106% (60 px per side at 1080p) on every plate used with shake, punch-in or whip.
 3. Props that carry a joke (stapler, smear, jar, hook, helmet) are checked at 9:16 size: they are not allowed to be smaller than 1.5% of the frame height at the shot's zoom.
 4. GFX (stamp, impact ring, captions, lower thirds) get a 9:16 variant.
+
+
+## Stage 3C amendment
+Actual artwork, tests and corrections for this environment are in `STAGE3C_QC_REPORT.md`, `STAGE3C_LAYOUT_AND_CROP_AMENDMENTS.md` and `STAGE3C_LAYER_MANIFEST.md` (status: delivered for review, not approved). Nothing above was removed or changed.

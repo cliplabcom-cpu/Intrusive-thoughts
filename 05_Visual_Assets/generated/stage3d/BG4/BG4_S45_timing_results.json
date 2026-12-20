@@ -1,0 +1,38 @@
+{
+ "O1_3C_tilt_after_jar_cafe_0.8": {
+  "total_s": 5.0,
+  "frames": 120,
+  "peak_px_per_frame": 379,
+  "peak_pct_frame_width_per_frame": 19.8,
+  "frames_over_100px": 12,
+  "cafe_hold_s": 0.8,
+  "jar_hold_s": 0.5
+ },
+ "O2_tilt_shared_jar_0.4_cafe_0.9": {
+  "total_s": 5.0,
+  "frames": 120,
+  "peak_px_per_frame": 379,
+  "peak_pct_frame_width_per_frame": 19.8,
+  "frames_over_100px": 12,
+  "cafe_hold_s": 0.9,
+  "jar_hold_s": 0.4
+ },
+ "O3_storyboard_holds_shot_+0.2s": {
+  "total_s": 5.2,
+  "frames": 125,
+  "peak_px_per_frame": 379,
+  "peak_pct_frame_width_per_frame": 19.8,
+  "frames_over_100px": 12,
+  "cafe_hold_s": 1.0,
+  "jar_hold_s": 0.5
+ },
+ "O2m_O2_with_0.5s_moves": {
+  "total_s": 5.0,
+  "frames": 120,
+  "peak_px_per_frame": 229,
+  "peak_pct_frame_width_per_frame": 11.9,
+  "frames_over_100px": 17,
+  "cafe_hold_s": 0.9,
+  "jar_hold_s": 0.4
+ }
+}

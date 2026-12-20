@@ -1,0 +1,39 @@
+{
+ "test": "BG4 S44-S45 alternatives (Stage 3D)",
+ "status": "TESTED (geometry + pixels). Visual choice = APPROVAL REQUIRED",
+ "C_end_frame_vs_macro_plate": {
+  "phase_shift_px_1080p": [
+   0.02,
+   0.02
+  ],
+  "lowpass_mean_abs_diff_0_255": 2.26,
+  "ink_ratio_end_over_macro": 0.972
+ },
+ "C_ink_ratio_vs_macro_by_frame_constant_ink": [
+  1.44,
+  1.5,
+  1.39,
+  1.07,
+  1.05,
+  0.66,
+  0.79,
+  0.9,
+  0.88,
+  0.9,
+  0.97,
+  1.0,
+  0.97
+ ],
+ "ink_ratio_old_scaled_ink_frames_0_6_12": [
+  1.44,
+  1.82,
+  4.86
+ ],
+ "C_first_frame_vs_normal_S44_end_mean_abs_diff": 1.233,
+ "D_macro_plate_stand_in_mean_abs_diff_vs_S44_end": 154.89,
+ "clips": {
+  "A": "hard cut",
+  "B": "6-frame cross-dissolve (0.25 s)",
+  "C": "12-frame constant-ink push-in + swap at the matching frame"
+ }
+}

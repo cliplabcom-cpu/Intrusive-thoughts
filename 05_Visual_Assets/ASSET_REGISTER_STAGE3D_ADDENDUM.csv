@@ -1,0 +1,6 @@
+asset_id,name,kind,path,status
+ENV-04M-v2A,macro photo wall v2 frame A,plate,04_Environments_and_Props/art_stage3d/ENV-04M/ENV-04M_macro_photo_wall_v2_A.png,ARTWORK; approval required
+ENV-04M-v2B,macro photo wall v2 frame B,plate,04_Environments_and_Props/art_stage3d/ENV-04M/ENV-04M_macro_photo_wall_v2_B.png,ARTWORK; approval required
+CHR-BG2-ACTION,BG2 action poses P01-P20 teen and bully layers,character poses,05_Visual_Assets/generated/stage3d/BG2_action/layers/,ARTWORK; approval required
+MISSING-TOD,toddler son design,missing source design,,NOT IN REPO; stand-in is REV2 child8
+MISSING-BAB,baby daughter design and S08 scream pose BAB-E01,missing source design,,NOT IN REPO; placeholder

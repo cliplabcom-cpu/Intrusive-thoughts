@@ -1,0 +1,96 @@
+[
+ {
+  "name": "ENV-04M_macro_photo_wall_v2_A",
+  "w": 6079,
+  "h": 3600,
+  "ox": 0,
+  "oy": -1000,
+  "plate_coords": true,
+  "z": 0,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "BG",
+  "anchors": {
+   "cafe": [
+    623,
+    124,
+    1344,
+    1008
+   ],
+   "wedding": [
+    2457,
+    124,
+    1344,
+    1008
+   ],
+   "family": [
+    4291,
+    124,
+    1344,
+    1008
+   ],
+   "shelf": [
+    420,
+    1220,
+    1750,
+    534
+   ]
+  },
+  "ppm": 1400,
+  "note": "Stage 3D v2 photo wall, frame A: toddler = REV2 child8 STAND-IN, baby = placeholder; B frame: figures -5 units, baby +-4 units",
+  "png": "ENV-04M_macro_photo_wall_v2_A.png",
+  "px": [
+   12158,
+   7200
+  ]
+ },
+ {
+  "name": "ENV-04M_macro_photo_wall_v2_B",
+  "w": 6079,
+  "h": 3600,
+  "ox": 0,
+  "oy": -1000,
+  "plate_coords": true,
+  "z": 0,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "BG",
+  "anchors": {
+   "cafe": [
+    623,
+    124,
+    1344,
+    1008
+   ],
+   "wedding": [
+    2457,
+    124,
+    1344,
+    1008
+   ],
+   "family": [
+    4291,
+    124,
+    1344,
+    1008
+   ],
+   "shelf": [
+    420,
+    1220,
+    1750,
+    534
+   ]
+  },
+  "ppm": 1400,
+  "note": "Stage 3D v2 photo wall, frame B: toddler = REV2 child8 STAND-IN, baby = placeholder; B frame: figures -5 units, baby +-4 units",
+  "png": "ENV-04M_macro_photo_wall_v2_B.png",
+  "px": [
+   12158,
+   7200
+  ]
+ }
+]

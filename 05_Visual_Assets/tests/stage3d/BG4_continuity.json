@@ -1,0 +1,129 @@
+{
+ "layers": {
+  "ENV-04W_L0_wall": {
+   "speed": [
+    0.92,
+    1.0
+   ],
+   "role": "BG",
+   "stroke_widths": {
+    "5": 6,
+    "2": 44,
+    "3": 6,
+    "29.17": 27,
+    "17.50": 14,
+    "11.67": 29
+   },
+   "unexpected_widths": {},
+   "macro_nested_widths": 70,
+   "ok": true,
+   "documented_deviation": {}
+  },
+  "ENV-04W_L1_floor": {
+   "speed": [
+    1.0,
+    1.0
+   ],
+   "role": "MG",
+   "stroke_widths": {
+    "3": 2,
+    "2": 52,
+    "5": 2
+   },
+   "unexpected_widths": {},
+   "macro_nested_widths": 0,
+   "ok": true,
+   "documented_deviation": {}
+  },
+  "ENV-04W_L2_hall_furniture": {
+   "speed": [
+    1.0,
+    1.0
+   ],
+   "role": "MG",
+   "stroke_widths": {
+    "5": 28,
+    "3": 25,
+    "2": 1
+   },
+   "unexpected_widths": {},
+   "macro_nested_widths": 0,
+   "ok": true,
+   "documented_deviation": {}
+  },
+  "ENV-04W_L2b_living_furniture": {
+   "speed": [
+    1.0,
+    1.0
+   ],
+   "role": "MG",
+   "stroke_widths": {
+    "5": 7,
+    "3": 10,
+    "2": 2
+   },
+   "unexpected_widths": {},
+   "macro_nested_widths": 0,
+   "ok": true,
+   "documented_deviation": {}
+  },
+  "PRP-33_chandelier": {
+   "speed": [
+    0.92,
+    1.0
+   ],
+   "role": "MG",
+   "stroke_widths": {
+    "5": 3,
+    "3": 32
+   },
+   "unexpected_widths": {},
+   "macro_nested_widths": 0,
+   "ok": true,
+   "documented_deviation": {}
+  },
+  "ENV-04W_L5_window_frame": {
+   "speed": [
+    0.92,
+    1.0
+   ],
+   "role": "OV",
+   "stroke_widths": {
+    "3": 3,
+    "7": 1
+   },
+   "unexpected_widths": {},
+   "macro_nested_widths": 0,
+   "ok": true,
+   "documented_deviation": {
+    "7": 1
+   }
+  }
+ },
+ "landmark_order_left_to_right_ok": true,
+ "landmarks_plate_x": {
+  "trophy": [
+   522,
+   911
+  ],
+  "cabinet_right": 1052,
+  "magazine": [
+   1180,
+   1444
+  ],
+  "hook": 1960,
+  "shelf_left": 2230
+ },
+ "wall_parallax_speed": [
+  0.92,
+  1.0
+ ],
+ "furniture_speed": [
+  1.0,
+  1.0
+ ],
+ "macro_to_room_scale": 0.1714,
+ "macro_nested_stroke_ratio": "11.67/29.17/17.50 x K = 2.00/5.00/3.00 px (= 2/5/3)",
+ "known_deviation": "ENV-04W_L5_window_frame outline is 7 px (SWC+2, authored on purpose in bg4.w_window_frame) vs the 5/3/2 spec - DECISION: keep as foreground-overlay weight or change to 5",
+ "verdict": "PASS (with the 7 px window-frame deviation listed): all authored stroke widths are 2/3/5 (or the macro-nested 2/5/3 equivalents); landmark order and depth layers as designed. NOT a visual approval."
+}

@@ -1,0 +1,11 @@
+PASS  S16 start separation (m) 0.9 
+PASS  S21 teen head inside dent-locker frame x740..860 at impact t=12.25 (head moves forward for the 12.5 jab by design) 840 
+PASS  S21 fist-to-dent centre t=12.25 (px) 0.9 
+PASS  S21 fist-to-dent centre t=12.5 (px) 0.9 
+PASS  S21 jab hand to bully chin anchor t=12.5 (px) 30.5 head anchor = chin centre; fist radius ~14 px
+PASS  S19 palms-on-chest target miss max (px) 4.108629179507559 
+PASS  max abs-target miss at contact frames (px) 9.889670022493117 cap pickup 17.5 included
+PASS  transition frames with miss >10 px (retract/stoop blends, listed not hidden) 11 [(12.625, 'handR', 23.667623775552336), (12.6667, 'handR', 13.897390166173677), (12.6667, 'handR', 44.173379576017126), (12.7083, 'handR', 21.090227435969833), (12.7083, 'handR', 51.63211615361712), (12.75, 'handR', 79.31258805028843), (17.375, 'handR', 121.00164505379716), (17.4167, 'handR', 62.97390413709488), (17.4583, 'handR', 14.847995573024622), (17.7083, 'handL', 38.590262832860965), (17.9167, 'handR', 13.370541640090767)]
+PASS  S17 hop closest bully-hand to teen-head (px) 115 1 head height = 85 px
+PASS  both heads inside 9:16 window (z=1 shots), violations 9 violations: [(17.375, 'bully', 1266), (17.4167, 'bully', 1318), (17.4583, 'bully', 1340), (17.5, 'bully', 1344), (17.5417, 'bully', 1342), (17.5833, 'bully', 1332), (17.625, 'bully', 1306), (18.3333, 'bully', 1271), (18.375, 'bully', 1282)]
+hard failures: []

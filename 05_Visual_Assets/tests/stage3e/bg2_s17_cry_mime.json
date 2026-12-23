@@ -1,0 +1,10 @@
+{
+ "S17_cry_mime": {
+  "eye_point": "head anchor +(-12,-44) px (head 85 px tall); proxy, not the drawn eye",
+  "rev_both_hands_within_px": 24.0,
+  "rev_near_hand_max_px": 3.9,
+  "original_far_hand_min_px": 157.5,
+  "original_far_hand_max_px": 157.5,
+  "threshold_px": 35
+ }
+}

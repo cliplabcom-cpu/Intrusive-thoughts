@@ -1,0 +1,344 @@
+[
+ {
+  "name": "ENV-03_L0_wall_windows",
+  "w": 3840,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 0,
+  "speed": [
+   0.3,
+   1.0
+  ],
+  "role": "BG",
+  "note": "wall, window bands, ceiling lights, baseboard, two clocks. Spans the whole plate because c0 = the shot's start camera (a shot starting at x=2850 still needs wall to 3840)",
+  "png": "ENV-03_L0_wall_windows.png",
+  "px": [
+   7680,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-03_L1_floor",
+  "w": 3840,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 1,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "BG",
+  "note": "grey-green carpet, tile seams, scuffs",
+  "png": "ENV-03_L1_floor.png",
+  "px": [
+   7680,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-03_L2a_far_back_chairs_monitors",
+  "w": 3840,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 2,
+  "speed": [
+   0.6,
+   1.0
+  ],
+  "role": "MG",
+  "note": "far-row chairs + monitor backs, always present (the 'empty office' state is this layer alone)",
+  "png": "ENV-03_L2a_far_back_chairs_monitors.png",
+  "px": [
+   7680,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-03_L2b_far_people_down",
+  "w": 3840,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   0.6,
+   1.0
+  ],
+  "role": "MG",
+  "note": "state 'down': 8 REV2 extras (BG-O1..O5, repeated, never named) behind the partition. S34-S36 heads down at their monitors",
+  "png": "ENV-03_L2b_far_people_down.png",
+  "px": [
+   7680,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-03_L2b_far_people_frozen",
+  "w": 3840,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   0.6,
+   1.0
+  ],
+  "role": "MG",
+  "note": "state 'frozen': 9 REV2 extras (BG-O1..O5, repeated, never named) behind the partition. S37 frozen, facing the camera, wide eyes",
+  "png": "ENV-03_L2b_far_people_frozen.png",
+  "px": [
+   7680,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-03_L2b_far_people_watch",
+  "w": 3840,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 3,
+  "speed": [
+   0.6,
+   1.0
+  ],
+  "role": "MG",
+  "note": "state 'watch': 9 REV2 extras (BG-O1..O5, repeated, never named) behind the partition. S38 watching, smiling",
+  "png": "ENV-03_L2b_far_people_watch.png",
+  "px": [
+   7680,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-03_L2c_far_partition_front",
+  "w": 3840,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 4,
+  "speed": [
+   0.6,
+   1.0
+  ],
+  "role": "MG",
+  "note": "low partitions that hide the people's legs; drawn IN FRONT of the people layers",
+  "png": "ENV-03_L2c_far_partition_front.png",
+  "px": [
+   7680,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-03_L3_cubicles_door",
+  "w": 3840,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 5,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "MG",
+  "note": "his cubicle x120, her cubicle x1500, door x3300 (3B layout). Desk top y595, panel 375, monitor 92, door 507. Props, plants and the chair are NOT baked in",
+  "png": "ENV-03_L3_cubicles_door.png",
+  "px": [
+   7680,
+   2160
+  ]
+ },
+ {
+  "name": "ENV-03_FG_plant_s30_s38_only",
+  "w": 3840,
+  "h": 1080,
+  "ox": 0,
+  "oy": 0,
+  "z": 8,
+  "speed": [
+   1.4,
+   1.0
+  ],
+  "role": "FG",
+  "note": "ONLY for S30 and S38. Placed at x2320: with the S30 16:9 camera it slides in from the right edge and stops outside the 9:16 window around the walker; with the native 9:16 camera it never enters; in the S38 16:9 frame it sits left of the walk path (screen x about 430). REMOVE for S29/S31/S34-S37 (it would sit in the S31 window). The plant that stood in front of his desk in the 3B master is gone",
+  "png": "ENV-03_FG_plant_s30_s38_only.png",
+  "px": [
+   7680,
+   2160
+  ]
+ },
+ {
+  "name": "PRP-13a_tiny_plant_and_cup",
+  "w": 140,
+  "h": 124,
+  "ox": 0,
+  "oy": 0,
+  "z": 6,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "PROP",
+  "note": "S29-S33: tiny potted plant (3 leaf pairs) + paper cup. Base line y118 in the asset",
+  "png": "PRP-13a_tiny_plant_and_cup.png",
+  "px": [
+   280,
+   248
+  ]
+ },
+ {
+  "name": "PRP-13b_small_plant",
+  "w": 160,
+  "h": 200,
+  "ox": 0,
+  "oy": 0,
+  "z": 6,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "PROP",
+  "note": "S34-S38 (desk, then box) and S39/S41: the SAME plant, grown. Base y196",
+  "png": "PRP-13b_small_plant.png",
+  "px": [
+   320,
+   400
+  ]
+ },
+ {
+  "name": "PRP-29_framed_photo_frame_only",
+  "w": 104,
+  "h": 126,
+  "ox": 0,
+  "oy": 0,
+  "z": 6,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "PROP",
+  "note": "frame + mat; the portrait is composited from the REV2 WIFE bust (see bg3_props_photo.py) so she stays the approved design. Authored at 2x desk size",
+  "png": "PRP-29_framed_photo_frame_only.png",
+  "px": [
+   208,
+   252
+  ]
+ },
+ {
+  "name": "PRP-14_report_CU",
+  "w": 600,
+  "h": 800,
+  "ox": 0,
+  "oy": 0,
+  "z": 6,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "PROP",
+  "note": "S34 report, vector, authored large for the snap-zoom (0.0875 on the desk = 52x70 px). Red circle on the error line, heavy 22-unit signature (the heaviest stroke), SIGNED tag. Red conflicts with the red-only-motorcycle rule: storyboard S34 calls for a red-circled error; APPROVAL REQUIRED",
+  "png": "PRP-14_report_CU.png",
+  "px": [
+   1200,
+   1600
+  ]
+ },
+ {
+  "name": "PRP-18_chair_upright_profile",
+  "w": 160,
+  "h": 270,
+  "ox": 0,
+  "oy": 0,
+  "z": 6,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "PROP",
+  "note": "swivel chair, profile facing right, seat 112 px = 0.45 m. S29-S36; crashes back in S36 (rotate about the rear wheel)",
+  "png": "PRP-18_chair_upright_profile.png",
+  "px": [
+   320,
+   540
+  ]
+ },
+ {
+  "name": "PRP-15_boss_mug",
+  "w": 56,
+  "h": 50,
+  "ox": 0,
+  "oy": 0,
+  "z": 6,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "PROP",
+  "note": "boss mug: cream with a red band, 35 px at plate scale. S34, S36",
+  "png": "PRP-15_boss_mug.png",
+  "px": [
+   112,
+   100
+  ]
+ },
+ {
+  "name": "PRP-16_stapler_cutin_4x",
+  "w": 160,
+  "h": 66,
+  "ox": 0,
+  "oy": 0,
+  "z": 6,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "PROP",
+  "note": "stapler 0.15 m = 38 px at plate scale; this asset is the 4x CUT-IN version (S37 needs a cut-in in both formats). Scale 0.25 for the wide",
+  "png": "PRP-16_stapler_cutin_4x.png",
+  "px": [
+   320,
+   132
+  ]
+ },
+ {
+  "name": "PRP-17_box_back_interior_flaps",
+  "w": 142,
+  "h": 34,
+  "ox": 0,
+  "oy": 0,
+  "z": 6,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "PROP",
+  "note": "S38 cardboard box: back flaps + interior line. The plant and photo sit between this and the _front layer",
+  "png": "PRP-17_box_back_interior_flaps.png",
+  "px": [
+   284,
+   68
+  ]
+ },
+ {
+  "name": "PRP-17_box_front",
+  "w": 142,
+  "h": 96,
+  "ox": 0,
+  "oy": 0,
+  "z": 6,
+  "speed": [
+   1.0,
+   1.0
+  ],
+  "role": "PROP",
+  "note": "S38 box front face with a tape strip; 130x92 px at plate scale (0.52 x 0.37 m: a little larger than the 0.40 m 3A note so the plant and photo fit; flagged)",
+  "png": "PRP-17_box_front.png",
+  "px": [
+   284,
+   192
+  ]
+ }
+]

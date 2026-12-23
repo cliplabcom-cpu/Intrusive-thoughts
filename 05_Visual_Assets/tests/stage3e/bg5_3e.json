@@ -1,0 +1,67 @@
+{
+ "S42_vertical_options": {
+  "A_current_3D": {
+   "end_z": 0.8,
+   "end_window_plate_x": [
+    945,
+    1703
+   ],
+   "facade_visible_at_end_pct": 53,
+   "facade_visible_union_last_08s_pct": 53,
+   "bike_inside_end": true,
+   "plant_inside_end": true,
+   "bike_width_px_in_1080_frame": 268,
+   "status": "ARTWORK (frames) / TESTED (geometry) / PROPOSED (look): APPROVAL REQUIRED"
+  },
+  "B_deeper_pullback_z055": {
+   "end_z": 0.55,
+   "end_window_plate_x": [
+    688,
+    1792
+   ],
+   "facade_visible_at_end_pct": 76,
+   "facade_visible_union_last_08s_pct": 76,
+   "bike_inside_end": true,
+   "plant_inside_end": true,
+   "bike_width_px_in_1080_frame": 184,
+   "status": "ARTWORK (frames) / TESTED (geometry) / PROPOSED (look): APPROVAL REQUIRED"
+  },
+  "C_current_plus_pan": {
+   "end_z": 0.8,
+   "end_window_plate_x": [
+    523,
+    1282
+   ],
+   "facade_visible_at_end_pct": 53,
+   "facade_visible_union_last_08s_pct": 82,
+   "bike_inside_end": true,
+   "plant_inside_end": false,
+   "bike_width_px_in_1080_frame": 268,
+   "status": "ARTWORK (frames) / TESTED (geometry) / PROPOSED (look): APPROVAL REQUIRED"
+  },
+  "D_full_facade_z042": {
+   "end_z": 0.42,
+   "end_window_plate_x": [
+    517,
+    1963
+   ],
+   "facade_visible_at_end_pct": 100,
+   "facade_visible_union_last_08s_pct": 100,
+   "bike_inside_end": true,
+   "plant_inside_end": true,
+   "bike_width_px_in_1080_frame": 140,
+   "status": "ARTWORK (frames) / TESTED (geometry) / PROPOSED (look): APPROVAL REQUIRED"
+  }
+ },
+ "S41_S42_vertical_plant_match": {
+  "plant_huge_width_units": 198.4,
+  "plant_small_width_units": 130.2,
+  "scale_ratio": 1.523,
+  "S42_vertical_start_z": 3.0,
+  "S41_vertical_end_z_for_size_match": 4.57,
+  "stage3d_proposed_z": 4.69,
+  "apparent_width_px_S42": 1059,
+  "apparent_width_px_S41_at_zE": 1059,
+  "status": "TESTED (geometry from alpha bboxes of the two plant assets); full-frame S41 vertical end render NOT made; APPROVAL REQUIRED (changes S41 camera language, option A)"
+ }
+}

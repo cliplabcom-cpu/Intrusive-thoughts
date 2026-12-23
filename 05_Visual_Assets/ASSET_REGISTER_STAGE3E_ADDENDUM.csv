@@ -1,0 +1,97 @@
+asset_id,name,kind,path,status
+ENV-03_L0_wall_windows,ENV-03_L0_wall_windows,layer,04_Environments_and_Props/art_stage3e/ENV-03/ENV-03_L0_wall_windows.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+ENV-03_L1_floor,ENV-03_L1_floor,layer,04_Environments_and_Props/art_stage3e/ENV-03/ENV-03_L1_floor.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+ENV-03_L2a_far_back_chairs_monitors,ENV-03_L2a_far_back_chairs_monitors,layer,04_Environments_and_Props/art_stage3e/ENV-03/ENV-03_L2a_far_back_chairs_monitors.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+ENV-03_L2b_far_people_down,ENV-03_L2b_far_people_down,layer,04_Environments_and_Props/art_stage3e/ENV-03/ENV-03_L2b_far_people_down.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+ENV-03_L2b_far_people_frozen,ENV-03_L2b_far_people_frozen,layer,04_Environments_and_Props/art_stage3e/ENV-03/ENV-03_L2b_far_people_frozen.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+ENV-03_L2b_far_people_watch,ENV-03_L2b_far_people_watch,layer,04_Environments_and_Props/art_stage3e/ENV-03/ENV-03_L2b_far_people_watch.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+ENV-03_L2c_far_partition_front,ENV-03_L2c_far_partition_front,layer,04_Environments_and_Props/art_stage3e/ENV-03/ENV-03_L2c_far_partition_front.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+ENV-03_L3_cubicles_door,ENV-03_L3_cubicles_door,layer,04_Environments_and_Props/art_stage3e/ENV-03/ENV-03_L3_cubicles_door.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+ENV-03_FG_plant_s30_s38_only,ENV-03_FG_plant_s30_s38_only,layer,04_Environments_and_Props/art_stage3e/ENV-03/ENV-03_FG_plant_s30_s38_only.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+PRP-13a_tiny_plant_and_cup,PRP-13a_tiny_plant_and_cup,prop,04_Environments_and_Props/art_stage3e/ENV-03/PRP-13a_tiny_plant_and_cup.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+PRP-13b_small_plant,PRP-13b_small_plant,prop,04_Environments_and_Props/art_stage3e/ENV-03/PRP-13b_small_plant.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+PRP-29_framed_photo_frame_only,PRP-29_framed_photo_frame_only,prop,04_Environments_and_Props/art_stage3e/ENV-03/PRP-29_framed_photo_frame_only.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+PRP-14_report_CU,PRP-14_report_CU,prop,04_Environments_and_Props/art_stage3e/ENV-03/PRP-14_report_CU.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+PRP-18_chair_upright_profile,PRP-18_chair_upright_profile,prop,04_Environments_and_Props/art_stage3e/ENV-03/PRP-18_chair_upright_profile.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+PRP-15_boss_mug,PRP-15_boss_mug,prop,04_Environments_and_Props/art_stage3e/ENV-03/PRP-15_boss_mug.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+PRP-16_stapler_cutin_4x,PRP-16_stapler_cutin_4x,prop,04_Environments_and_Props/art_stage3e/ENV-03/PRP-16_stapler_cutin_4x.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+PRP-17_box_back_interior_flaps,PRP-17_box_back_interior_flaps,prop,04_Environments_and_Props/art_stage3e/ENV-03/PRP-17_box_back_interior_flaps.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+PRP-17_box_front,PRP-17_box_front,prop,04_Environments_and_Props/art_stage3e/ENV-03/PRP-17_box_front.png,ARTWORK; approval required; not tested in a shot except as listed in tests/stage3e/bg3_tests.json
+BG2_lineweight_AB_native_vs_inkmatch,BG2_lineweight_AB_native_vs_inkmatch.png,preview,05_Visual_Assets/generated/stage3e/BG2/BG2_lineweight_AB_native_vs_inkmatch.png,ARTWORK; approval required
+S17S25_rev_03.30_16x9,S17S25_rev_03.30_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_03.30_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_03.30_9x16,S17S25_rev_03.30_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_03.30_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_03.50_16x9,S17S25_rev_03.50_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_03.50_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_03.50_9x16,S17S25_rev_03.50_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_03.50_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_03.70_16x9,S17S25_rev_03.70_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_03.70_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_03.70_9x16,S17S25_rev_03.70_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_03.70_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_03.95_16x9,S17S25_rev_03.95_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_03.95_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_03.95_9x16,S17S25_rev_03.95_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_03.95_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_04.30_16x9,S17S25_rev_04.30_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_04.30_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_04.30_9x16,S17S25_rev_04.30_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_04.30_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_17.25_16x9,S17S25_rev_17.25_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_17.25_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_17.25_9x16,S17S25_rev_17.25_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_17.25_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_17.50_16x9,S17S25_rev_17.50_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_17.50_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_17.50_9x16,S17S25_rev_17.50_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_17.50_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_17.65_16x9,S17S25_rev_17.65_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_17.65_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_17.65_9x16,S17S25_rev_17.65_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_17.65_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_17.80_16x9,S17S25_rev_17.80_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_17.80_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_17.80_9x16,S17S25_rev_17.80_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_17.80_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_18.00_16x9,S17S25_rev_18.00_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_18.00_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_18.00_9x16,S17S25_rev_18.00_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_18.00_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_18.20_16x9,S17S25_rev_18.20_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_18.20_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_18.20_9x16,S17S25_rev_18.20_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_18.20_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_18.40_16x9,S17S25_rev_18.40_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_18.40_16x9.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S17S25_rev_18.40_9x16,S17S25_rev_18.40_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S17S25_rev_18.40_9x16.png,ARTWORK preview of revised choreography; contact tests in tests/stage3e (see QC); APPROVAL REQUIRED
+S18_0_sag_16x9,S18_0_sag_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S18_0_sag_16x9.png,PROPOSED face states (ARTWORK); APPROVAL REQUIRED; thought-burst fantasy drawing not made
+S18_0_sag_16x9_9x16,S18_0_sag_16x9_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S18_0_sag_16x9_9x16.png,PROPOSED face states (ARTWORK); APPROVAL REQUIRED; thought-burst fantasy drawing not made
+S18_1_narrow_16x9,S18_1_narrow_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S18_1_narrow_16x9.png,PROPOSED face states (ARTWORK); APPROVAL REQUIRED; thought-burst fantasy drawing not made
+S18_1_narrow_16x9_9x16,S18_1_narrow_16x9_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S18_1_narrow_16x9_9x16.png,PROPOSED face states (ARTWORK); APPROVAL REQUIRED; thought-burst fantasy drawing not made
+S18_2_vein_16x9,S18_2_vein_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S18_2_vein_16x9.png,PROPOSED face states (ARTWORK); APPROVAL REQUIRED; thought-burst fantasy drawing not made
+S18_2_vein_16x9_9x16,S18_2_vein_16x9_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S18_2_vein_16x9_9x16.png,PROPOSED face states (ARTWORK); APPROVAL REQUIRED; thought-burst fantasy drawing not made
+S18_3_daydream_16x9,S18_3_daydream_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S18_3_daydream_16x9.png,PROPOSED face states (ARTWORK); APPROVAL REQUIRED; thought-burst fantasy drawing not made
+S18_3_daydream_16x9_9x16,S18_3_daydream_16x9_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S18_3_daydream_16x9_9x16.png,PROPOSED face states (ARTWORK); APPROVAL REQUIRED; thought-burst fantasy drawing not made
+S18_4_nod_16x9,S18_4_nod_16x9.png,preview,05_Visual_Assets/generated/stage3e/BG2/S18_4_nod_16x9.png,PROPOSED face states (ARTWORK); APPROVAL REQUIRED; thought-burst fantasy drawing not made
+S18_4_nod_16x9_9x16,S18_4_nod_16x9_9x16.png,preview,05_Visual_Assets/generated/stage3e/BG2/S18_4_nod_16x9_9x16.png,PROPOSED face states (ARTWORK); APPROVAL REQUIRED; thought-burst fantasy drawing not made
+BG3_S29_16x9_still,BG3_S29_16x9_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S29_16x9_still.png,ARTWORK; approval required
+BG3_S29_9x16_still,BG3_S29_9x16_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S29_9x16_still.png,ARTWORK; approval required
+BG3_S30_16x9_track_24fps,BG3_S30_16x9_track_24fps.mp4,clip,05_Visual_Assets/generated/stage3e/BG3/BG3_S30_16x9_track_24fps.mp4,ARTWORK; approval required
+BG3_S30_9x16_track_24fps,BG3_S30_9x16_track_24fps.mp4,clip,05_Visual_Assets/generated/stage3e/BG3/BG3_S30_9x16_track_24fps.mp4,ARTWORK; approval required
+BG3_S31_16x9_still,BG3_S31_16x9_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S31_16x9_still.png,ARTWORK; approval required
+BG3_S31_9x16_still,BG3_S31_9x16_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S31_9x16_still.png,ARTWORK; approval required
+BG3_S34_16x9_still,BG3_S34_16x9_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S34_16x9_still.png,ARTWORK; approval required
+BG3_S34_9x16_still,BG3_S34_9x16_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S34_9x16_still.png,ARTWORK; approval required
+BG3_S35_16x9_still,BG3_S35_16x9_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S35_16x9_still.png,ARTWORK; approval required
+BG3_S35_9x16_still,BG3_S35_9x16_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S35_9x16_still.png,ARTWORK; approval required
+BG3_S36_16x9_still,BG3_S36_16x9_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S36_16x9_still.png,ARTWORK; approval required
+BG3_S36_9x16_still,BG3_S36_9x16_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S36_9x16_still.png,ARTWORK; approval required
+BG3_S37_16x9_still,BG3_S37_16x9_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S37_16x9_still.png,ARTWORK; approval required
+BG3_S37_9x16_still,BG3_S37_9x16_still.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_S37_9x16_still.png,ARTWORK; approval required
+BG3_S38_16x9_track_24fps,BG3_S38_16x9_track_24fps.mp4,clip,05_Visual_Assets/generated/stage3e/BG3/BG3_S38_16x9_track_24fps.mp4,ARTWORK; approval required
+BG3_S38_9x16_track_24fps,BG3_S38_9x16_track_24fps.mp4,clip,05_Visual_Assets/generated/stage3e/BG3/BG3_S38_9x16_track_24fps.mp4,ARTWORK; approval required
+BG3_layers_exploded_sheet,BG3_layers_exploded_sheet.png,preview,05_Visual_Assets/generated/stage3e/BG3/BG3_layers_exploded_sheet.png,ARTWORK; approval required
+BG4_photowall_placeholders_labelled_A_B,BG4_photowall_placeholders_labelled_A_B.png,preview,05_Visual_Assets/generated/stage3e/BG4/BG4_photowall_placeholders_labelled_A_B.png,PLACEHOLDER LABELLED; NOT APPROVED; toddler/baby designs required
+BG4_review_board_S44-S45_and_S45_timing_PROPOSED,BG4_review_board_S44-S45_and_S45_timing_PROPOSED.png,preview,05_Visual_Assets/generated/stage3e/BG4/BG4_review_board_S44-S45_and_S45_timing_PROPOSED.png,PROPOSED; APPROVAL REQUIRED (no choice implemented)
+BG5_S42_vertical_B_deeper_pullback_z055,BG5_S42_vertical_B_deeper_pullback_z055.mp4,clip,05_Visual_Assets/generated/stage3e/BG5/BG5_S42_vertical_B_deeper_pullback_z055.mp4,ARTWORK; approval required
+BG5_S42_vertical_C_current_plus_pan,BG5_S42_vertical_C_current_plus_pan.mp4,clip,05_Visual_Assets/generated/stage3e/BG5/BG5_S42_vertical_C_current_plus_pan.mp4,ARTWORK; approval required
+BG5_S42_vertical_house_reveal_options_sheet,BG5_S42_vertical_house_reveal_options_sheet.png,preview,05_Visual_Assets/generated/stage3e/BG5/BG5_S42_vertical_house_reveal_options_sheet.png,PROPOSED; APPROVAL REQUIRED (no choice implemented)
+BG5_S52_final_road_dashes_V2_kept,BG5_S52_final_road_dashes_V2_kept.png,preview,05_Visual_Assets/generated/stage3e/BG5/BG5_S52_final_road_dashes_V2_kept.png,ARTWORK; approval required
+BG5_S55_final_rolling_vs_tracking_NOT_LOCKED,BG5_S55_final_rolling_vs_tracking_NOT_LOCKED.png,preview,05_Visual_Assets/generated/stage3e/BG5/BG5_S55_final_rolling_vs_tracking_NOT_LOCKED.png,PROPOSED; APPROVAL REQUIRED (no choice implemented)
+BG4_S39_inkmatch_16x9,BG4_S39_inkmatch_16x9.png,preview,05_Visual_Assets/generated/stage3e/integration/BG4_S39_inkmatch_16x9.png,TEST PREVIEW (scale and line weight); not final staging; APPROVAL REQUIRED
+BG4_S39_inkmatch_9x16,BG4_S39_inkmatch_9x16.png,preview,05_Visual_Assets/generated/stage3e/integration/BG4_S39_inkmatch_9x16.png,TEST PREVIEW (scale and line weight); not final staging; APPROVAL REQUIRED
+BG4_S39_native_16x9,BG4_S39_native_16x9.png,preview,05_Visual_Assets/generated/stage3e/integration/BG4_S39_native_16x9.png,TEST PREVIEW (scale and line weight); not final staging; APPROVAL REQUIRED
+BG4_S39_native_9x16,BG4_S39_native_9x16.png,preview,05_Visual_Assets/generated/stage3e/integration/BG4_S39_native_9x16.png,TEST PREVIEW (scale and line weight); not final staging; APPROVAL REQUIRED
+BG5_S43_inkmatch_16x9,BG5_S43_inkmatch_16x9.png,preview,05_Visual_Assets/generated/stage3e/integration/BG5_S43_inkmatch_16x9.png,TEST PREVIEW (scale and line weight); not final staging; APPROVAL REQUIRED
+BG5_S43_inkmatch_9x16,BG5_S43_inkmatch_9x16.png,preview,05_Visual_Assets/generated/stage3e/integration/BG5_S43_inkmatch_9x16.png,TEST PREVIEW (scale and line weight); not final staging; APPROVAL REQUIRED
+BG5_S43_native_16x9,BG5_S43_native_16x9.png,preview,05_Visual_Assets/generated/stage3e/integration/BG5_S43_native_16x9.png,TEST PREVIEW (scale and line weight); not final staging; APPROVAL REQUIRED
+BG5_S43_native_9x16,BG5_S43_native_9x16.png,preview,05_Visual_Assets/generated/stage3e/integration/BG5_S43_native_9x16.png,TEST PREVIEW (scale and line weight); not final staging; APPROVAL REQUIRED
+TRANSITIONS_S38-S39_S41-S42_S44-S45_board,TRANSITIONS_S38-S39_S41-S42_S44-S45_board.png,preview,05_Visual_Assets/generated/stage3e/integration/TRANSITIONS_S38-S39_S41-S42_S44-S45_board.png,TEST PREVIEW (scale and line weight); not final staging; APPROVAL REQUIRED
+bg2_contact_3d,bg2_contact_3d.json,test evidence,05_Visual_Assets/tests/stage3e/bg2_contact_3d.json,TESTED (measured; not visual approval)
+bg2_contact_3e,bg2_contact_3e.json,test evidence,05_Visual_Assets/tests/stage3e/bg2_contact_3e.json,TESTED (measured; not visual approval)
+bg2_lineweight_classes,bg2_lineweight_classes.json,test evidence,05_Visual_Assets/tests/stage3e/bg2_lineweight_classes.json,TESTED (measured; not visual approval)
+bg2_s17_cry_mime,bg2_s17_cry_mime.json,test evidence,05_Visual_Assets/tests/stage3e/bg2_s17_cry_mime.json,TESTED (measured; not visual approval)
+bg2_s25_containment_3d_vs_3e,bg2_s25_containment_3d_vs_3e.json,test evidence,05_Visual_Assets/tests/stage3e/bg2_s25_containment_3d_vs_3e.json,TESTED (measured; not visual approval)
+bg3_tests,bg3_tests.json,test evidence,05_Visual_Assets/tests/stage3e/bg3_tests.json,TESTED (measured; not visual approval)
+bg5_3e,bg5_3e.json,test evidence,05_Visual_Assets/tests/stage3e/bg5_3e.json,TESTED (measured; not visual approval)
+integration_scale_and_weights,integration_scale_and_weights.json,test evidence,05_Visual_Assets/tests/stage3e/integration_scale_and_weights.json,TESTED (measured; not visual approval)
+plant_continuity_S38_S41,plant_continuity_S38_S41.json,test evidence,05_Visual_Assets/tests/stage3e/plant_continuity_S38_S41.json,TESTED (measured; not visual approval)
+BG4-CHAR-REQ,BG4 character requirements,document,04_Environments_and_Props/BG4_CHARACTER_REQUIREMENTS_STAGE3E.md,APPROVAL REQUIRED

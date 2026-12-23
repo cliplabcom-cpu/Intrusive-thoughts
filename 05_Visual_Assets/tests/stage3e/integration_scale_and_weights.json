@@ -1,0 +1,58 @@
+{
+ "BG4_S39_native_stroke_classes": {
+  "0.8": 6,
+  "1.1": 2,
+  "1.3": 4,
+  "1.4": 2,
+  "1.5": 2,
+  "1.6": 8,
+  "1.7": 2,
+  "1.8": 11,
+  "1.9": 1,
+  "2.1": 2
+ },
+ "BG4_S39_inkmatch_stroke_classes": {
+  "2.0": 8,
+  "3.0": 18,
+  "5.0": 14
+ },
+ "BG5_S43_native_stroke_classes": {
+  "0.8": 3,
+  "1.1": 2,
+  "1.3": 1,
+  "1.4": 1,
+  "1.5": 2,
+  "1.6": 6,
+  "1.7": 1,
+  "1.8": 12,
+  "1.9": 1,
+  "2.1": 2
+ },
+ "BG5_S43_inkmatch_stroke_classes": {
+  "2.0": 5,
+  "3.0": 11,
+  "5.0": 15
+ },
+ "scale": {
+  "BG2": {
+   "ppm": 330,
+   "adult_px": 578,
+   "landmark": "locker 2.0 m (from 3C) = 660 px"
+  },
+  "BG3": {
+   "ppm": 250,
+   "adult_px": 438,
+   "landmark": "door 507 px = 2.03 m; hero bbox 449 px measured (ratio 0.886)"
+  },
+  "BG4": {
+   "ppm": 240,
+   "adult_px": 420,
+   "landmark": "entrance door 2.4 m declared (hall), apartment door ~2.1 m"
+  },
+  "BG5": {
+   "ppm": 90,
+   "adult_px": 158,
+   "landmark": "bike 189 px long = 2.1 m"
+  }
+ }
+}

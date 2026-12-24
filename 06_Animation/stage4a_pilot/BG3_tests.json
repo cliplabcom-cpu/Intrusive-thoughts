@@ -1,0 +1,11 @@
+{
+ "hand_target_misses_over_10px": [],
+ "n_misses": 0,
+ "lead_outside_9x16": [],
+ "n_outside": 0,
+ "walk_peak_m_s": {
+  "S30": 1.8,
+  "S38": 1.54
+ },
+ "stance_foot_slide_px": 0.0
+}

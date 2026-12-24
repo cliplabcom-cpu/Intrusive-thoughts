@@ -1,0 +1,53 @@
+{
+ "S41_S42_plant_match_9x16": {
+  "S41_end_camera": {
+   "x": 1500.0,
+   "y": 734.4,
+   "z": 4.57
+  },
+  "S42_start_camera": {
+   "x": 1585,
+   "y": 767,
+   "z": 3.0
+  },
+  "width_px": [
+   1059,
+   1059
+  ],
+  "height_px": [
+   1096,
+   1123
+  ],
+  "centre_offset_px": [
+   0.0,
+   -0.5
+  ]
+ },
+ "S52": {
+  "measured_shift_px_per_frame": [
+   150,
+   150,
+   150,
+   150,
+   150,
+   150,
+   150
+  ],
+  "expected": 150.0,
+  "road_px_per_m": 180,
+  "implied_speed_m_s": 20.0,
+  "note": "speed is a director choice; the storyboard gives none"
+ },
+ "S55": {
+  "recommended": "rolling",
+  "nine_by_sixteen_window": [
+   566,
+   1174
+  ],
+  "standard_window": [
+   656,
+   1264
+  ],
+  "note": "9:16 crop is centred on the bike (x 566..1174), not the standard centre crop; no rider art"
+ }
+}

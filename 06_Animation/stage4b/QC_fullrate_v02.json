@@ -1,0 +1,66 @@
+{
+ "BG2_S17-S25_16x9_v02.mp4": {
+  "frames": 394,
+  "seconds": 16.42,
+  "one_frame_flickers": [],
+  "black_frames": 0,
+  "first_black": []
+ },
+ "BG2_S17-S25_9x16_v02.mp4": {
+  "frames": 394,
+  "seconds": 16.42,
+  "one_frame_flickers": [],
+  "black_frames": 0,
+  "first_black": []
+ },
+ "BG3_S29-S38_16x9_v02.mp4": {
+  "frames": 619,
+  "seconds": 25.79,
+  "one_frame_flickers": [],
+  "black_frames": 0,
+  "first_black": []
+ },
+ "BG3_S29-S38_9x16_v02.mp4": {
+  "frames": 619,
+  "seconds": 25.79,
+  "one_frame_flickers": [
+   16.875
+  ],
+  "black_frames": 0,
+  "first_black": []
+ },
+ "CHILDHOOD_S01-S09_16x9_v02.mp4": {
+  "frames": 384,
+  "seconds": 16.0,
+  "one_frame_flickers": [],
+  "black_frames": 0,
+  "first_black": []
+ },
+ "CHILDHOOD_S01-S09_9x16_v02.mp4": {
+  "frames": 384,
+  "seconds": 16.0,
+  "one_frame_flickers": [],
+  "black_frames": 0,
+  "first_black": []
+ },
+ "HOUSE_AND_RIDE_S42-S60_16x9_v02.mp4": {
+  "frames": 586,
+  "seconds": 24.42,
+  "one_frame_flickers": [],
+  "black_frames": 15,
+  "first_black": [
+   23.79
+  ]
+ },
+ "HOUSE_AND_RIDE_S42-S60_9x16_v02.mp4": {
+  "frames": 586,
+  "seconds": 24.42,
+  "one_frame_flickers": [
+   7.0
+  ],
+  "black_frames": 15,
+  "first_black": [
+   23.79
+  ]
+ }
+}

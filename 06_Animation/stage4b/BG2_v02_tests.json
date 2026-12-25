@@ -1,0 +1,64 @@
+{
+ "hand_target_miss_over_10px": [
+  [
+   12.125,
+   "bully",
+   "handL",
+   19
+  ],
+  [
+   12.167,
+   "bully",
+   "handL",
+   11
+  ],
+  [
+   12.667,
+   "bully",
+   "handR",
+   37
+  ],
+  [
+   17.5,
+   "bully",
+   "handR",
+   28
+  ],
+  [
+   17.542,
+   "bully",
+   "handR",
+   28
+  ],
+  [
+   17.583,
+   "bully",
+   "handR",
+   25
+  ],
+  [
+   17.625,
+   "bully",
+   "handR",
+   18
+  ],
+  [
+   17.875,
+   "bully",
+   "handR",
+   17
+  ],
+  [
+   17.917,
+   "bully",
+   "handR",
+   23
+  ]
+ ],
+ "punch_contact_error_px": 3.7,
+ "punch_point": [
+  877,
+  420
+ ],
+ "heads_outside_9x16_wide": []
+}
